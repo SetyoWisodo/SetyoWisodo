@@ -37,7 +37,7 @@ Tiap bab: kasus pembuka → mekanisme → bukti → **kotak metode** → kontra-
 |---|---|---|
 | Berkas bab ditulis | 19/19 | 19/19 |
 | Kata (sumber .md) | 83.256 | 71.659 |
-| Halaman PDF | 229 | 246 |
+| Halaman PDF | 229 | 247 |
 | Gambar ber-kredit | 7 | 7 |
 | Seksi H2 per bab | 10-12 | 10-12 |
 | Median kata per seksi | 406 | 406 |
@@ -92,9 +92,9 @@ Toolchain tidak persisten di sandbox; pasang ulang tiap sesi baru.
 ## Angka
 
 - **EN** — 229 hlm, 83.256 kata, 322 sitasi, 104 sumber, 0 yatim,
-  8 kalimat berangka tanpa sumber. `publish/en.pdf` 6.608.087 B.
-- **ID** — 246 hlm, 71.659 kata, 321 sitasi, 104 sumber, 0 yatim,
-  41 kalimat berangka tanpa sumber. `publish/id.pdf` 6.582.721 B.
+  8 kalimat berangka tanpa sumber. `publish/en.pdf` 6.608.394 B.
+- **ID** — 247 hlm, 71.659 kata, 321 sitasi, 104 sumber, 0 yatim,
+  41 kalimat berangka tanpa sumber. `publish/id.pdf` 6.583.694 B.
 - Gaya rujukan: penulis–tahun dalam tanda kurung di dalam paragraf, daftar pustaka
   alfabetis tanpa nomor (mengikuti *Surviving the Future*). Seluruh teks monokrom;
   tidak ada teks biru (tautan DOI dicetak sebagai teks biasa).

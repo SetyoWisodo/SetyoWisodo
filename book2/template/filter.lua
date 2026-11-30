@@ -196,10 +196,12 @@ local function Div(d)
 end
 
 local function Table(t)
-  -- full-width tables with column widths proportional to content length, left-aligned
+  -- tabel selebar teks; lebar kolom dari panjang isi baris (bukan dari header,
+  -- yang panjangnya menyesatkan), lalu diratakan dengan eksponen 0,8 supaya
+  -- kolom "Sumber" tidak terhimpit sampai satu kata per baris
   local n = #t.colspecs
   local lens = {}
-  for i = 1, n do lens[i] = 4 end
+  for i = 1, n do lens[i] = 6 end
   local function scan(rows)
     for _, row in ipairs(rows) do
       for i, cell in ipairs(row.cells) do
@@ -210,11 +212,22 @@ local function Table(t)
       end
     end
   end
-  scan(t.head.rows)
   for _, b in ipairs(t.bodies) do scan(b.body) end
   local total = 0
-  -- lantai lebar kolom 12 karakter: kolom pendek seperti "Source" tetap terbaca
-  for i = 1, n do lens[i] = math.min(math.max(lens[i], 12), 60); total = total + lens[i] end
+  for i = 1, n do
+    lens[i] = math.min(math.max(lens[i], 14), 46) ^ 0.8
+    total = total + lens[i]
+  end
+  -- kolom sumber pada tabel indikator (4 kolom): label seperti "BC Coroners
+  -- Service 2022" butuh ruang lebih dari panjang isinya sendiri
+  if n == 4 then
+    local h = pandoc.utils.stringify(t.head.rows[1].cells[n].contents)
+    if h == "Source" or h == "Sumber" then
+      total = total - lens[n]
+      lens[n] = lens[n] * 1.18
+      total = total + lens[n]
+    end
+  end
   for i = 1, n do
     local al = t.colspecs[i][1]
     if al == "AlignDefault" or al == pandoc.AlignDefault then al = pandoc.AlignLeft end
