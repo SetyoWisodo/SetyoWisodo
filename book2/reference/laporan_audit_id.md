@@ -6,12 +6,12 @@ Dihasilkan otomatis oleh `book2/tools/audit_rujukan.py`.
 
 | Metrik | Nilai | Ambang rujukan | Status |
 |---|---:|---:|---|
-| Kata | 66.568 | — | — |
+| Kata | 71.659 | — | — |
 | Sitasi dalam teks | 321 | ≥ 1 per 500 kata | lolos |
-| Sitasi per 1.000 kata | 4.82 | ≥ 2,0 | lolos |
+| Sitasi per 1.000 kata | 4.48 | ≥ 2,0 | lolos |
 | Sumber unik | 104 | ≥ 40 | lolos |
 | Sitasi yatim (tak ada di bibliografi) | 0 | 0 | lolos |
-| Kalimat berangka tanpa sumber | 41 | ≤ 66 | lolos |
+| Kalimat berangka tanpa sumber | 41 | ≤ 71 | lolos |
 | Klaim di buku besar bukti | 145 | ≥ 120 | lolos |
 | Klaim terverifikasi | 145 | semua | lolos |
 
@@ -105,4 +105,3 @@ Total: **41** kalimat.
 - Proyeksi muka laut "0,3 sampai 1,0 meter pada 2100" bukan kegagalan sains; ia keluaran jujur dari model-model yang tidak sepakat.
 - Kota yang menerima standar periode ulang 100 tahun sedang menerima sejumlah kematian tertentu.
 - Kota yang menerima standar 1.000 tahun sedang membelanjakan lebih banyak untuk menerima lebih sedikit.
-

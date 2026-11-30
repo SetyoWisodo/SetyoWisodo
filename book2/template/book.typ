@@ -6,10 +6,12 @@
 
 #let serif = ("Tinos", "Times New Roman", "DejaVu Serif", "Serif")
 #let sans = ("Tinos", "Times New Roman", "DejaVu Serif", "Serif")
-#let accent = rgb("#1f5f8b")
-#let warm = rgb("#c26a1b")
+// Palet monokrom, mengikuti interior Surviving the Future: hanya hitam untuk
+// teks judul dan abu netral untuk teks sekunder. Tidak ada warna biru/oranye.
+#let accent = rgb("#1b1b1b")
+#let warm = rgb("#3b3b3b")
 #let ink = rgb("#1b1b1b")
-#let muted = rgb("#5b6470")
+#let muted = rgb("#5a5a5a")
 
 // ---------- labels / strings per language ----------
 #let L = (
@@ -21,7 +23,7 @@
 
 // ---------- helpers used by generated content ----------
 #let callout(title: none, kind: "note", body) = {
-  let col = if kind == "action" { warm } else if kind == "local" { rgb("#2e7d4f") } else { accent }
+  let col = if kind == "action" { warm } else { accent }
   block(
     width: 100%, breakable: true, inset: (x: 11pt, y: 9pt), radius: 2pt,
     fill: col.lighten(92%), stroke: (left: 2.4pt + col),
@@ -37,29 +39,17 @@
 }
 
 // ---------- sitasi ----------
-#let cite-group(keys) = {
-  context {
-    let marks = query(<citekey>)
-    let nums = ()
-    for k in keys {
-      let pos = marks.position(m => m.value == k)
-      if pos != none { nums.push(pos + 1) }
-    }
-    if nums.len() > 0 {
-      text(size: 7pt, baseline: 0.34em, fill: accent, nums.map(str).join(","))
-    } else {
-      text(size: 7pt, baseline: 0.34em, fill: warm, "?")
-    }
-  }
-  // Metadata dibungkus box selebar 0pt supaya tidak memicu spasi di
-  // sekitar nomor sitasi (blok konten inline memberi jarak).
-  for k in keys { box(width: 0pt)[#metadata(k) <citekey>] }
-}
+// Gaya rujukan dalam paragraf: (Penulis, tahun) seperti Surviving the Future.
+// Huruf miring untuk nama jurnal dipakai di daftar pustaka, bukan di badan teks.
+#let cite-ref(label) = text(size: 12pt, fill: ink, "(" + label + ")")
+// Penanda kunci asli untuk build.py; tidak menghasilkan keluaran visual.
+#let cite-key(keys) = {}
 
-#let bibentry(n: 0, body) = block(breakable: true, below: 0.42em, [
-  #grid(columns: (2.2em, 1fr), column-gutter: 2pt,
-    text(size: 9pt, fill: muted, [#n]),
-    text(size: 9pt, body))
+// Entri daftar pustaka gaya Surviving the Future: tanpa nomor, 10,5 pt,
+// rata kiri, jarak antar-entri lega. Pengurutan alfabetis dilakukan build.py.
+#let bibentry(body) = block(breakable: true, below: 6pt, [
+  #set par(justify: false, leading: 0.58em, first-line-indent: 0pt)
+  #text(size: 10.5pt, body)
 ])
 
 #let lead(body) = block(above: 0.2em, below: 1.4em)[
@@ -191,6 +181,10 @@
   show figure.where(kind: image): set text(size: 9.5pt, fill: ink.lighten(20%))
   show figure.where(kind: image): set par(justify: false, leading: 0.58em)
   show figure.caption: set par(first-line-indent: 0pt)
+  // Tabel: tanpa pemenggalan kata, supaya label pendek seperti "UNDRR 2022"
+  // tidak pecah menjadi "UN-DRR".
+  show table: set text(hyphenate: false)
+  show table: set par(justify: false, first-line-indent: 0pt)
 
   // ---- headings ----
   set heading(numbering: (..nums) => if nums.pos().len() == 1 { numbering("1", ..nums) } else { none })

@@ -9,6 +9,7 @@
 local fmt = FORMAT
 local is_typst = fmt:match("typst") ~= nil
 local lang = "en"
+local cite_labels = {}
 
 local function tesc(s)
   s = s:gsub("\\", "\\\\"):gsub('"', '\\"')
@@ -73,6 +74,17 @@ end
 -- ---------------- filters ----------------
 function Meta(m)
   if m.lang then lang = pandoc.utils.stringify(m.lang) end
+  -- Label (Penulis, tahun) untuk gaya rujukan dalam paragraf, dibaca dari
+  -- berkas JSON yang ditulis build.py dari reference/bibliografi.csv.
+  if m["cite-labels"] then
+    local path = pandoc.utils.stringify(m["cite-labels"])
+    local fh = io.open(path, "r")
+    if fh then
+      local raw = fh:read("a")
+      fh:close()
+      cite_labels = pandoc.json.decode(raw) or {}
+    end
+  end
   return m
 end
 
@@ -101,13 +113,22 @@ end
 local cited = {}
 
 local function Cite(c)
-  if not is_typst then return nil end
-  local keys = {}
+  -- Gaya rujukan dalam paragraf: (Penulis, tahun), seperti Surviving the Future,
+  -- bukan nomor yang menunjuk ke daftar pustaka.
+  local labels, keys_src = {}, {}
   for _, k in ipairs(c.citations) do
-    keys[#keys + 1] = k.id:gsub("^@", "")
+    local key = k.id:gsub("^@", "")
+    keys_src[#keys_src + 1] = key
+    labels[#labels + 1] = cite_labels[key] or key
   end
-  return { pandoc.RawInline("typst", string.format('#cite-group(("%s",))',
-    table.concat(keys, '", "'))) }
+  if is_typst then
+    -- #cite-key menandai kunci asli untuk build.py (tidak tercetak);
+    -- #cite-ref mencetak label (Penulis, tahun).
+    return { pandoc.RawInline("typst", string.format('#cite-key("%s")#cite-ref("%s")',
+      tesc(table.concat(keys_src, "; ")), tesc(table.concat(labels, "; ")))) }
+  end
+  return { pandoc.RawInline("html", string.format('<span class="citation">(%s)</span>',
+    table.concat(labels, "; "))) }
 end
 
 local function Div(d)
@@ -192,7 +213,8 @@ local function Table(t)
   scan(t.head.rows)
   for _, b in ipairs(t.bodies) do scan(b.body) end
   local total = 0
-  for i = 1, n do lens[i] = math.min(math.max(lens[i], 8), 60); total = total + lens[i] end
+  -- lantai lebar kolom 12 karakter: kolom pendek seperti "Source" tetap terbaca
+  for i = 1, n do lens[i] = math.min(math.max(lens[i], 12), 60); total = total + lens[i] end
   for i = 1, n do
     local al = t.colspecs[i][1]
     if al == "AlignDefault" or al == pandoc.AlignDefault then al = pandoc.AlignLeft end

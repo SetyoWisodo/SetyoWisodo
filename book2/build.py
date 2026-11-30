@@ -76,6 +76,32 @@ def baca_indeks(lang: str) -> list[tuple[str, str]]:
     return out
 
 
+def label_sitasi() -> pathlib.Path:
+    """Tulis peta kunci -> "(Penulis, tahun)" untuk gaya rujukan dalam paragraf."""
+    csv_path = REF / "bibliografi.csv"
+
+    def nama_ringkas(penulis: str) -> str:
+        p = penulis.strip()
+        if "," in p:  # format "Famili, Inisial."
+            fam = p.split(",")[0].strip()
+            rest = p.split(",", 1)[1]
+            if "et al." in rest:
+                return fam + " et al."
+            if "&" in p:
+                return fam + " & " + p.split("&")[-1].strip().split(",")[0].strip()
+            return fam
+        return p  # nama lembaga
+
+    label = {}
+    with csv_path.open(encoding="utf-8") as fh:
+        for r in csv.DictReader(fh):
+            label[r["kunci"]] = f'{nama_ringkas(r["penulis"])}, {r["tahun"]}'
+    out = GEN / "cite-labels.json"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(label, ensure_ascii=False), encoding="utf-8")
+    return out
+
+
 def convert(md_file: pathlib.Path, out_file: pathlib.Path, lang: str) -> None:
     out_file.parent.mkdir(parents=True, exist_ok=True)
     text = pypandoc.convert_file(
@@ -85,6 +111,7 @@ def convert(md_file: pathlib.Path, out_file: pathlib.Path, lang: str) -> None:
         extra_args=[
             f"--lua-filter={TPL / 'filter.lua'}",
             f"--metadata=lang:{lang}",
+            f"--metadata=cite-labels:{label_sitasi()}",
             "--wrap=none",
         ],
     )
@@ -139,50 +166,45 @@ def extract_title(md_file: pathlib.Path) -> str:
 
 
 def sitasi_dipakai(gen_dir: pathlib.Path) -> list[str]:
-    """Kunci sitasi dalam urutan kemunculan, dari berkas typst hasil konversi."""
+    """Kunci sitasi yang dipakai, dibaca dari penanda #cite-key di berkas typst."""
     found: list[str] = []
-    pola_group = re.compile(r'cite-group\(\((.*?)\)\)', re.S)
-    pola_tunggal = re.compile(r'cite-ref\("([^"]+)"')
+    pola = re.compile(r'cite-key\("([^"]+)"\)')
     for f in sorted(gen_dir.glob("*.typ")):
         if f.name.startswith("zz-"):
             continue
-        isi = f.read_text(encoding="utf-8")
-        for m in pola_group.finditer(isi):
-            for raw in re.findall(r'"([^"]+)"', m.group(1)):
-                k = raw.lstrip("@")
+        for m in pola.finditer(f.read_text(encoding="utf-8")):
+            for k in m.group(1).split("; "):
+                k = k.strip().lstrip("@")
                 if k and k not in found:
                     found.append(k)
-        for m in pola_tunggal.finditer(isi):
-            k = m.group(1).lstrip("@")
-            if k not in found:
-                found.append(k)
     return found
 
 
+
 def tulis_pustaka(gen_dir: pathlib.Path) -> int:
+    """Daftar pustaka gaya Surviving the Future: alfabetis, tanpa nomor,
+    'Famili, Inisial. tahun. Judul (miring). Penerbit. doi:…'."""
     csv_path = REF / "bibliografi.csv"
     if not csv_path.exists():
         return 0
     with csv_path.open(encoding="utf-8") as fh:
         bib = {r["kunci"]: r for r in csv.DictReader(fh)}
-    urut = sitasi_dipakai(gen_dir)
+    terpakai = set(sitasi_dipakai(gen_dir))
+    urut = sorted(
+        (k for k in terpakai if k in bib),
+        key=lambda k: (bib[k]["penulis"].lower().replace("’", "'"),
+                       bib[k]["tahun"], bib[k]["kunci"] if "kunci" in bib[k] else ""),
+    )
     baris = []
-    for i, k in enumerate(urut, 1):
-        r = bib.get(k)
-        if not r:
-            baris.append(f'#bibentry(n: {i})[entri bibliografi tidak ditemukan: {k}]')
-            continue
+    for k in urut:
+        r = bib[k]
         nama = r.get("penulis", "")
         tahun, judul, terbit = r["tahun"], r["judul"], r["penerbit"]
-        nama_rapi = nama[:-1] if nama.endswith(".") else nama
-        # Identifier (DOI/ISBN) dicetak supaya entri bisa dilacak langsung,
-        # bukan hanya lewat judul. Format: "doi:10.x/y" atau "ISBN 978-…".
         ident = (r.get("identifier") or "").strip()
         if ident and not ident.lower().startswith("isbn"):
-            # tmpelkan sebagai pranala supaya bisa diklik di PDF
             if not ident.lower().startswith("doi:"):
                 ident = "doi:" + ident
-            tautan = ident[4:] if ident.lower().startswith("doi:") else ident
+            tautan = ident[4:]
             ident_typ = (f' #link("https://doi.org/{esc(tautan)}")'
                          f'[#text(fill: ink)[{esc(ident)}]]')
         elif ident:
@@ -190,7 +212,7 @@ def tulis_pustaka(gen_dir: pathlib.Path) -> int:
         else:
             ident_typ = ""
         baris.append(
-            f'#bibentry(n: {i})[{nama_rapi}. {tahun}. #emph[{judul}]. {terbit}.{ident_typ}]')
+            f'#bibentry[{esc(nama)} {esc(tahun)}. #emph[{esc(judul)}]. {esc(terbit)}.{ident_typ}]')
     gen_dir.joinpath("zz-pustaka.typ").write_text(
         '#import "../../template/book.typ": *\n' + "\n".join(baris), encoding="utf-8")
     return len(urut)

@@ -27,15 +27,17 @@ menyusul. Turunan Bab 1 *Surviving the Future* yang dibedah menjadi 17 bab dalam
 | | 17 | Reading the Claims: How to Judge a Climate Promise | Membaca Klaim |
 
 Tiap bab: kasus pembuka → mekanisme → bukti → **kotak metode** → kontra-kasus →
-**"What would prove this chapter wrong"** → daftar baca.
+**"What would prove this chapter wrong"** → **tabel "Indicators to watch"**
+(nilai terakhir, ambang yang membatalkan kesimpulan bab, sumber) → **"What to do"**
+(aksi antisipasi/adaptasi) → daftar baca.
 
 ## Status
 
 | | Inggris | Indonesia |
 |---|---|---|
 | Berkas bab ditulis | 19/19 | 19/19 |
-| Kata (sumber .md) | 77.488 | 66.568 |
-| Halaman PDF | 210 | 223 |
+| Kata (sumber .md) | 83.256 | 71.659 |
+| Halaman PDF | 229 | 246 |
 | Gambar ber-kredit | 7 | 7 |
 | Seksi H2 per bab | 10-12 | 10-12 |
 | Median kata per seksi | 406 | 406 |
@@ -76,8 +78,10 @@ Toolchain tidak persisten di sandbox; pasang ulang tiap sesi baru.
 - `src/id/` — `00-pengantar`, `02-bab01`…`99-pustaka`
 - `template/book.typ` — **A4, Tinos 12 pt, margin 30/40/30/30, indentasi 12,7 mm**
   (format yang sama dengan *Surviving the Future*), `#part-page(blurb:)`
-- `template/filter.lua` — `::: {.box}`, `::: lead`, `::: {.part}`, `[@a; @b]` → `#cite-group`
-- `reference/bibliografi.csv` — 87 entri; `reference/klaim.csv` — 145 klaim
+- `template/filter.lua` — `::: {.box}`, `::: lead`, `::: {.part}`,
+  `[@a; @b]` → `#cite-ref("Label, th; …")` + `#cite-key(...)` (penulis–tahun, gaya
+  *Surviving the Future*; label dari `.gen/cite-labels.json`)
+- `reference/bibliografi.csv` — 104 entri; `reference/klaim.csv` — 145 klaim
 - `reference/BLUEPRINT_EN.md` — kerangka, gaya, aturan sumber
 - `tools/audit_rujukan.py` — audit kepadatan sitasi, yatim, angka tanpa sumber
 - `gambar/` — 7 gambar final (lebar 1800 px, kredit tercetak di dalam gambar),
@@ -87,10 +91,13 @@ Toolchain tidak persisten di sandbox; pasang ulang tiap sesi baru.
 
 ## Angka
 
-- **EN** — 210 hlm, 77.488 kata, 322 sitasi, 104 sumber, 0 yatim,
-  8 kalimat berangka tanpa sumber. `publish/en.pdf` 6.443.164 B.
-- **ID** — 223 hlm, 66.568 kata, 321 sitasi, 104 sumber, 0 yatim,
-  41 kalimat berangka tanpa sumber. `publish/id.pdf` 6.419.334 B.
+- **EN** — 229 hlm, 83.256 kata, 322 sitasi, 104 sumber, 0 yatim,
+  8 kalimat berangka tanpa sumber. `publish/en.pdf` 6.608.087 B.
+- **ID** — 246 hlm, 71.659 kata, 321 sitasi, 104 sumber, 0 yatim,
+  41 kalimat berangka tanpa sumber. `publish/id.pdf` 6.582.721 B.
+- Gaya rujukan: penulis–tahun dalam tanda kurung di dalam paragraf, daftar pustaka
+  alfabetis tanpa nomor (mengikuti *Surviving the Future*). Seluruh teks monokrom;
+  tidak ada teks biru (tautan DOI dicetak sebagai teks biasa).
 - Turunan (berisi 7 gambar isi): EPUB 4.998 KB (EN) / 5.002 KB (ID);
   DOCX 4.872 KB / 4.859 KB; sampul JPG 200.908 B / 209.746 B.
 
