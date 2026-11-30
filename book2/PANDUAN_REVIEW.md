@@ -1,9 +1,9 @@
 # Panduan Review — Understanding Crisis
 
-*Why Climate Disasters Are Social Disasters* · 17 bab · 210 halaman (EN)
+*Why Climate Disasters Are Social Disasters* · 17 bab · 229 halaman (EN)
 
 Berkas ini untuk memandu review, bukan bagian dari buku. Ia menunjuk halaman
-tertentu supaya penilaian tidak berubah menjadi pembacaan 210 halaman tanpa arah.
+tertentu supaya penilaian tidak berubah menjadi pembacaan 229 halaman tanpa arah.
 
 ---
 
@@ -27,7 +27,7 @@ kedengarannya rigor? Ini kelemahan paling umum pada buku berargumen, dan paling
 mudah diperiksa tanpa membaca seluruh bab.
 
 **2. Apakah buktinya cukup untuk klaim sekuat itu.**
-Bab 1 (hlm. 15) membangun kerangka bahaya–paparan–kerentanan. Bab 2 (hlm. 31)
+Bab 1 (hlm. 12) membangun kerangka bahaya–paparan–kerentanan. Bab 2 (hlm. 26)
 berargumen bahwa krisis datang sebagai rantai, bukan pukulan tunggal. Kalau
 kerangka di dua bab ini lemah, seluruh buku ikut lemah.
 
@@ -44,23 +44,25 @@ daftar pustaka, dan periksa apakah buku melaporkannya dengan tepat.
 |---|---|---|---|
 | — | Pengantar | 5 | Kalimat yang diuji |
 | I — Diagnosis | 1. Hazard, Exposure, Vulnerability | 12 | Kerangka dasar |
-| | 2. Crisis Does Not Arrive as a Single Blow | 24 | Rantai kegagalan |
-| | 3. Indonesia as Reader, Not Example | 36 | Kasus Indonesia |
-| II — Kerentanan | 4. Heat, the Invisible Killer | 48 | Panas |
-| | 5. Water: Too Much, Too Little | 61 | Air, tanggul, amblesan |
-| | 6. Food: One Harvest, a Price Elsewhere | 73 | Pangan |
-| | 7. Disease That Moves | 84 | Penyakit |
-| III — Kapasitas | 8. Money: Who Counts as Worth Saving | 95 | Asuransi, bantuan |
-| | 9. Infrastructure as a Chain | 106 | Infrastruktur |
-| | 10. Social Capital | 117 | Modal sosial |
-| | 11. Knowledge: Forecasts That Do Not Arrive | 127 | Peringatan dini |
-| IV — Pilihan | 12. Displacement | 138 | Perpindahan |
-| | 13. Justice: Who Emits, Who Absorbs | 151 | Keadilan |
-| | 14. Uncertainty | 162 | Ketidakpastian |
-| V — Tindakan | 15. Households | 173 | Rumah tangga |
-| | 16. Communities and Cities | 183 | Kota |
-| | 17. Reading the Claims | 193 | Cara menilai janji iklim |
-| — | Catatan sumber & gambar | 207 | Kredit, batas pengetahuan |
+| | 2. Crisis Does Not Arrive as a Single Blow | 26 | Rantai kegagalan |
+| | 3. Indonesia as Reader, Not Example | 39 | Kasus Indonesia |
+| II — Kerentanan | 4. Heat, the Invisible Killer | 52 | Panas |
+| | 5. Water: Too Much, Too Little | 66 | Air, tanggul, amblesan |
+| | 6. Food: One Harvest, a Price Elsewhere | 79 | Pangan |
+| | 7. Disease That Moves | 91 | Penyakit |
+| III — Kapasitas | 8. Money: Who Counts as Worth Saving | 103 | Asuransi, bantuan |
+| | 9. Infrastructure as a Chain | 115 | Infrastruktur |
+| | 10. Social Capital | 127 | Modal sosial |
+| | 11. Knowledge: Forecasts That Do Not Arrive | 138 | Peringatan dini |
+| IV — Pilihan | 12. Displacement | 150 | Perpindahan |
+| | 13. Justice: Who Emits, Who Absorbs | 164 | Keadilan |
+| | 14. Uncertainty | 176 | Ketidakpastian |
+| V — Tindakan | 15. Households | 188 | Rumah tangga |
+| | 16. Communities and Cities | 199 | Kota |
+| | 17. Reading the Claims | 210 | Cara menilai janji iklim |
+| — | Daftar pustaka | 221 | 104 entri, gaya penulis–tahun |
+| — | Catatan sumber & gambar | 226 | Kredit, batas pengetahuan |
+| — | Indeks | 229 | 35 istilah |
 
 Nomor halaman mengikuti PDF edisi Inggris.
 
@@ -70,12 +72,14 @@ Nomor halaman mengikuti PDF edisi Inggris.
 
 Angka ini hasil audit terakhir, bukan klaim pemasaran:
 
-- **77.488 kata**, 322 sitasi dalam teks, 104 sumber unik, 0 sitasi yatim
-- **4,16 sitasi per 1.000 kata** (ambang yang dipakai buku: 2,0)
+- **83.256 kata**, 322 sitasi dalam teks, 104 sumber unik, 0 sitasi yatim
+- **3,87 sitasi per 1.000 kata** (ambang yang dipakai buku: 2,0)
 - **145 klaim** di buku besar bukti, seluruhnya tertelusur ke sumber
 - **104 entri bibliografi**, semuanya dikutip di teks, 70 di antaranya ber-DOI
 - **7 gambar**, semuanya domain publik atau CC, kredit tercetak di dalam gambar
 - **8 kalimat berangka tanpa sumber** (edisi Indonesia: 41)
+- **17 dari 17 bab** memuat tabel indikator (nilai terakhir, ambang revisi, sumber)
+  dan seksi aksi; **229 halaman** (EN) / **247 halaman** (ID)
 
 ## Batas yang harus Anda ketahui sebelum menilai
 
@@ -92,7 +96,7 @@ Afiliasi penulis: tidak ada.
 
 ## Kalau Anda hanya punya satu jam
 
-Baca berurutan: **hlm. 5–12** (pengantar), lalu **hlm. 15–30** (Bab 1 utuh),
+Baca berurutan: **hlm. 5–11** (pengantar), lalu **hlm. 12–25** (Bab 1 utuh),
 lalu seksi *"What would prove this chapter wrong"* di lima bab yang paling Anda
 kuasai. Itu cukup untuk menilai apakah buku ini berargumen atau hanya
 merangkum.
@@ -104,7 +108,7 @@ merangkum.
 | `Understanding_Crisis_en.pdf` | membaca dan menandai — tata letak final (A4, format sama dengan *Surviving the Future*) |
 | `Understanding_Crisis_en.docx` | memberi komentar langsung di Word/Google Docs |
 | `Understanding_Crisis_en.epub` | membaca di ponsel/e-reader |
-| `Memahami_Krisis_id.pdf` | pembanding bahasa Indonesia, 223 hlm |
+| `Memahami_Krisis_id.pdf` | pembanding bahasa Indonesia, 247 hlm |
 
 Edisi Indonesia bukan terjemahan mesin: strukturnya sepadan 17/17 bab dan
 dipakai sebagai pemeriksa silang saat menyunting.
