@@ -1,9 +1,9 @@
 # Panduan Review — Understanding Crisis
 
-*Why Climate Disasters Are Social Disasters* · 17 bab · 221 halaman (EN)
+*Why Climate Disasters Are Social Disasters* · 17 bab · 223 halaman (EN)
 
 Berkas ini untuk memandu review, bukan bagian dari buku. Ia menunjuk halaman
-tertentu supaya penilaian tidak berubah menjadi pembacaan 276 halaman tanpa arah.
+tertentu supaya penilaian tidak berubah menjadi pembacaan 223 halaman tanpa arah.
 
 ---
 
@@ -51,16 +51,16 @@ daftar pustaka, dan periksa apakah buku melaporkannya dengan tepat.
 | | 6. Food: One Harvest, a Price Elsewhere | 77 | Pangan |
 | | 7. Disease That Moves | 89 | Penyakit |
 | III — Kapasitas | 8. Money: Who Counts as Worth Saving | 101 | Asuransi, bantuan |
-| | 9. Infrastructure as a Chain | 111 | Infrastruktur |
-| | 10. Social Capital | 123 | Modal sosial |
-| | 11. Knowledge: Forecasts That Do Not Arrive | 133 | Peringatan dini |
-| IV — Pilihan | 12. Displacement | 145 | Perpindahan |
-| | 13. Justice: Who Emits, Who Absorbs | 159 | Keadilan |
-| | 14. Uncertainty | 171 | Ketidakpastian |
-| V — Tindakan | 15. Households | 183 | Rumah tangga |
-| | 16. Communities and Cities | 193 | Kota |
-| | 17. Reading the Claims | 203 | Cara menilai janji iklim |
-| — | Catatan sumber & gambar | 213 | Kredit, batas pengetahuan |
+| | 9. Infrastructure as a Chain | 113 | Infrastruktur |
+| | 10. Social Capital | 125 | Modal sosial |
+| | 11. Knowledge: Forecasts That Do Not Arrive | 135 | Peringatan dini |
+| IV — Pilihan | 12. Displacement | 147 | Perpindahan |
+| | 13. Justice: Who Emits, Who Absorbs | 161 | Keadilan |
+| | 14. Uncertainty | 173 | Ketidakpastian |
+| V — Tindakan | 15. Households | 185 | Rumah tangga |
+| | 16. Communities and Cities | 195 | Kota |
+| | 17. Reading the Claims | 205 | Cara menilai janji iklim |
+| — | Catatan sumber & gambar | 219 | Kredit, batas pengetahuan |
 
 Nomor halaman mengikuti PDF edisi Inggris.
 
@@ -70,10 +70,10 @@ Nomor halaman mengikuti PDF edisi Inggris.
 
 Angka ini hasil audit terakhir, bukan klaim pemasaran:
 
-- **76.911 kata**, 289 sitasi dalam teks, 71 sumber unik, 0 sitasi yatim
-- **3,76 sitasi per 1.000 kata** (ambang yang dipakai buku: 2,0)
+- **77.488 kata**, 322 sitasi dalam teks, 104 sumber unik, 0 sitasi yatim
+- **4,16 sitasi per 1.000 kata** (ambang yang dipakai buku: 2,0)
 - **145 klaim** di buku besar bukti, seluruhnya tertelusur ke sumber
-- **104 entri bibliografi**, 70 di antaranya ber-DOI/ISBN
+- **104 entri bibliografi**, semuanya dikutip di teks, 70 di antaranya ber-DOI
 - **7 gambar**, semuanya domain publik atau CC, kredit tercetak di dalam gambar
 - **8 kalimat berangka tanpa sumber** (edisi Indonesia: 41)
 
@@ -84,8 +84,9 @@ menguji klaimnya; yang ada baru aparatus (falsifikasi, sitasi, audit angka).
 Karena itu *"buku rujukan akademik"* baru berlaku sejauh aparatusnya, belum
 sejauh penilaian sejawat.
 
-**ISBN di halaman hak cipta belum terdaftar** di Perpusnas. Nomornya sah secara
-digit cek tetapi fiktif — jangan dianggap nomor resmi. DOI juga belum ada.
+**ISBN di halaman hak cipta sengaja dikosongkan** (`ISBN (paperback): ______`),
+mengikuti konvensi *Surviving the Future*. Tidak ada nomor yang dikarang; nomor
+diisi hanya setelah terdaftar di Perpusnas. DOI juga belum ada.
 
 Afiliasi penulis: tidak ada.
 

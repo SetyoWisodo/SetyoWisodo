@@ -78,7 +78,8 @@ edition attempts.
 
 Before the argument, the arithmetic. Global mean surface temperature reached about 1.55 °C above the
 1850–1900 baseline in 2024, and about 1.43 °C in 2025 — the dip caused by the end of El Niño, not by
-policy [@wmo2025]. Atmospheric CO₂ reached roughly 422.8 ppm [@noaa2025]. In the quarter-century to
+policy [@wmo2025]. The run began in 2023, which the WMO's annual statement put at about 1.45 °C, the
+warmest year on record at the time [@wmo2023]. Atmospheric CO₂ reached roughly 422.8 ppm [@noaa2025]. In the quarter-century to
 2024, weather-related disasters killed an average of roughly 12,000 people a year, against roughly
 485,000 a year in the 1920s, on a planet with four times the population [@cred2023]. Reported
 economic losses, by contrast, have risen steadily [@undrr2022].

@@ -34,13 +34,13 @@ Tiap bab: kasus pembuka → mekanisme → bukti → **kotak metode** → kontra-
 | | Inggris | Indonesia |
 |---|---|---|
 | Berkas bab ditulis | 19/19 | 19/19 |
-| Kata (sumber .md) | 76.911 | 66.145 |
-| Halaman PDF | 221 | 243 |
+| Kata (sumber .md) | 77.488 | 66.568 |
+| Halaman PDF | 223 | 243 |
 | Gambar ber-kredit | 7 | 7 |
 | Seksi H2 per bab | 10-12 | 10-12 |
 | Median kata per seksi | 406 | 406 |
-| Sitasi dalam teks | 289 | 288 |
-| Sumber unik dikutip | 71 | 71 |
+| Sitasi dalam teks | 322 | 321 |
+| Sumber unik dikutip | 104 | 104 |
 | Sitasi yatim | 0 | 0 |
 | Kalimat berangka tanpa sumber | 8 | 41 |
 | Klaim di buku besar bukti | 145 | 145 |
@@ -87,10 +87,10 @@ Toolchain tidak persisten di sandbox; pasang ulang tiap sesi baru.
 
 ## Angka
 
-- **EN** — 221 hlm, 76.911 kata, 289 sitasi, 71 sumber, 0 yatim,
-  8 kalimat berangka tanpa sumber. `publish/en.pdf` 6.395.819 B.
-- **ID** — 243 hlm, 66.145 kata, 288 sitasi, 71 sumber, 0 yatim,
-  41 kalimat berangka tanpa sumber. `publish/id.pdf` 6.375.610 B.
+- **EN** — 223 hlm, 77.488 kata, 322 sitasi, 104 sumber, 0 yatim,
+  8 kalimat berangka tanpa sumber. `publish/en.pdf` 6.449.719 B.
+- **ID** — 243 hlm, 66.568 kata, 321 sitasi, 104 sumber, 0 yatim,
+  41 kalimat berangka tanpa sumber. `publish/id.pdf` 6.429.350 B.
 - Turunan (berisi 7 gambar isi): EPUB 4.998 KB (EN) / 5.002 KB (ID);
   DOCX 4.872 KB / 4.859 KB; sampul JPG 200.908 B / 209.746 B.
 
@@ -127,14 +127,14 @@ tercatat di `gambar/manifes.json` (berkas sumber, lisensi, catatan).
 
 | Berkas | Isi |
 |---|---|
-| `reference/bibliografi.csv` | 90 entri; 56 ber-identifier (DOI/ISBN) yang sudah dicetak di daftar pustaka |
+| `reference/bibliografi.csv` | 104 entri, semuanya dikutip di teks; 70 ber-identifier (DOI) yang dicetak di daftar pustaka |
 | `reference/klaim.csv` | 145 klaim, tiap baris dengan kunci sumber, tingkat keyakinan, dan catatan verifikasi |
 | `reference/indeks.csv` | 35 istilah indeks (EN/ID) dengan pola pengenalan |
 | `reference/reviewer.csv` | catatan penelaah eksternal; kosong kecuali ada yang benar-benar membaca |
 | `CITATION.cff` | metadata sitasi mesin-baca (GitHub "Cite this repository") |
 | `REVIEW_PACK.md` | paket undangan penelaah: tiga pertanyaan, apa yang tidak diminta, cara mencatat hasil |
-| `publish/*.pdf` | PDF final; halaman hak cipta memuat ISBN dan blok "How to cite" |
-| `publish/*.epub` | EPUB dengan `dc:identifier` = ISBN |
+| `publish/*.pdf` | PDF final; halaman hak cipta memuat blok ISBN (garis kosong, belum terdaftar) dan "How to cite" |
+| `publish/*.epub` | EPUB dengan `dc:identifier` internal (`Understanding-Crisis-2026-en/id`); ISBN diisi setelah registrasi |
 
 ## Yang belum ada, dan apa yang dibutuhkan
 
@@ -143,10 +143,10 @@ Ini daftar jujur, bukan daftar rencana.
 1. **Peer review.** Belum ada. Dua nama di `reviewer.csv` bukan peer review; yang dibutuhkan
    adalah dua pembaca independen yang menjawab tiga pertanyaan di `REVIEW_PACK.md` dan
    hasilnya dicatat. Tanpa itu, klaim "buku rujukan akademik" hanya bisa sejauh aparatus.
-2. **ISBN benar-benar terdaftar.** ISBN di halaman hak cipta dan `CITATION.cff`
-   (`978-602-12345-1-8` / `978-602-12345-2-5`) adalah pola 978-602 yang sah secara digit cek,
-   tetapi **belum diregistrasi** ke Perpusnas. Nomor registran fiktif tidak boleh dipakai untuk
-   jualan; setelah registrasi, ganti di `meta_id.json`, `meta_en.json`, dan `CITATION.cff`.
+2. **ISBN benar-benar terdaftar.** Halaman hak cipta kini hanya memuat garis kosong
+   (`ISBN (paperback): ______`), mengikuti *Surviving the Future*; tidak ada nomor karangan.
+   Setelah registrasi di Perpusnas, isi `isbn` di `meta_id.json` / `meta_en.json`
+   (dan tambahkan kembali `isbn:` di `CITATION.cff`), lalu bangun ulang.
 3. **DOI buku.** `meta_*.json` punya field `doi` kosong; ia hanya dicetak kalau diisi.
    Deposit Zenodo/OSF butuh akun dan unggahan manual.
 4. **Afiliasi penulis.** Tidak ada. Ditulis apa adanya di halaman hak cipta dan paket review.
@@ -167,7 +167,8 @@ Sembilan temuan penelaah dikerjakan sebagai berikut.
 | M10/M12 teks usang | "nineteen chapters" -> seventeen; "five times" -> seven | — |
 | M6 24 subjudul/bab | **selesai** — 408 H2 digabung menjadi 186 seksi (10-12/bab, median 406 kata); subjudul lama jadi H3; paritas EN/ID 17/17 | isi tidak berubah (diverifikasi kata per kata) |
 
-Kejujuran angka: 77.108 kata (EN), 289 sitasi, 71 sumber, 0 yatim, 145/145 klaim terverifikasi.
-Kepadatan 3,75/1.000 (EN) dan 4,35/1.000 (ID). ISBN masih belum diregistrasi; belum ada peer review.
+Kejujuran angka: 77.488 kata (EN), 322 sitasi, 104 sumber, 0 yatim, 145/145 klaim terverifikasi.
+Kepadatan 4,16/1.000 (EN) dan 4,82/1.000 (ID). ISBN sengaja dibiarkan belum terdaftar
+(garis kosong di halaman hak cipta, mengikuti *Surviving the Future*); belum ada peer review.
 Audit atribusi 240 kalimat: 6 sumber baru (`worldbank2021`, `npr2021texas`, `habibullah2012`,
 `nahar2022`, `headey2008`, `fao2023beras`), rincian di `reference/audit_sitasi.json`.

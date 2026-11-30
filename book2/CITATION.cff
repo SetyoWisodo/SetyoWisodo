@@ -9,7 +9,6 @@ year: 2026
 publisher:
   name: "Independently published"
 language: en
-isbn: "978-602-12345-2-5"
 keywords:
   - climate crisis
   - vulnerability
@@ -35,4 +34,3 @@ references:
     publisher:
       name: "Independently published"
     language: id
-    isbn: "978-602-12345-1-8"

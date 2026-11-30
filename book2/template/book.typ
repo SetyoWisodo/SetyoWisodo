@@ -51,7 +51,9 @@
       text(size: 7pt, baseline: 0.34em, fill: warm, "?")
     }
   }
-  for k in keys { [#metadata(k) <citekey>] }
+  // Metadata dibungkus box selebar 0pt supaya tidak memicu spasi di
+  // sekitar nomor sitasi (blok konten inline memberi jarak).
+  for k in keys { box(width: 0pt)[#metadata(k) <citekey>] }
 }
 
 #let bibentry(n: 0, body) = block(breakable: true, below: 0.42em, [

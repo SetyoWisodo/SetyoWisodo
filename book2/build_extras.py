@@ -45,7 +45,9 @@ def meta_yaml(meta: dict, lang: str) -> pathlib.Path:
         f'date: "{meta["year"]}"\n'
         f'publisher: "{meta["publisher"]}"\n'
         f'rights: "{meta["copyright"]["rights_short"]}"\n'
-        f'identifier: "ISBN {meta.get("isbn","")}"\n'
+        # dc:identifier wajib ada di EPUB. Bila ISBN belum terdaftar, pakai
+        # pengenal internal buku, bukan nomor yang belum ada.
+        f'identifier: "{("ISBN " + meta["isbn"]) if meta.get("isbn") else "Understanding-Crisis-2026-" + lang}"\n'
         f'description: "{meta["back_cover"]["paragraphs"][0]}"\n'
         f'subject: [{", ".join(json.dumps(k) for k in meta["keywords"])}]\n'
         f'toc-title: "{meta["contents_label"]}"\n'
