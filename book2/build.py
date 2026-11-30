@@ -304,7 +304,10 @@ def build(lang: str, out_pdf: pathlib.Path) -> pathlib.Path:
         isi = (gen / "zz-pustaka.typ").read_text(encoding="utf-8")
         isi = "\n".join(l for l in isi.splitlines() if not l.startswith("#import"))
         judul = "Daftar Pustaka" if lang == "id" else "References"
-        pustaka_isi = (f'\n#pagebreak(to: "odd", weak: true)\n'
+        # Daftar pustaka mulai di halaman baru, tanpa memaksa halaman ganjil:
+        # memaksa ganjil meninggalkan satu halaman kosong setiap kali bab
+        # terakhir kebetulan berakhir di halaman ganjil.
+        pustaka_isi = (f'\n#pagebreak(weak: true)\n'
                        f'#heading(level: 1, numbering: none, outlined: true)[{judul}]\n'
                        f'#v(6pt)\n{isi}\n')
         print(f"pustaka: {n_bib} entri")

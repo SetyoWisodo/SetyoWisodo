@@ -35,7 +35,7 @@ Tiap bab: kasus pembuka → mekanisme → bukti → **kotak metode** → kontra-
 |---|---|---|
 | Berkas bab ditulis | 19/19 | 19/19 |
 | Kata (sumber .md) | 77.488 | 66.568 |
-| Halaman PDF | 223 | 243 |
+| Halaman PDF | 210 | 223 |
 | Gambar ber-kredit | 7 | 7 |
 | Seksi H2 per bab | 10-12 | 10-12 |
 | Median kata per seksi | 406 | 406 |
@@ -87,10 +87,10 @@ Toolchain tidak persisten di sandbox; pasang ulang tiap sesi baru.
 
 ## Angka
 
-- **EN** — 223 hlm, 77.488 kata, 322 sitasi, 104 sumber, 0 yatim,
-  8 kalimat berangka tanpa sumber. `publish/en.pdf` 6.449.719 B.
-- **ID** — 243 hlm, 66.568 kata, 321 sitasi, 104 sumber, 0 yatim,
-  41 kalimat berangka tanpa sumber. `publish/id.pdf` 6.429.350 B.
+- **EN** — 210 hlm, 77.488 kata, 322 sitasi, 104 sumber, 0 yatim,
+  8 kalimat berangka tanpa sumber. `publish/en.pdf` 6.443.164 B.
+- **ID** — 223 hlm, 66.568 kata, 321 sitasi, 104 sumber, 0 yatim,
+  41 kalimat berangka tanpa sumber. `publish/id.pdf` 6.419.334 B.
 - Turunan (berisi 7 gambar isi): EPUB 4.998 KB (EN) / 5.002 KB (ID);
   DOCX 4.872 KB / 4.859 KB; sampul JPG 200.908 B / 209.746 B.
 

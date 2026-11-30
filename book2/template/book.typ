@@ -69,7 +69,7 @@
 
 #let part-page(number: "", title: "", blurb: "", lang: "en") = {
   [#metadata("part-pad") <chend>]
-  pagebreak(to: "odd", weak: true)
+  pagebreak(weak: true)
   [#metadata(L.at(lang).part + " " + number) <partpage>]
   v(34%)
   align(center)[
@@ -203,7 +203,7 @@
       text(font: sans, size: 12pt, weight: "bold", fill: ink, it.body)
     } else {
       [#metadata("chapter-end") <chend>]
-      pagebreak(to: "odd", weak: true)
+      pagebreak(weak: true)
       v(0.9in)
       if it.numbering != none {
         block(below: 6pt, text(font: sans, size: 12pt, weight: "bold", tracking: 2.5pt, fill: accent,
@@ -351,7 +351,7 @@
   ]
   // ---- main matter ----
   [#metadata("front-end") <chend>]
-  pagebreak(to: "odd", weak: true)
+  pagebreak(weak: true)
   set page(numbering: "1")
   counter(page).update(1)
   state("hdr", true).update(true)
@@ -376,7 +376,7 @@
 }
 #let mainmatter(body) = {
   [#metadata("front-end") <chend>]
-  pagebreak(to: "odd", weak: true)
+  pagebreak(weak: true)
   set page(numbering: "1")
   counter(page).update(1)
   state("hdr", true).update(true)

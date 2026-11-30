@@ -1,9 +1,9 @@
 # Panduan Review — Understanding Crisis
 
-*Why Climate Disasters Are Social Disasters* · 17 bab · 223 halaman (EN)
+*Why Climate Disasters Are Social Disasters* · 17 bab · 210 halaman (EN)
 
 Berkas ini untuk memandu review, bukan bagian dari buku. Ia menunjuk halaman
-tertentu supaya penilaian tidak berubah menjadi pembacaan 223 halaman tanpa arah.
+tertentu supaya penilaian tidak berubah menjadi pembacaan 210 halaman tanpa arah.
 
 ---
 
@@ -43,24 +43,24 @@ daftar pustaka, dan periksa apakah buku melaporkannya dengan tepat.
 | Bagian | Bab | Halaman | Isi |
 |---|---|---|---|
 | — | Pengantar | 5 | Kalimat yang diuji |
-| I — Diagnosis | 1. Hazard, Exposure, Vulnerability | 13 | Kerangka dasar |
-| | 2. Crisis Does Not Arrive as a Single Blow | 25 | Rantai kegagalan |
-| | 3. Indonesia as Reader, Not Example | 37 | Kasus Indonesia |
-| II — Kerentanan | 4. Heat, the Invisible Killer | 51 | Panas |
-| | 5. Water: Too Much, Too Little | 65 | Air, tanggul, amblesan |
-| | 6. Food: One Harvest, a Price Elsewhere | 77 | Pangan |
-| | 7. Disease That Moves | 89 | Penyakit |
-| III — Kapasitas | 8. Money: Who Counts as Worth Saving | 101 | Asuransi, bantuan |
-| | 9. Infrastructure as a Chain | 113 | Infrastruktur |
-| | 10. Social Capital | 125 | Modal sosial |
-| | 11. Knowledge: Forecasts That Do Not Arrive | 135 | Peringatan dini |
-| IV — Pilihan | 12. Displacement | 147 | Perpindahan |
-| | 13. Justice: Who Emits, Who Absorbs | 161 | Keadilan |
-| | 14. Uncertainty | 173 | Ketidakpastian |
-| V — Tindakan | 15. Households | 185 | Rumah tangga |
-| | 16. Communities and Cities | 195 | Kota |
-| | 17. Reading the Claims | 205 | Cara menilai janji iklim |
-| — | Catatan sumber & gambar | 219 | Kredit, batas pengetahuan |
+| I — Diagnosis | 1. Hazard, Exposure, Vulnerability | 12 | Kerangka dasar |
+| | 2. Crisis Does Not Arrive as a Single Blow | 24 | Rantai kegagalan |
+| | 3. Indonesia as Reader, Not Example | 36 | Kasus Indonesia |
+| II — Kerentanan | 4. Heat, the Invisible Killer | 48 | Panas |
+| | 5. Water: Too Much, Too Little | 61 | Air, tanggul, amblesan |
+| | 6. Food: One Harvest, a Price Elsewhere | 73 | Pangan |
+| | 7. Disease That Moves | 84 | Penyakit |
+| III — Kapasitas | 8. Money: Who Counts as Worth Saving | 95 | Asuransi, bantuan |
+| | 9. Infrastructure as a Chain | 106 | Infrastruktur |
+| | 10. Social Capital | 117 | Modal sosial |
+| | 11. Knowledge: Forecasts That Do Not Arrive | 127 | Peringatan dini |
+| IV — Pilihan | 12. Displacement | 138 | Perpindahan |
+| | 13. Justice: Who Emits, Who Absorbs | 151 | Keadilan |
+| | 14. Uncertainty | 162 | Ketidakpastian |
+| V — Tindakan | 15. Households | 173 | Rumah tangga |
+| | 16. Communities and Cities | 183 | Kota |
+| | 17. Reading the Claims | 193 | Cara menilai janji iklim |
+| — | Catatan sumber & gambar | 207 | Kredit, batas pengetahuan |
 
 Nomor halaman mengikuti PDF edisi Inggris.
 
@@ -104,7 +104,7 @@ merangkum.
 | `Understanding_Crisis_en.pdf` | membaca dan menandai — tata letak final (A4, format sama dengan *Surviving the Future*) |
 | `Understanding_Crisis_en.docx` | memberi komentar langsung di Word/Google Docs |
 | `Understanding_Crisis_en.epub` | membaca di ponsel/e-reader |
-| `Memahami_Krisis_id.pdf` | pembanding bahasa Indonesia, 243 hlm |
+| `Memahami_Krisis_id.pdf` | pembanding bahasa Indonesia, 223 hlm |
 
 Edisi Indonesia bukan terjemahan mesin: strukturnya sepadan 17/17 bab dan
 dipakai sebagai pemeriksa silang saat menyunting.
