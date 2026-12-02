@@ -1,6 +1,6 @@
 # Panduan Review — Understanding Crisis
 
-*Why Climate Disasters Are Social Disasters* · 17 bab · 234 halaman (EN)
+*Why Climate Disasters Are Social Disasters* · 17 bab · 235 halaman (EN)
 
 Berkas ini untuk memandu review, bukan bagian dari buku. Ia menunjuk halaman
 tertentu supaya penilaian tidak berubah menjadi pembacaan 234 halaman tanpa arah.
@@ -62,7 +62,7 @@ daftar pustaka, dan periksa apakah buku melaporkannya dengan tepat.
 | | 17. Reading the Claims | 207 | Cara menilai janji iklim |
 | — | Daftar pustaka | 218 | 104 entri, gaya penulis–tahun |
 | — | Catatan sumber & gambar | 223 | Kredit, batas pengetahuan |
-| — | Indeks | 226 | 35 istilah |
+| — | Indeks | 226–227 | 35 istilah; entri yang tersebar di seluruh buku ditandai *passim* |
 
 **Front matter:** Daftar Isi (hlm. i–iv), Daftar Gambar (hlm. v, 7 gambar),
 Daftar Tabel (hlm. vi, 17 tabel bernomor Tabel 1–17). Nomor halaman entri di
@@ -86,7 +86,7 @@ Angka ini hasil audit terakhir, bukan klaim pemasaran:
 - **7 gambar**, semuanya domain publik atau CC, kredit tercetak di dalam gambar
 - **8 kalimat berangka tanpa sumber** EN, 41 ID (masih di bawah ambang 1 per 1.000 kata)
 - **17 dari 17 bab** memuat tabel indikator (nilai terakhir, ambang revisi, sumber)
-  dan seksi aksi; **234 halaman** (EN) / **252 halaman** (ID)
+  dan seksi aksi; **235 halaman** (EN) / **253 halaman** (ID)
 
 ## Batas yang harus Anda ketahui sebelum menilai
 
@@ -115,7 +115,7 @@ merangkum.
 | `Understanding_Crisis_en.pdf` | membaca dan menandai — tata letak final (A4, format sama dengan *Surviving the Future*) |
 | `Understanding_Crisis_en.docx` | memberi komentar langsung di Word/Google Docs |
 | `Understanding_Crisis_en.epub` | membaca di ponsel/e-reader |
-| `Memahami_Krisis_id.pdf` | pembanding bahasa Indonesia, 252 hlm |
+| `Memahami_Krisis_id.pdf` | pembanding bahasa Indonesia, 253 hlm |
 
 Edisi Indonesia bukan terjemahan mesin: strukturnya sepadan 17/17 bab dan
 dipakai sebagai pemeriksa silang saat menyunting.

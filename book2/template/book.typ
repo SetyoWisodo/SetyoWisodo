@@ -125,8 +125,16 @@
         last = first
       }
       let pages = d.at(k).dedup().sorted()
-      if pages.len() > max-pages { pages = pages.slice(0, max-pages) }
-      [#k, #compress-pages(pages)]
+      // Kalau sebuah istilah muncul di lebih dari max-pages halaman, jangan
+      // potong dari depan: itu membuat kata yang tersebar di seluruh buku
+      // (mis. "adaptasi") tercatat hanya di bab-bab awal. Ambil sampel merata
+      // dan beri tanda "passim" supaya pembaca tahu daftarnya tidak lengkap.
+      let lengkap = pages.len() <= max-pages
+      if not lengkap {
+        let n = pages.len()
+        pages = range(max-pages).map(j => pages.at(int(j * (n - 1) / (max-pages - 1))))
+      }
+      [#k, #compress-pages(pages)#if not lengkap [ #text(style: "italic", hyphenate: false, " passim")]]
       parbreak()
     }
   ]
