@@ -112,6 +112,7 @@ def convert(md_file: pathlib.Path, out_file: pathlib.Path, lang: str) -> None:
             f"--lua-filter={TPL / 'filter.lua'}",
             f"--metadata=lang:{lang}",
             f"--metadata=cite-labels:{label_sitasi()}",
+            f"--metadata=doc-id:{md_file.stem}",
             "--wrap=none",
         ],
     )
@@ -218,6 +219,130 @@ def tulis_pustaka(gen_dir: pathlib.Path) -> int:
     return len(urut)
 
 
+def _caption_dari_typ(gen: pathlib.Path):
+    """Ambil caption gambar dan tabel dari berkas .typ hasil konversi."""
+    gambar, tabel = [], []
+    for f in sorted(gen.glob("*.typ")):
+        if f.name.startswith("zz-"):
+            continue
+        teks = f.read_text(encoding="utf-8")
+        caps_t = [re.sub(r"\s+", " ", m.group(1)).strip()
+                  for m in re.finditer(r"caption: \[([^\[\]]*)\]\s*\n\s*, kind: table", teks)]
+        tabel += caps_t
+        for m in re.finditer(r"#figure\(image\([^)]*\),\s*\n?\s*caption:\s*\[([^\[\]]*)\]", teks):
+            cap = re.sub(r"\s+", " ", m.group(1)).strip()
+            gambar.append(cap.split(". ")[0].rstrip(".") + ".")
+    return gambar, tabel
+
+
+def _awal_badan(pdf: pathlib.Path) -> int:
+    """Indeks halaman pertama setelah front matter (sesudah Daftar Tabel)."""
+    try:
+        import pymupdf
+        d = pymupdf.open(pdf)
+        mulai = 0
+        for p in range(min(20, len(d))):
+            baris = [x.strip() for x in d[p].get_text().split("\n") if x.strip()]
+            if baris and baris[0] in ("Tables", "Daftar Tabel"):
+                mulai = p + 1
+        return mulai
+    except Exception:
+        return 0
+
+
+def _halaman_di_pdf(pdf: pathlib.Path, kunci: str, halaman_daftar: int = 0) -> int:
+    """Cari nomor halaman (label tercetak) yang memuat awal caption.
+
+    Pencarian dilewati sampai halaman pertama sesudah front matter, karena
+    caption juga tercetak di Daftar Gambar/Tabel itu sendiri.
+
+    Pencocokan memakai dua syarat, karena potongan teks 34 karakter bisa muncul
+    sebagai judul seksi atau sebagai awal caption yang tumpah ke halaman
+    berikutnya:
+      1. potongan itu berada di AWAL sebuah baris (caption selalu mulai di awal
+         baris, judul seksi didahului "N.N" sehingga tidak lolos), dan
+      2. halaman itu memuat paling sedikit 120 karakter isi, supaya halaman
+         daftar (baris caption + titik-titik) tidak salah dianggap badan.
+    Kalau syarat ketat tidak menghasilkan apa pun, dipakai pencocokan longgar.
+    """
+    try:
+        import pymupdf
+        d = pymupdf.open(pdf)
+        def normal(x: str) -> str:
+            x = x.replace("\u2019", "'").replace("\u2018", "'").replace("\u00ad", "")
+            x = x.replace("\u2013", "-").replace("\u2014", "-").replace("\xa0", " ")
+            return re.sub(r"\s+", " ", x).lower()
+        target = normal(kunci)[:34]
+        if not target:
+            return 0
+        longgar = None
+        for p in range(halaman_daftar, len(d)):
+            mentah = d[p].get_text()
+            teks = normal(mentah)
+            if target not in teks:
+                continue
+            # baris caption selalu berbentuk "Table 3: …" / "Tabel 3: …" /
+            # "Figure 3: …" / "Gambar 3: …"; judul seksi tidak, sehingga
+            # pencocokan pada bentuk itu menghindari salah tangkap judul bab.
+            awal_baris = any(
+                target in normal(b) and re.match(r"^(table|tabel|figure|gambar)\s*\d+\s*[:.]", normal(b))
+                for b in mentah.split("\n") if b.strip())
+            if awal_baris and len(teks) > 120:
+                for ln in reversed([x.strip() for x in mentah.split("\n") if x.strip()]):
+                    if ln.isdigit():
+                        return int(ln)
+                return p + 1
+            if longgar is None:
+                longgar = p
+        if longgar is not None:
+            for ln in reversed([x.strip() for x in d[longgar].get_text().split("\n") if x.strip()]):
+                if ln.isdigit():
+                    return int(ln)
+            return longgar + 1
+    except Exception:
+        pass
+    return 0
+
+
+def daftar_depan(gen: pathlib.Path, lang: str, pdf: pathlib.Path,
+                 judul_gambar: str = "Figures", judul_tabel: str = "Tables") -> str:
+    """Potongan Typst: Daftar Gambar dan Daftar Tabel (dua-pass).
+
+    Nomor halaman diambil dari PDF pass pertama. Aman karena halaman daftar ini
+    masuk ke front matter (bernomor romawi), sedangkan nomor badan dimulai ulang
+    dari 1 — jadi nomor bab dan tabel tidak bergeser.
+    """
+    gambar, tabel = _caption_dari_typ(gen)
+    if not gambar and not tabel:
+        return "none"
+    def blok(items):
+        baris = []
+        for i, cap in enumerate(items, 1):
+            hal = _halaman_di_pdf(pdf, cap, _awal_badan(pdf)) if pdf.exists() else 0
+            nomor = str(hal) if hal else ""
+            baris.append(
+                '      grid(columns: (2.8em, 1fr, auto), column-gutter: 8pt,'
+                ' text(size: 8.8pt, fill: muted, "%d"),'
+                ' text(size: 8.8pt, hyphenate: false, "%s" + box(width: 1fr, repeat[.])),'
+                ' text(size: 8.8pt, fill: muted, "%s"))' % (i, esc(cap), nomor))
+        return ",\n".join(baris)
+    bagian = ["{", "  pagebreak(weak: false)", "  page(header: none, footer: none)["]
+    baris_isi = []
+    if gambar:
+        baris_isi.append('    #v(0.35in)')
+        baris_isi.append('    #block(below: 8pt, text(font: sans, size: 12pt, weight: "bold", fill: ink, "%s"))' % esc(judul_gambar) + '')
+        baris_isi.append('    #block(below: 1.2em, line(length: 18%, stroke: 1.2pt + warm))')
+        baris_isi.append('    #stack(dir: ttb, spacing: 0.4em,\n' + blok(gambar) + '\n    )')
+    if tabel:
+        if gambar:
+            baris_isi.append('    #pagebreak(weak: false)')
+            baris_isi.append('    #v(0.35in)')
+        baris_isi.append('    #block(below: 8pt, text(font: sans, size: 12pt, weight: "bold", fill: ink, "%s"))' % esc(judul_tabel) + '')
+        baris_isi.append('    #block(below: 1.2em, line(length: 18%, stroke: 1.2pt + warm))')
+        baris_isi.append('    #stack(dir: ttb, spacing: 0.4em,\n' + blok(tabel) + '\n    )')
+    bagian += baris_isi
+    bagian += ["  ]", "}"]
+    return "\n".join(bagian)
 def build(lang: str, out_pdf: pathlib.Path) -> pathlib.Path:
     meta = json.loads((ROOT / f"meta_{lang}.json").read_text(encoding="utf-8"))
     src = ROOT / "src" / lang
@@ -340,6 +465,10 @@ def build(lang: str, out_pdf: pathlib.Path) -> pathlib.Path:
     body += pustaka_isi
     body += "\n".join(f'\n#include "{p}"' for p in paruh_belakang)
 
+    front_lists = daftar_depan(gen, lang, ROOT / "publish" / f"{lang}.pdf",
+                               meta.get("figures_label", "Figures"),
+                               meta.get("tables_label", "Tables"))
+    # ambil label per tabel/gambar: harus dari .typ yang baru dibuat
     main = f'''#import "template/book.typ": *
 
 #show: book.with(
@@ -360,6 +489,9 @@ def build(lang: str, out_pdf: pathlib.Path) -> pathlib.Path:
   review-status: "{esc(meta.get("review_status", ""))}",
   keywords: ({", ".join(f'"{esc(k)}"' for k in meta["keywords"])}),
   chapter-short: {short_typ},
+  figures-label: "{esc(meta.get("figures_label", "Figures"))}",
+  tables-label: "{esc(meta.get("tables_label", "Tables"))}",
+  front-lists: {front_lists},
 )
 
 #mainmatter[

@@ -6,9 +6,9 @@ Dihasilkan otomatis oleh `book2/tools/audit_rujukan.py`.
 
 | Metrik | Nilai | Ambang rujukan | Status |
 |---|---:|---:|---|
-| Kata | 71.659 | — | — |
-| Sitasi dalam teks | 321 | ≥ 1 per 500 kata | lolos |
-| Sitasi per 1.000 kata | 4.48 | ≥ 2,0 | lolos |
+| Kata | 71.680 | — | — |
+| Sitasi dalam teks | 319 | ≥ 1 per 500 kata | lolos |
+| Sitasi per 1.000 kata | 4.45 | ≥ 2,0 | lolos |
 | Sumber unik | 104 | ≥ 40 | lolos |
 | Sitasi yatim (tak ada di bibliografi) | 0 | 0 | lolos |
 | Kalimat berangka tanpa sumber | 41 | ≤ 71 | lolos |

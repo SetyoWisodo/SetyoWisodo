@@ -16,9 +16,9 @@
 // ---------- labels / strings per language ----------
 #let L = (
   en: (chapter: "Chapter", part: "Part", contents: "Contents", index: "Index",
-       blank: ""),
+       blank: "", figures: "Figures", tables: "Tables"),
   id: (chapter: "Bab", part: "Bagian", contents: "Daftar Isi", index: "Indeks",
-       blank: ""),
+       blank: "", figures: "Daftar Gambar", tables: "Daftar Tabel"),
 )
 
 // ---------- helpers used by generated content ----------
@@ -138,6 +138,7 @@
 #let book(
   lang: "en", title: "", subtitle: "", author: "", year: "",
   keywords: (), contents-label: "Contents", index-label: "Index",
+  figures-label: "Figures", tables-label: "Tables", front-lists: none,
   publisher: "", dedication: none,
   chapter-short: ("1": "",),
   copyright-lines: (), cite-label: "How to cite this book",
@@ -175,12 +176,17 @@
   show table.cell.where(y: 0): set text(font: sans, weight: "semibold")
   show figure.where(kind: table): set block(breakable: true)
   show figure: set block(above: 1.1em, below: 1.1em)
-  // Gambar: caption tanpa nomor, lebih kecil, rapat dengan gambarnya, karena
-  // kredit sumber sudah tercetak di dalam gambar itu sendiri.
+  // Gambar: caption kecil dan rapat dengan gambarnya. Gambar diberi nomor urut
+  // yang sama dengan Daftar Gambar, supaya pembaca bisa mencocokkan daftar
+  // dengan badan buku. Kredit sumber tetap tercetak di akhir caption.
   set figure(numbering: none)
+  show figure.where(kind: image): set figure(numbering: "1", supplement: if lang == "id" { [Gambar] } else { [Figure] })
   show figure.where(kind: image): set text(size: 9.5pt, fill: ink.lighten(20%))
   show figure.where(kind: image): set par(justify: false, leading: 0.58em)
   show figure.caption: set par(first-line-indent: 0pt)
+  // Tabel diberi nomor urut supaya cocok dengan Daftar Tabel.
+  show figure.where(kind: table): set figure(numbering: "1", supplement: if lang == "id" { [Tabel] } else { [Table] })
+  show figure.caption.where(kind: table): set text(size: 9.5pt, fill: ink.lighten(20%))
   // Tabel: tanpa pemenggalan kata, supaya label pendek seperti "UNDRR 2022"
   // tidak pecah menjadi "UN-DRR".
   show table: set text(hyphenate: false)
@@ -326,23 +332,35 @@
     #v(0.35in)
     #block(below: 10pt, text(font: sans, size: 12pt, weight: "bold", fill: ink, contents-label))
     #block(below: 1.6em, line(length: 18%, stroke: 1.2pt + warm))
-    #show outline.entry.where(level: 1): it => {
+    #let seksi-tetap = ("Indicators to watch", "What to do", "What would prove this chapter wrong", "Further reading", "Indikator yang perlu dipantau", "Yang perlu dilakukan", "Daftar bacaan")
+    #show outline.entry: it => {
       let el = it.element
+      let t2 = if el.body.func() == text { el.body.text } else { "" }
+      if el.level >= 2 and t2 in seksi-tetap { return none }
       if el.supplement == [Part] {
         v(0.75em)
         block(above: 0.4em, below: 0.35em,
           text(font: sans, size: 9.5pt, weight: "bold", tracking: 1.6pt, fill: accent,
             upper(L.at(lang).part) + " " + upper(el.body)))
+      } else if el.level == 1 {
+        block(above: 0.55em, below: 0.1em,
+          link(el.location(), grid(columns: (2.2em, 1fr, auto), column-gutter: 8pt,
+            text(size: 9.6pt, weight: "bold", fill: ink, if el.numbering != none { str(counter(heading).at(el.location()).first()) } else { "" }),
+            text(size: 9.6pt, weight: "bold", hyphenate: false)[#el.body #box(width: 1fr, repeat[.])],
+            text(size: 9.6pt, weight: "bold", fill: ink, it.page()))))
       } else {
-        block(above: 0.3em,
-          link(el.location(), grid(columns: (2.5em, 1fr, auto), column-gutter: 6pt,
-            text(size: 9.2pt, fill: muted, if el.numbering != none { numbering("1", ..counter(heading).at(el.location())) } else { "" }),
-            text(size: 9.2pt, hyphenate: false)[#el.body #box(width: 1fr, repeat[.])],
-            text(size: 9.2pt, fill: muted, it.page()))))
+        block(above: 0.08em, below: 0em,
+          link(el.location(), grid(columns: (3.4em, 1.6em, 1fr, auto), column-gutter: 4pt,
+            text(size: 8.9pt, fill: muted, ""),
+            text(size: 8.9pt, fill: muted, str(counter(heading).at(el.location()).first()) + "." + str(counter(heading).at(el.location()).last())),
+            text(size: 8.9pt, hyphenate: false, fill: muted)[#el.body #box(width: 1fr, repeat[.])],
+            text(size: 8.9pt, fill: muted, it.page()))))
       }
     }
-    #outline(depth: 1, indent: auto, title: none)
+    #outline(depth: 2, indent: auto, title: none)
   ]
+  // ---- daftar gambar dan daftar tabel (dari build.py) ----
+  front-lists
   // ---- main matter ----
   [#metadata("front-end") <chend>]
   pagebreak(weak: true)

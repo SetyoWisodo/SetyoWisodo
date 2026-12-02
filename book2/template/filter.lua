@@ -11,6 +11,10 @@ local is_typst = fmt:match("typst") ~= nil
 local lang = "en"
 local cite_labels = {}
 
+local doc_id = "doc"
+local fig_no = 0
+local table_no = 0
+
 local function tesc(s)
   s = s:gsub("\\", "\\\\"):gsub('"', '\\"')
   return s
@@ -74,6 +78,7 @@ end
 -- ---------------- filters ----------------
 function Meta(m)
   if m.lang then lang = pandoc.utils.stringify(m.lang) end
+  if m["doc-id"] then doc_id = pandoc.utils.stringify(m["doc-id"]) end
   -- Label (Penulis, tahun) untuk gaya rujukan dalam paragraf, dibaca dari
   -- berkas JSON yang ditulis build.py dari reference/bibliografi.csv.
   if m["cite-labels"] then
@@ -233,7 +238,20 @@ local function Table(t)
     if al == "AlignDefault" or al == pandoc.AlignDefault then al = pandoc.AlignLeft end
     t.colspecs[i] = { al, lens[i] / total }
   end
+  -- Penanda <tab-berkas-N> untuk Daftar Tabel. Nomor halaman dihitung Typst;
+  -- urutan dan caption dikumpulkan build.py dari berkas .typ.
+  table_no = (table_no or 0) + 1
+  t.attr = t.attr or pandoc.Attr()
+  t.attr.identifier = "tab-" .. doc_id .. "-" .. table_no
   return t
+end
+
+-- Gambar: beri penanda <fig-berkas-N> untuk Daftar Gambar.
+local function Image(img)
+  fig_no = fig_no + 1
+  img.attr = img.attr or pandoc.Attr()
+  img.attr.identifier = "fig-" .. doc_id .. "-" .. fig_no
+  return img
 end
 
 local function Str(s)
@@ -248,5 +266,5 @@ local function Code() return nil end
 return {
   { Meta = Meta },
   { Header = Header, Div = Div, Table = Table, Cite = Cite },
-  { Str = Str, Code = Code, Link = function(l) return l end }
+  { Str = Str, Code = Code, Image = Image, Link = function(l) return l end }
 }

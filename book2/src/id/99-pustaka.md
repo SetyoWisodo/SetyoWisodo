@@ -1,6 +1,6 @@
 # Catatan tentang Sumber, Angka, dan Batas Pengetahuan {.unnumbered .unlisted}
 
-Buku ini memakai sitasi bernomor. Nomor kecil di belakang sebuah klaim menunjuk ke entri di Daftar Pustaka; nomornya mengikuti urutan kemunculan, bukan abjad. Sistem ini dipilih karena dua alasan: pembaca bisa memeriksa klaim tanpa meninggalkan halaman, dan setiap entri di Daftar Pustaka benar-benar dipakai — tidak ada entri menggantung untuk membangun kesan luas.
+Buku ini memakai rujukan gaya penulis–tahun seperti *Surviving the Future*: klaim diikuti tanda kurung yang menyebut penulis dan tahun, dan entrinya ditemukan di Daftar Pustaka yang tersusun alfabetis. Tidak ada nomor sitasi dan tidak ada entri menggantung untuk membangun kesan luas, dan daftar pustaka hanya memuat sumber yang benar-benar dikutip di teks.
 
 ## Tiga tingkat klaim
 
@@ -58,7 +58,7 @@ Dua catatan tentang cara penggunaannya. Pertama, citra satelit menunjukkan bahay
 
 ## Cara memeriksa buku ini
 
-Untuk setiap klaim bernomor, pembaca bisa menempuh tiga langkah:
+Untuk setiap klaim yang dikutip, pembaca bisa menempuh tiga langkah:
 
 1. Cari nomornya di Daftar Pustaka, lalu buka sumbernya.
 2. Periksa apakah sumber itu memang menyatakan angka yang diklaim — bukan angka yang mirip.

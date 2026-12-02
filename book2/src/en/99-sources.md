@@ -1,6 +1,6 @@
 # A Note on Sources, Figures, and the Limits of Knowledge {.unnumbered .unlisted}
 
-This book uses numbered citations. The small number after a claim points to an entry in the References; the numbers follow the order of first appearance, not the alphabet. The system was chosen for two reasons: the reader can check a claim without leaving the page, and every entry in the References is actually used — there are no dangling entries included to suggest breadth.
+This book cites in the author–year form used by *Surviving the Future*: a claim is followed by a parenthetical that names the author and the year, and the entry is found in the alphabetical References. There are no citation numbers and no dangling entries included to suggest breadth, and the reference list contains only sources actually cited in the text.
 
 ## Three grades of claim
 
@@ -58,7 +58,7 @@ Two notes on how these are used. First, the satellite images are of hazard and e
 
 ## How to check this book
 
-For any numbered claim, the reader can take three steps:
+For any cited claim, the reader can take three steps:
 
 1. Find the number in the References, then open the source.
 2. Check whether the source actually states the figure claimed — not a similar figure.

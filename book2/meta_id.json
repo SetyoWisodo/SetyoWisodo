@@ -52,5 +52,7 @@
   "doi": "",
   "how_to_cite": "Wisodo, S. (2026). *Memahami Krisis: Mengapa Bencana Iklim Menjadi Bencana Sosial*. Diterbitkan secara mandiri.",
   "citation_short": "Wisodo 2026",
-  "review_status": "Buku ini adalah sintesis atas riset terbit dan data publik. Ia belum melewati peer review formal; setiap bab menyebut pengamatan yang akan membuktikannya salah. Koreksi dan kesalahan sumber dicatat di github.com/SetyoWisodo/SetyoWisodo."
+  "review_status": "Buku ini adalah sintesis atas riset terbit dan data publik. Ia belum melewati peer review formal; setiap bab menyebut pengamatan yang akan membuktikannya salah. Koreksi dan kesalahan sumber dicatat di github.com/SetyoWisodo/SetyoWisodo.",
+  "figures_label": "Daftar Gambar",
+  "tables_label": "Daftar Tabel"
 }
