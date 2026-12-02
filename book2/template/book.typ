@@ -202,7 +202,14 @@
       // part title (placed inside part-page)
       text(font: sans, size: 12pt, weight: "bold", fill: ink, it.body)
     } else {
-      [#metadata("chapter-end") <chend>]
+      // Penanda akhir bab dipasang sebelum pagebreak, dan HANYA untuk bab
+      // bernomor. Kalau dipasang untuk semua heading level 1, penanda milik
+      // "References"/"Catatan Sumber" akan membuat halaman sesudahnya
+      // dianggap halaman kosong — akibatnya seluruh daftar pustaka kehilangan
+      // nomor halaman.
+      if it.numbering != none {
+        [#metadata("chapter-end") <chend>]
+      }
       pagebreak(weak: true)
       v(0.9in)
       if it.numbering != none {
@@ -239,14 +246,14 @@
       let nxt = starts.filter(s => s > e)
       if nxt.len() > 0 and e < p and p < nxt.first() { blank = true }
     }
-    // halaman sebelum halaman pembuka (daftar isi, pembuka bagian) juga kosong
-    let e = ends.filter(e => e < p)
-    if e.len() > 0 {
-      let nxt = starts.filter(s => s > e.last() and s >= p)
-      if nxt.len() > 0 and nxt.first() == p { blank = true }
-    }
+    // Halaman pembuka bab tidak dianggap kosong: ia hanya tidak berkepala
+    // halaman (lihat `on-opener` di header), tetapi nomor halamannya tetap
+    // dicetak supaya angka di Daftar Isi bisa dicocokkan langsung.
     blank
   }
+  // Halaman pembuka bab: halaman yang memuat judul level-1 ber-nomor ATAU
+  // judul back matter (Catatan Sumber, Indeks). Dihitung sekali di luar
+  // `context` supaya bisa dipakai bersama oleh header dan footer.
   set page(
     header: context {
       let p = here().page()
@@ -269,7 +276,11 @@
     footer: context {
       let p = here().page()
       // Halaman judul tidak bernomor; counter masih 0 di sana.
-      if p > 1 and not is-blank(p) {
+      // Nomor halaman dicetak di semua halaman isi. Dulu halaman pembuka bab
+      // dikecualikan lewat is-blank(), dan akibatnya nomor yang tercantum di
+      // Daftar Isi (mis. hlm. 8) tidak bisa dicocokkan dengan halaman mana pun
+      // karena halaman itu memang tidak mencetak nomor.
+      if p > 1 {
         align(center, text(font: sans, size: 12pt, fill: muted, number-type: "lining", counter(page).display()))
       }
     },

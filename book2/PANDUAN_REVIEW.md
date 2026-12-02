@@ -61,8 +61,8 @@ daftar pustaka, dan periksa apakah buku melaporkannya dengan tepat.
 | | 16. Communities and Cities | 196 | Kota |
 | | 17. Reading the Claims | 207 | Cara menilai janji iklim |
 | — | Daftar pustaka | 218 | 104 entri, gaya penulis–tahun |
-| — | Catatan sumber & gambar | 224 | Kredit, batas pengetahuan |
-| — | Indeks | 234 | 35 istilah |
+| — | Catatan sumber & gambar | 223 | Kredit, batas pengetahuan |
+| — | Indeks | 226 | 35 istilah |
 
 **Front matter:** Daftar Isi (hlm. i–iv), Daftar Gambar (hlm. v, 7 gambar),
 Daftar Tabel (hlm. vi, 17 tabel bernomor Tabel 1–17). Nomor halaman entri di
@@ -70,7 +70,8 @@ ketiga daftar itu sudah dicocokkan dengan badan buku (48/48 entri diperiksa: 7
 gambar + 17 tabel, dua bahasa), dan setiap caption tabel maupun gambar tercetak
 di badan dengan nomornya.
 
-Nomor halaman mengikuti PDF edisi Inggris.
+Nomor halaman mengikuti folio yang tercetak di kaki halaman edisi Inggris; setiap
+halaman isi kini bernomor, termasuk halaman pembuka bab dan seluruh daftar pustaka.
 
 ---
 
