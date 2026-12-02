@@ -465,6 +465,12 @@ def build(lang: str, out_pdf: pathlib.Path) -> pathlib.Path:
     body += pustaka_isi
     body += "\n".join(f'\n#include "{p}"' for p in paruh_belakang)
 
+    slug = meta["slug"]
+    hasil_pdf = ROOT / "publish" / f"{slug}_{lang}.pdf"
+    # Daftar Gambar/Tabel memakai nomor halaman dari PDF pass pertama. Karena
+    # itu pass pertama menulis ke nama kerja ({lang}.pdf) dan berkas terbit
+    # ({slug}_{lang}.pdf) baru ditulis pada pass kedua, supaya yang diunduh
+    # pembaca selalu sama dengan hasil build terakhir.
     front_lists = daftar_depan(gen, lang, ROOT / "publish" / f"{lang}.pdf",
                                meta.get("figures_label", "Figures"),
                                meta.get("tables_label", "Tables"))
@@ -502,6 +508,10 @@ def build(lang: str, out_pdf: pathlib.Path) -> pathlib.Path:
     out_pdf.parent.mkdir(parents=True, exist_ok=True)
     typst.compile(str(ROOT / "main.typ"), output=str(out_pdf), root=str(ROOT),
                   font_paths=[str(ROOT.parent / "fonts"), str(ROOT.parent / "book" / "fonts")])
+    if out_pdf.name == f"{lang}.pdf" and out_pdf.parent.name == "publish":
+        import shutil
+        shutil.copyfile(out_pdf, hasil_pdf)
+        print("salin ke", hasil_pdf.name)
     return out_pdf
 
 
