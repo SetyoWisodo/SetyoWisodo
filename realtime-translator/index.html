@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>BicaraKu — Real-Time Voice Translator | Bicara Indonesia, Dunia Mendengar Inggris</title>
+<meta name="description" content="BicaraKu adalah aplikasi penerjemah suara real-time. Bicara dalam Bahasa Indonesia (atau bahasa lain), lawan bicara mendengar terjemahan Bahasa Inggris secara langsung." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎙️</text></svg>">
+</head>
+<body>
+<div class="bg-glow"></div>
+<div class="bg-glow bg-glow-2"></div>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-icon">🎙️</div>
+    <div>
+      <div class="brand-name">BicaraKu</div>
+      <div class="brand-sub">VoiceBridge · Real-Time Translator</div>
+    </div>
+  </div>
+  <div class="top-actions">
+    <span class="live-badge" id="liveBadge"><span class="dot"></span> <span id="liveBadgeText">Siap</span></span>
+    <a class="btn-ghost" href="https://github.com/SetyoWisodo" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+</header>
+
+<main class="container">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-badge">🌍 Untuk Manusia di Seluruh Dunia</div>
+    <h1>Bicara Bahasa <span class="grad">Indonesia</span>,<br/>Dunia Mendengar <span class="grad-2">English</span></h1>
+    <p class="hero-sub">Tekan tombol mic, bicara dengan bahasamu sendiri — <strong>otomatis diterjemahkan & diucapkan dalam Bahasa Inggris secara real-time</strong> di perangkat lawan bicaramu. Tanpa aplikasi tambahan. Tanpa belajar bahasa baru.</p>
+
+    <div class="flow">
+      <div class="flow-card">
+        <div class="flow-emoji">🗣️</div>
+        <div class="flow-title">1. Kamu Bicara</div>
+        <div class="flow-desc" id="flowSourceDesc">Bahasa Indonesia</div>
+      </div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-card highlight">
+        <div class="flow-emoji">⚡</div>
+        <div class="flow-title">2. AI Menerjemahkan</div>
+        <div class="flow-desc">Real-time · &lt; 2 detik</div>
+      </div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-card">
+        <div class="flow-emoji">🔊</div>
+        <div class="flow-title">3. Mereka Mendengar</div>
+        <div class="flow-desc" id="flowTargetDesc">English (US)</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LANGUAGE SELECTOR -->
+  <section class="card lang-card">
+    <div class="lang-row">
+      <div class="lang-box">
+        <label>🗣️ Bahasa Kamu <span class="label-hint">(yang kamu ucapkan)</span></label>
+        <select id="sourceLang"></select>
+      </div>
+      <button class="swap-btn" id="swapBtn" title="Tukar bahasa">⇄</button>
+      <div class="lang-box">
+        <label>🔊 Bahasa Audience <span class="label-hint">(yang mereka dengar)</span></label>
+        <select id="targetLang"></select>
+      </div>
+    </div>
+    <div class="lang-presets">
+      <span class="preset-label">Preset cepat:</span>
+      <button class="chip" data-preset="id-en">🇮🇩 Indonesia → 🇺🇸 English</button>
+      <button class="chip" data-preset="en-id">🇺🇸 English → 🇮🇩 Indonesia</button>
+      <button class="chip" data-preset="id-es">🇮🇩 Indonesia → 🇪🇸 Español</button>
+      <button class="chip" data-preset="en-es">🇺🇸 English → 🇪🇸 Español</button>
+      <button class="chip" data-preset="ja-en">🇯🇵 日本語 → 🇺🇸 English</button>
+      <button class="chip" data-preset="ar-en">🇸🇦 العربية → 🇺🇸 English</button>
+    </div>
+  </section>
+
+  <!-- MAIN MIC CARD -->
+  <section class="card mic-card">
+    <div class="mic-wrap">
+      <div class="pulse-ring" id="pulseRing"></div>
+      <button class="mic-btn" id="micBtn" aria-label="Mulai bicara">
+        <span class="mic-icon" id="micIcon">🎙️</span>
+      </button>
+    </div>
+    <div class="mic-status" id="micStatus">Tekan tombol untuk mulai bicara</div>
+    <div class="mic-hint">Tips: Gunakan <strong>Google Chrome / Edge</strong> untuk hasil terbaik · Tekan <kbd>Space</kbd> untuk mulai/berhenti</div>
+
+    <!-- Live transcript -->
+    <div class="live-box" id="liveBox" hidden>
+      <div class="live-label">● LIVE — Kamu sedang bicara:</div>
+      <div class="live-original" id="liveOriginal">...</div>
+      <div class="live-arrow">↓ diterjemahkan menjadi ↓</div>
+      <div class="live-translated" id="liveTranslated">...</div>
+      <div class="live-speaking" id="liveSpeaking" hidden>🔊 <span>Mengucapkan terjemahan...</span></div>
+    </div>
+
+    <!-- Waveform -->
+    <div class="wave" id="wave" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <!-- Controls -->
+    <div class="controls">
+      <label class="toggle">
+        <input type="checkbox" id="autoSpeak" checked />
+        <span class="toggle-ui"></span>
+        <span>🔊 Ucapkan terjemahan otomatis</span>
+      </label>
+      <label class="toggle">
+        <input type="checkbox" id="continuousMode" checked />
+        <span class="toggle-ui"></span>
+        <span>🔄 Mode kontinu (tidak berhenti sendiri)</span>
+      </label>
+      <label class="toggle">
+        <input type="checkbox" id="interruptMode" checked />
+        <span class="toggle-ui"></span>
+        <span>⚡ Potong suara lama jika ada kalimat baru</span>
+      </label>
+    </div>
+
+    <div class="action-row">
+      <button class="btn btn-secondary" id="stopSpeakBtn">⏹️ Berhenti Mengucapkan</button>
+      <button class="btn btn-secondary" id="clearBtn">🗑️ Hapus Riwayat</button>
+      <button class="btn btn-secondary" id="downloadBtn">⬇️ Unduh Transkrip</button>
+    </div>
+  </section>
+
+  <!-- SETTINGS + DEMO -->
+  <div class="grid-2">
+    <section class="card">
+      <h3>⚙️ Pengaturan Suara</h3>
+      <div class="field">
+        <label>Pilih Suara (Voice) untuk Bahasa Audience</label>
+        <select id="voiceSelect"><option value="">Otomatis (default perangkat)</option></select>
+      </div>
+      <div class="field">
+        <label>Kecepatan bicara: <span id="rateVal">1.0x</span></label>
+        <input type="range" id="rateRange" min="0.5" max="1.8" step="0.1" value="1" />
+      </div>
+      <div class="field">
+        <label>Nada suara (Pitch): <span id="pitchVal">1.0</span></label>
+        <input type="range" id="pitchRange" min="0" max="2" step="0.1" value="1" />
+      </div>
+      <button class="btn btn-primary w-full" id="testVoiceBtn">▶️ Tes Suara</button>
+      <p class="note">💡 Jika suara Inggris tidak muncul, coba buka di Chrome desktop. Daftar suara tergantung perangkat & sistem operasi kamu.</p>
+    </section>
+
+    <section class="card">
+      <h3>✨ Coba Tanpa Mic — Klik Kalimat Ini</h3>
+      <p class="note" style="margin-top:0">Tidak ada mic? Klik salah satu kalimat di bawah, aplikasi akan menerjemahkan & mengucapkannya dalam Bahasa Audience.</p>
+      <div class="demo-list" id="demoList"></div>
+    </section>
+  </div>
+
+  <!-- HISTORY -->
+  <section class="card">
+    <div class="history-head">
+      <h3>💬 Riwayat Percakapan</h3>
+      <div class="stats">
+        <span id="statCount">0 kalimat</span> · <span id="statWords">0 kata</span>
+      </div>
+    </div>
+    <div class="history" id="history">
+      <div class="empty" id="emptyState">
+        <div class="empty-emoji">👋</div>
+        <div>Belum ada percakapan.</div>
+        <div class="empty-sub">Tekan mic dan mulai bicara, atau klik contoh kalimat di atas.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="card how">
+    <h3>🔧 Cara Kerja & Teknologi</h3>
+    <div class="how-grid">
+      <div>
+        <strong>1. Speech-to-Text</strong>
+        <p>Browser mengenali suaramu memakai <em>Web Speech API</em> (Chrome/Edge). Kamu bicara Bahasa Indonesia, teks Indonesianya muncul real-time.</p>
+      </div>
+      <div>
+        <strong>2. Terjemahan Real-Time</strong>
+        <p>Teks diterjemahkan ke Bahasa Inggris memakai API terjemahan gratis (Google Translate endpoint + fallback MyMemory). Tanpa API key.</p>
+      </div>
+      <div>
+        <strong>3. Text-to-Speech</strong>
+        <p>Terjemahan diucapkan keras-keras memakai <em>Speech Synthesis</em> dengan suara English native — inilah yang didengar audience di perangkat mereka.</p>
+      </div>
+    </div>
+    <div class="compat" id="compatBox"></div>
+  </section>
+
+  <footer class="footer">
+    <p>Dibuat untuk mempermudah manusia di seluruh dunia berkomunikasi tanpa batas bahasa 🌍 · BicaraKu — VoiceBridge</p>
+    <p class="footer-sub">Gratis · Tanpa server · Tanpa API key · Jalan langsung di browser</p>
+  </footer>
+</main>
+
+<div class="toast" id="toast"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
