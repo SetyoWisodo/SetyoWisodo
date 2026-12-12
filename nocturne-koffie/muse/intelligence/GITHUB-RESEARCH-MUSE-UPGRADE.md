@@ -33,23 +33,23 @@ Berikut adalah hasil seleksiku berdasarkan relevansinya terhadap kebutuhanmu, bu
 
 | Prioritas | Repository | GitHub Stars | Kemampuan |
 |---|---|---|---|
-| 1 | cc-thinking-skills | 1.813 | Critical thinking dan mental models |
-| 2 | wondelai/skills | 3.372 | Framework bisnis dari buku-buku terkenal |
-| 3 | marketingskills | 65.880 | Marketing, sales, psychology, conversion |
-| 4 | Anthropic Knowledge Work Plugins | 37.923 | AI untuk pekerjaan profesional |
-| 5 | Agent Skills for Context Engineering | 18.517 | Memory, context, evaluation |
-| 6 | Anthropic Skills | 207.230 | Skill creation dan document processing |
-| 7 | Superpowers | 336.625 | Problem solving dan verification |
-| 8 | Claude Skills | 31.190 | CEO, CFO, CMO, professional skills |
-| 9 | GTM Agents | 473 | Go-to-market dan customer success |
-| 10 | Founder Skill | 6.487 | Founder strategy dan business planning |
-| 11 | AI Sales Team | 1.637 | Sales, qualification dan objection handling |
-| 12 | Muse AI Animation Skills | 0 | Creative direction dan SEO |
-| 13 | Matt Pocock Skills | 345.293 | Engineering dan delegasi agent |
-| 14 | Last30Days | 83.670 | Riset tren lintas sumber |
-| 15 | Cognitive Core Skills | 130 | Knowledge discovery |
-| 16 | SkillsBench | 1.962 | Benchmark kemampuan agent |
-| 17 | Agent Skills Specification | 28.077 | Standar struktur AI Skills |
+| 1 | [cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills) | 1.813 | Critical thinking dan mental models |
+| 2 | [wondelai/skills](https://github.com/wondelai/skills) | 3.372 | Framework bisnis dari buku-buku terkenal |
+| 3 | [marketingskills](https://github.com/coreyhaines31/marketingskills) | 65.880 | Marketing, sales, psychology, conversion |
+| 4 | [Anthropic Knowledge Work Plugins](https://github.com/anthropics/knowledge-work-plugins) | 37.923 | AI untuk pekerjaan profesional |
+| 5 | [Agent Skills for Context Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) | 18.517 | Memory, context, evaluation |
+| 6 | [Anthropic Skills](https://github.com/anthropics/skills) | 207.230 | Skill creation dan document processing |
+| 7 | [Superpowers](https://github.com/obra/superpowers) | 336.625 | Problem solving dan verification |
+| 8 | [Claude Skills](https://github.com/alirezarezvani/claude-skills) | 31.190 | CEO, CFO, CMO, professional skills |
+| 9 | [GTM Agents](https://github.com/gtmagents/gtm-agents) | 473 | Go-to-market dan customer success |
+| 10 | [Founder Skill](https://github.com/Jakeschincariol/founder-skill) | 6.487 | Founder strategy dan business planning |
+| 11 | [AI Sales Team](https://github.com/zubair-trabzada/ai-sales-team-claude) | 1.637 | Sales, qualification dan objection handling |
+| 12 | [Muse AI Animation Skills](https://github.com/sherazkhanbaloch/muse-ai-animation-skills) | 0 | Creative direction dan SEO |
+| 13 | [Matt Pocock Skills](https://github.com/mattpocock/skills) | 345.293 | Engineering dan delegasi agent |
+| 14 | [Last30Days](https://github.com/mvanhorn/last30days-skill) | 83.670 | Riset tren lintas sumber |
+| 15 | [Cognitive Core Skills](https://github.com/eli-labz/Cognitive-Core-Skills) | 130 | Knowledge discovery |
+| 16 | [SkillsBench](https://github.com/benchflow-ai/skillsbench) | 1.962 | Benchmark kemampuan agent |
+| 17 | [Agent Skills Specification](https://github.com/agentskills/agentskills) | 28.077 | Standar struktur AI Skills |
 
 Jumlah bintang bukan jaminan kualitas, keamanan, atau kompatibilitas. Beberapa repository yang relatif kecil justru sangat relevan dengan kebutuhan Nocturne.
 
@@ -812,3 +812,129 @@ permanen apabila fitur tersebut tidak tersedia.
 Setelah jawaban sebelum dan sesudah dibandingkan, nilai: pemahaman instruksi, kualitas penalaran, ketepatan matematika, kemampuan berpikir kritis, kecenderungan mengarang, kualitas komunikasi, pemahaman konteks, dan kualitas keputusan.
 
 Dari situ bisa dinilai apakah kelemahan Muse berasal dari instruksi, skill, konteks, tools, atau keterbatasan model dasar. Prinsipnya: ukur kemampuan awal, identifikasi kelemahan, berikan upgrade yang relevan, uji ulang, lalu pertahankan hanya perubahan yang benar-benar membuatnya lebih baik.
+
+# Lampiran B — Semua tautan yang bisa diperiksa Muse
+
+Bagian ini memuat semua tautan yang dipakai dokumen, supaya Muse atau owner bisa memverifikasi sendiri tanpa mencari ulang. Tautan berkas menunjuk revisi saat riset, bukan cabang utama; isinya tidak berubah bila repository diperbarui. Semua tautan di PDF ini bisa diklik.
+
+## B1. Tujuh belas repository
+
+| No | Repository | Lisensi | Alamat |
+|---|---|---|---|
+| 1 | tjboudreaux/cc-thinking-skills | MIT | [github.com/tjboudreaux/cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills) |
+| 2 | wondelai/skills | MIT | [github.com/wondelai/skills](https://github.com/wondelai/skills) |
+| 3 | coreyhaines31/marketingskills | MIT | [github.com/coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) |
+| 4 | anthropics/knowledge-work-plugins | Apache-2 | [github.com/anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) |
+| 5 | muratcankoylan/Agent-Skills-for-Context-Engineering | MIT | [github.com/muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) |
+| 6 | anthropics/skills | periksa per direktori | [github.com/anthropics/skills](https://github.com/anthropics/skills) |
+| 7 | obra/superpowers | MIT | [github.com/obra/superpowers](https://github.com/obra/superpowers) |
+| 8 | alirezarezvani/claude-skills | MIT | [github.com/alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) |
+| 9 | gtmagents/gtm-agents | Apache-2 | [github.com/gtmagents/gtm-agents](https://github.com/gtmagents/gtm-agents) |
+| 10 | Jakeschincariol/founder-skill | MIT | [github.com/Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) |
+| 11 | zubair-trabzada/ai-sales-team-claude | MIT | [github.com/zubair-trabzada/ai-sales-team-claude](https://github.com/zubair-trabzada/ai-sales-team-claude) |
+| 12 | sherazkhanbaloch/muse-ai-animation-skills | MIT | [github.com/sherazkhanbaloch/muse-ai-animation-skills](https://github.com/sherazkhanbaloch/muse-ai-animation-skills) |
+| 13 | mattpocock/skills | MIT | [github.com/mattpocock/skills](https://github.com/mattpocock/skills) |
+| 14 | mvanhorn/last30days-skill | MIT | [github.com/mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) |
+| 15 | eli-labz/Cognitive-Core-Skills | MIT | [github.com/eli-labz/Cognitive-Core-Skills](https://github.com/eli-labz/Cognitive-Core-Skills) |
+| 16 | benchflow-ai/skillsbench | Apache-2 | [github.com/benchflow-ai/skillsbench](https://github.com/benchflow-ai/skillsbench) |
+| 17 | agentskills/agentskills | Apache-2 | [github.com/agentskills/agentskills](https://github.com/agentskills/agentskills) |
+
+## B2. Tiga puluh satu berkas yang diperiksa
+
+### tjboudreaux/cc-thinking-skills
+
+- thinking-model-router — [skills/thinking-model-router/SKILL.md](https://github.com/tjboudreaux/cc-thinking-skills/blob/7b8fece345dfaa11773be7152ccd194589cb5437/skills/thinking-model-router/SKILL.md)
+- thinking-pre-mortem — [skills/thinking-pre-mortem/SKILL.md](https://github.com/tjboudreaux/cc-thinking-skills/blob/7b8fece345dfaa11773be7152ccd194589cb5437/skills/thinking-pre-mortem/SKILL.md)
+- thinking-theory-of-constraints — [skills/thinking-theory-of-constraints/SKILL.md](https://github.com/tjboudreaux/cc-thinking-skills/blob/7b8fece345dfaa11773be7152ccd194589cb5437/skills/thinking-theory-of-constraints/SKILL.md)
+- thinking-second-order — [skills/thinking-second-order/SKILL.md](https://github.com/tjboudreaux/cc-thinking-skills/blob/7b8fece345dfaa11773be7152ccd194589cb5437/skills/thinking-second-order/SKILL.md)
+
+### wondelai/skills
+
+- mom-test — [mom-test/SKILL.md](https://github.com/wondelai/skills/blob/436074a61568d7805e94607bdedec4a73784a6da/mom-test/SKILL.md)
+- negotiation — [negotiation/SKILL.md](https://github.com/wondelai/skills/blob/436074a61568d7805e94607bdedec4a73784a6da/negotiation/SKILL.md)
+
+### coreyhaines31/marketingskills
+
+- customer-research — [skills/customer-research/SKILL.md](https://github.com/coreyhaines31/marketingskills/blob/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/customer-research/SKILL.md)
+- offers — [skills/offers/SKILL.md](https://github.com/coreyhaines31/marketingskills/blob/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/offers/SKILL.md)
+- referrals — [skills/referrals/SKILL.md](https://github.com/coreyhaines31/marketingskills/blob/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/referrals/SKILL.md)
+- video — [skills/video/SKILL.md](https://github.com/coreyhaines31/marketingskills/blob/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/video/SKILL.md)
+
+### anthropics/knowledge-work-plugins
+
+- customer-voice — [sales/skills/customer-voice/SKILL.md](https://github.com/anthropics/knowledge-work-plugins/blob/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/sales/skills/customer-voice/SKILL.md)
+- handle-objection — [sales/skills/handle-objection/SKILL.md](https://github.com/anthropics/knowledge-work-plugins/blob/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/sales/skills/handle-objection/SKILL.md)
+- vendor-review — [operations/skills/vendor-review/SKILL.md](https://github.com/anthropics/knowledge-work-plugins/blob/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/operations/skills/vendor-review/SKILL.md)
+- daily-briefing — [sales/skills/daily-briefing/SKILL.md](https://github.com/anthropics/knowledge-work-plugins/blob/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/sales/skills/daily-briefing/SKILL.md)
+
+### muratcankoylan/Agent-Skills-for-Context-Engineering
+
+- context-compression — [skills/context-compression/SKILL.md](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/9f062cad10b9d2d46c0aa4206b025be6bb5a85b1/skills/context-compression/SKILL.md)
+- self-improvement-loops — [skills/self-improvement-loops/SKILL.md](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/9f062cad10b9d2d46c0aa4206b025be6bb5a85b1/skills/self-improvement-loops/SKILL.md)
+- evaluation — [skills/evaluation/SKILL.md](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/9f062cad10b9d2d46c0aa4206b025be6bb5a85b1/skills/evaluation/SKILL.md)
+
+### anthropics/skills
+
+- skill-creator — [skills/skill-creator/SKILL.md](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/skill-creator/SKILL.md)
+
+### obra/superpowers
+
+- verification-before-completion — [skills/verification-before-completion/SKILL.md](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/verification-before-completion/SKILL.md)
+
+### alirezarezvani/claude-skills
+
+- chief-of-staff — [c-level-advisor/skills/chief-of-staff/SKILL.md](https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/c-level-advisor/skills/chief-of-staff/SKILL.md)
+- pricing-strategist — [commercial/skills/pricing-strategist/SKILL.md](https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/commercial/skills/pricing-strategist/SKILL.md)
+
+### gtmagents/gtm-agents
+
+- account-health-framework — [plugins/account-management/skills/account-health-framework/SKILL.md](https://github.com/gtmagents/gtm-agents/blob/78e0419f4440bcb43bc80127e174ecf5adef1753/plugins/account-management/skills/account-health-framework/SKILL.md)
+
+### Jakeschincariol/founder-skill
+
+- founder-cfo — [skills/founder-cfo/SKILL.md](https://github.com/Jakeschincariol/founder-skill/blob/fd9385b0cfe1b96bebce3898fbd506d73eff5a9d/skills/founder-cfo/SKILL.md)
+- founder-offer — [skills/founder-offer/SKILL.md](https://github.com/Jakeschincariol/founder-skill/blob/fd9385b0cfe1b96bebce3898fbd506d73eff5a9d/skills/founder-offer/SKILL.md)
+
+### zubair-trabzada/ai-sales-team-claude
+
+- sales-objections — [skills/sales-objections/SKILL.md](https://github.com/zubair-trabzada/ai-sales-team-claude/blob/efef8b8a4ce8c93d8d6b4af9d1423db38f0de2ce/skills/sales-objections/SKILL.md)
+
+### sherazkhanbaloch/muse-ai-animation-skills
+
+- muse-content-strategy — [skills/muse-content-strategy/SKILL.md](https://github.com/sherazkhanbaloch/muse-ai-animation-skills/blob/b80f5dbd37165f985cadbd8e65cad96ab68be095/skills/muse-content-strategy/SKILL.md)
+
+### mattpocock/skills
+
+- chief-of-staff — [skills/in-progress/chief-of-staff/SKILL.md](https://github.com/mattpocock/skills/blob/8497ce434abe59d36dc159ef47d46b4f84912c4f/skills/in-progress/chief-of-staff/SKILL.md)
+
+### mvanhorn/last30days-skill
+
+- last30days — [skills/last30days/SKILL.md](https://github.com/mvanhorn/last30days-skill/blob/3c8e96b510eff2d42de2b87468ea3210670a10b9/skills/last30days/SKILL.md)
+
+### eli-labz/Cognitive-Core-Skills
+
+- discovery — [third-party/knowledge-catalog-main/samples/discovery/SKILL.md](https://github.com/eli-labz/Cognitive-Core-Skills/blob/b1952dc07e97eff10bec7da27f60ddae61407a6b/third-party/knowledge-catalog-main/samples/discovery/SKILL.md)
+
+### benchflow-ai/skillsbench
+
+- skillsbench — [.agents/skills/skillsbench/SKILL.md](https://github.com/benchflow-ai/skillsbench/blob/c4fd665ad7221c9071263668fd77adf6ad3703d7/.agents/skills/skillsbench/SKILL.md)
+
+### agentskills/agentskills
+
+- specification.mdx — [docs/specification.mdx](https://github.com/agentskills/agentskills/blob/83021e2be457a9b6679148719c1f6074f0ad975e/docs/specification.mdx)
+
+
+## B3. Cara Muse memverifikasi
+
+| Yang dicek | Langkah | Yang harus terlihat |
+|---|---|---|
+| Repository ada dan aktif | Buka alamat di B1 | Pemilik, deskripsi, tanggal pembaruan |
+| Lisensi benar | Buka tab LICENSE | MIT atau Apache-2.0 sesuai B1 |
+| Skill bernama itu ada | Buka tautan di B2 | Blok metadata berisi name dan description |
+| Isi tidak berubah | Lihat bagian commit pada alamat | Deret huruf dan angka setelah /blob/ adalah revisi tetap |
+| Isi mirip dokumen kita | Baca bagian Procedure | Langkah setara, bahasa berbeda |
+| Klaim integrasi resmi Muse | Cari nama platform di README | Tidak ada repo yang menyatakan integrasi resmi Muse.ai |
+
+## B4. Batas pemeriksaan
+
+Tautan membuktikan keberadaan dan isi berkas, bukan kualitas atau keamanan. Repository besar punya ratusan berkas; yang dinilai hanya yang tercantum di B2. Lisensi per direktori bisa berbeda dari lisensi repository, terutama anthropics/skills. Bila tautan gagal dibuka, catat sebagai tidak terverifikasi dan lanjutkan tanpa mengarang isinya.
