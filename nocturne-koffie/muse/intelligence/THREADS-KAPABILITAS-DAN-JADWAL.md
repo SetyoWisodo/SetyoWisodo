@@ -275,3 +275,44 @@ Dua kali berkas ini menyimpulkan pekerjaan "berhenti" dari folder yang salah:
 2. "Laporan pagi dan cek malam berhenti sejak 11 Des" — yang benar: cek malam 21.00 berulang dan masih ada; yang berhenti hanya job engagement
 
 Pelajaran: folder kosong bukan bukti pekerjaan berhenti. Yang membuktikan adalah berkas job yang ada atau tidak ada di lokasi yang benar.
+
+## 12 · Format job daily (dari nocturne-cek-malam-2100)
+
+Dibaca 14 Des 2026, 21 baris.
+
+### Tiga perbedaan dari job runonce
+
+| Bagian | runonce | daily |
+|---|---|---|
+| Waktu | `at: 2026-11-30T19:30:00` | `time: 21:00:00` |
+| Percobaan ulang | Tidak ada | `retry: on_failure: true, max_retries: 2` |
+| delivery chat_id | `453154ce-80a5-41d0-8709-1572d68f0eb9` | `6a363d7b-285e-43f6-9bcf-779c5cea8edf` |
+
+`originating_chat_context_json` pada kedua job tetap `453154ce-...`, berbeda dari `delivery`. Berarti asal pembuatan job dan tujuan laporan boleh berbeda.
+
+### Tiga kalimat pengaman di badan job
+
+Disalin apa adanya:
+
+- "Laporkan singkat dalam Bahasa Indonesia ke pengguna SETIAP malam, walau angkanya masih 0 — jangan diam karena nol."
+- "Kalau data live tidak bisa diakses, laporkan itu apa adanya malam ini juga, jangan mengarang angka."
+- "Ini hanya pengecekan dan laporan: jangan memposting, membalas, atau mengubah apa pun."
+
+Kalimat pertama mencegah kegagalan 14 Des (postingan 12.00 tidak tayang, tidak ada pemberitahuan sampai pemilik memeriksa sendiri). Kalimat kedua adalah aturan peristiwa dalam bentuk operasional, ditulis sebelum aturan itu masuk INTI.
+
+### Job yang dibuat 14 Des 2026
+
+`crons/daily/nocturne-engagement-pagi-0900__daily@09:00:00.md`, 42 baris.
+
+| Bagian | Isi |
+|---|---|
+| Waktu | `time: 09:00:00`, Asia/Jakarta |
+| Retry | `on_failure: true`, `max_retries: 2` |
+| Delivery | `6a363d7b-...` (sama dengan cek malam) |
+| Tugas | Satu balasan per sesi, terbitkan lewat publish-post |
+| Larangan | Wargi, taste note, AIS, harga, jualan, lebih dari satu balasan |
+| Aturan waktu | Mengikuti waktu postingan asal |
+| Penutup balasan | Tidak perlu pertanyaan, cukup nimbrung |
+| Gagal | Laporkan apa adanya, jangan mengarang, jangan ulang publish-post |
+
+Sesi 15.30 dan 20.00 belum dibuat. Menunggu bukti job 09.00 benar-benar berjalan.
