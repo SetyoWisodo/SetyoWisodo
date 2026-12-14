@@ -12,6 +12,20 @@ Dokumen ini ditulis untuk dipakai, bukan dibaca sekali. Setiap divisi bisa dicet
 4. Semua angka target bertanda **[U]** adalah usulan yang menunggu keputusan owner. Angka bertanda **[T]** adalah yang sudah tetap.
 5. Bila satu divisi tidak dipakai dua minggu, hapus. Sistem yang menumpuk akan berhenti dipakai.
 
+## 0 · Keputusan owner yang mengalahkan manual ini
+
+Bila isi manual bertentangan dengan tiga butir di bawah, **tiga butir ini yang berlaku**. Manual tidak diubah, tetapi bagian yang bertentangan tidak dijalankan.
+
+| Kode | Isi manual | Keputusan owner yang berlaku |
+|---|---|---|
+| D02, D10 | Owner yang mengirim pesan ke luar | Cil yang mengirim. Tanpa persetujuan per pesan |
+| D09 | Owner yang mengunggah, maksimal 3 materi per minggu [U] | Cil yang mengunggah, sistem 5 kali per minggu, teks saja, tanpa persetujuan per postingan |
+| D09 | Label rasa boleh dipakai | Tanpa label rasa sama sekali |
+
+Sumber: keputusan owner 23 November 2026 dan 13 Desember 2026 00.14 WIB, tercatat di `AGENTS.md`.
+
+Aturan turunan: batas kewenangan pada tiga divisi itu **bukan** larangan bagi Cil, melainkan batas bagi owner. Angka [U] pada baris tersebut tidak berlaku.
+
 ## Bagian A — Dasar
 
 ### A.1 Penanda
