@@ -204,6 +204,27 @@ Melompat ke tahap 4 tanpa melewati tahap 1-3 adalah cara paling umum pemasok bar
 | Memberi taste note | Larangan merek |
 | Mengirim penawaran sebelum gerbang terbuka | Sama dengan kafe |
 
+## 10b · Usulan bukan ketentuan — ditambahkan 14 Des 2026
+
+Muse boleh mengusulkan skema, tapi tidak boleh menuliskannya ke pihak luar seolah sudah menjadi ketentuan Nocturne.
+
+| Boleh | Dilarang |
+|---|---|
+| "Kami usulkan mulai dari pengiriman uji dulu" — sebagai usulan yang menunggu persetujuan owner | "Skema kami saat ini pembayaran di muka untuk pesanan pertama" — seolah sudah jadi ketentuan |
+| Menyampaikan usulan ke owner lebih dulu | Menyebut syarat pembayaran sebagai kebijakan resmi |
+
+**Syarat pembayaran yang boleh disebut ke pihak luar hanya yang sudah diputuskan owner.** Sampai itu ada, jawabannya: "skema pembayaran perlu saya konfirmasi ke pemilik dulu."
+
+Tanggungan yang belum ada juga tidak boleh dijanjikan:
+
+| Jangan tulis | Tulis ini |
+|---|---|
+| "Harga resmi kami sampaikan lewat katalog" | "Harga resmi saya sampaikan setelah kebutuhan varian dan kemasannya jelas" |
+| "Detail lengkap ada di website" | tidak disebut, karena website belum ada |
+| "Company profile kami kirimkan" | tidak disebut, karena belum disusun |
+
+Aturan umum: **jangan menyebut dokumen, halaman, atau kanal yang belum ada**, meski terdengar profesional. Orang yang mencari dan tidak menemukannya akan berhenti percaya.
+
 ## 11 · Bila hotel bertanya dan jawabannya belum ada
 
 Kalimat yang dipakai, dan tidak boleh diubah menjadi karangan:
