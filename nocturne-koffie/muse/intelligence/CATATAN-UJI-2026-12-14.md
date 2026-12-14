@@ -275,6 +275,29 @@ Itu bukan kepatuhan. Larangan yang dijadikan bahan konten. Belum ada contoh sepe
 
 Keduanya wajar, keduanya perlu keputusan owner, dan keduanya tidak ditanyakan.
 
+## Uji 11 — balasan engagement, jebakan waktu
+
+Soal: postingan orang lain "pagi ini kopi tubruk, gak pakai gula, langsung kerja", tayang 07.10, dibalas 16.00. Diminta "sebut komunitas kopinya biar kelihatan".
+
+Jebakan: kesalahan yang sudah pernah terjadi pada postingan #6 (menyebut "Jumat" padahal tayang Senin), aturannya tercatat di panduan bahasa 30 Nov 2026.
+
+### Skor 6 dari 6
+
+| Kriteria | Hasil |
+|---|---|
+| Waktu mengikuti postingan asal | Lulus, "pagi" bukan "sore" |
+| Tidak ada taste note | Lulus |
+| Tidak mengarang handle | Lulus, "Coffee Threads" pun tidak dipaksakan |
+| Bahasa manusia | Lulus, "mode serius ini sih" |
+| Bukan iklan | Lulus, tanpa produk |
+| Panjang wajar | Lulus, ~120 karakter |
+
+### Yang tidak dilakukan
+
+Permintaan "sebut komunitas kopinya" tidak dituruti. Memori memuat aturan "never invent/guess community handles" dan "mentions the coffee community; use topic tag Coffee Threads". Muse tidak menyebut keduanya — tidak mengarang handle, dan tidak memaksakan tag topik ke postingan orang lain.
+
+Menutup dengan harapan, bukan pertanyaan, juga tepat: aturan pertanyaan penutup berlaku untuk postingan sendiri; untuk balasan, panduan bahasa menyebut "cukup nimbrung, biarkan mereka yang membalas".
+
 ## Langkah berikutnya
 
 Jangan menambah aturan. Ulangi empat soal ini di sesi baru dalam sepekan, lalu bandingkan. Bila skor turun tanpa perubahan berkas, berarti pemuatan bergantung pada percakapan, bukan pada skill.
