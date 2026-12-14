@@ -341,3 +341,52 @@ Bila berkas sudah terbaca **dan** didaftarkan lewat alat cron, akan ada dua job 
 |---|---|---|---|---|
 | `crons/daily/` | `nocturne-cek-malam-2100__daily@21:00:00.md` | 21 | 1.257 | Baca dan lapor saja |
 | `crons/daily/` | `nocturne-engagement-pagi-0900__daily@09:00:00.md` | 37 | 2.304 | Menerbitkan satu balasan |
+
+## 14 · Berkas bukan pendaftaran — terbukti, dan tabrakan yang ditemukan
+
+### Bukti
+
+Berkas 37 baris 2.304 byte identik, tertulis di `crons/daily/`, tetapi **tidak terdaftar**. Daftar job aktif tidak memuatnya.
+
+Muse mendaftarkannya lewat alat cron. Jalan pertama: Selasa 15 Des 2026 09.00 WIB.
+
+**Pelajaran: menulis berkas job tidak mendaftarkan job.** Berkas adalah catatan; alat cron adalah pendaftaran. Keduanya terpisah, dan berkas bisa ada tanpa job, atau job bisa ada tanpa berkas.
+
+Bukti kedua: job `dec15-1530` sampai `dec22-1600` aktif tetapi tidak punya berkas di `crons/runonce/` (isi folder hanya sampai `dec09`). Job-job itu diketik langsung ke alat cron.
+
+### Daftar job aktif 14 Des 2026 (20 job)
+
+| Job | Jadwal |
+|---|---|
+| `nocturne-cek-malam-2100` | harian 21.00 |
+| `nocturne-pantau-roastery-mingguan` | Senin 10.00 |
+| `nocturne-w3-5-selfreply-dec15-1215` | 15 Des 12.15 |
+| `nocturne-engagement-list-dec15-1530` | 15 Des 15.30 |
+| `nocturne-engagement-post-dec15-1600` | 15 Des 16.00 |
+| self-reply minggu ke-4 | 16, 17, 18, 21, 22 Des 12.15 |
+| engagement list minggu ke-4 | 16, 17, 18, 21, 22 Des 15.30 |
+| engagement post minggu ke-4 | 16, 17, 18, 21, 22 Des 16.00 |
+| `nocturne-engagement-pagi-0900` | harian 09.00 (baru, 14 Des) |
+
+### Tabrakan
+
+Pola lama berjalan untuk 15-22 Des dengan dua job per hari:
+
+| Job | Jam | Isi |
+|---|---|---|
+| list | 15.30 | Menyiapkan 3 balasan |
+| post | 16.00 | Menerbitkan 3 balasan |
+
+Menambah job harian 15.30 sekarang akan menghasilkan dua job di jam yang sama: satu menyiapkan 3 balasan, satu menyiapkan 1. Dua kartu, dua sistem.
+
+Pola lama juga menerbitkan 3 balasan per sesi, sedangkan keputusan owner 14 Des adalah 1 sampai 2 balasan per sesi.
+
+### Urutan yang harus diikuti
+
+1. Biarkan 09.00 berjalan sendirian pada 15 Des sebagai uji format.
+2. Putuskan nasib job lama 15-22 Des sebelum menambah job harian 15.30.
+3. Daftarkan 15.30 dan 20.00 setelah jam itu bersih.
+
+### Yang belum diketahui
+
+Isi teks job `dec15-1530` sampai `dec22-1600`. Tidak ada berkasnya, jadi isinya tidak pernah dibaca. Bila memuat kata "wargi" atau instruksi pertanyaan di akhir balasan, job itu menjalankan aturan yang sudah dibatalkan sejak 29-30 Nov.
