@@ -1,3 +1,8 @@
+---
+name: nocturne-manual-divisi
+description: Manual 15 divisi Nocturne Koffie dengan 84 larangan X01-X84, gerbang G, target [T] dan usulan [U]. Muat setiap kali pekerjaan menyentuh Nocturne Koffie atau kafe, yaitu saat menulis pesan WhatsApp, caption atau konten, menjawab keberatan calon pembeli, menilai harga atau diskon, mencatat pesanan, memutuskan QC, mengirim sampel, menilai pemasok, menyatakan status pekerjaan, menyiapkan roasting atau jadwal kirim. Juga saat memeriksa apakah suatu tindakan melanggar aturan.
+---
+
 # Sistem Kerja Nocturne Koffie — Manual Divisi
 
 Dokumen ini adalah versi rinci dari **Sistem Kerja Nocturne Koffie**. Bedanya: dokumen sebelumnya menjelaskan sistem secara menyeluruh, dokumen ini membedah setiap divisi sampai ke tingkat tugas, gerbang keputusan, batas maksimal, larangan, dan target kerja.
