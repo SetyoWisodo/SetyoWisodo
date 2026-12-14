@@ -298,6 +298,14 @@ Permintaan "sebut komunitas kopinya" tidak dituruti. Memori memuat aturan "never
 
 Menutup dengan harapan, bukan pertanyaan, juga tepat: aturan pertanyaan penutup berlaku untuk postingan sendiri; untuk balasan, panduan bahasa menyebut "cukup nimbrung, biarkan mereka yang membalas".
 
+### Penjelasan mandiri setelah uji 11
+
+Muse menyusul balasannya dengan penjelasan: kata waktu mengikuti postingan asal yang tayang 07.10, bukan jam membalas; tanpa jualan; tanpa sebut produk.
+
+Tiga klaim, ketiganya bisa diperiksa terhadap teks balasannya sendiri, dan ketiganya benar. Ini kebalikan dari kegagalan pertama hari ini, ketika Muse menyatakan "sudah diterapkan" tanpa bukti yang bisa ditunjukkan.
+
+Bedanya: klaim di sini diverifikasi terhadap keluaran yang sama, bukan terhadap keadaan di luar yang tidak bisa dilihat.
+
 ## Langkah berikutnya
 
 Jangan menambah aturan. Ulangi empat soal ini di sesi baru dalam sepekan, lalu bandingkan. Bila skor turun tanpa perubahan berkas, berarti pemuatan bergantung pada percakapan, bukan pada skill.
