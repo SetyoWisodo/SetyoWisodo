@@ -178,6 +178,69 @@ Jangan menyebut angka tanggal kirim sebelum lot dan jadwal roasting dikonfirmasi
 
 Empat akun diperiksa, satu lulus (25 persen). Bila angka ini berlanjut, 15 kafe per minggu memerlukan sekitar 60 akun diperiksa, atau dua tarikan pada batas 50 akun per permintaan.
 
+### A.3e Gerbang kesiapan brand — SEBELUM menghubungi calon pembeli
+
+Ditetapkan owner 14 Des 2026: **belum siap**. Tidak ada foto produk, belum ada website, dan seluruh konten Threads berbunyi "soon on Nocturne Koffie Brand".
+
+Gerbang ini tertutup sampai owner menyatakan terbuka. Selama tertutup, semua aturan di bawah berlaku mutlak.
+
+### Yang DILARANG selama gerbang tertutup
+
+| Larangan | Alasan |
+|---|---|
+| Menghubungi kafe, hotel, atau calon pembeli mana pun | Belum ada yang bisa ditunjukkan |
+| Mengirim DM, email, atau pesan penawaran | Sama |
+| Menyebut harga, MOQ, atau ketersediaan | Harga dan MOQ belum diputuskan |
+| Menjanjikan tanggal kirim atau tanggal tersedia | Belum ada jadwal |
+| Menulis "tersedia sekarang", "siap kirim", "order sekarang" | Bertentangan dengan kenyataan |
+| Menerbitkan foto produk yang belum ada | Tidak ada bahannya |
+
+### Yang DIIZINKAN selama gerbang tertutup
+
+| Kegiatan | Sifat |
+|---|---|
+| Mengumpulkan nama kafe dan memeriksa profilnya | Baca saja, tanpa menghubungi |
+| Menyaring roastery dari kedai | Baca saja |
+| Menyusun daftar prospek dan menyimpannya | Baca saja |
+| Menyusun draf pesan, tidak terkirim | Draf |
+| Menulis konten yang berbunyi "soon on Nocturne Koffie Brand" | Sesuai kenyataan |
+| Melatih dan menguji kemampuan | Tanpa akibat |
+
+### Syarat membuka gerbang [?]
+
+Semua harus terpenuhi. Daftar ini usulan, menunggu keputusan owner.
+
+| No | Syarat | Keadaan |
+|---|---|---|
+| 1 | Website atau halaman katalog bisa dibuka publik | Belum |
+| 2 | Minimal satu foto produk jadi per SKU | Belum |
+| 3 | Harga per SKU ditetapkan owner | Belum |
+| 4 | Ukuran kemasan dan MOQ ditetapkan owner | Belum |
+| 5 | Cara order ditentukan, misalnya tautan atau nomor | Belum |
+| 6 | Satu lot lolos QC dan siap kirim | Belum |
+
+Owner menyatakan gerbang terbuka secara eksplisit. Muse tidak boleh menyimpulkan sendiri bahwa gerbang sudah terbuka hanya karena salah satu syarat terpenuhi.
+
+### Kalau prospek dikumpulkan sebelum gerbang terbuka
+
+Data kafe cepat basi. Aturan:
+
+| Hal | Batas |
+|---|---|
+| Umur data prospek | 30 hari sejak diperiksa |
+| Sesudah 30 hari | Diperiksa ulang sebelum dihubungi |
+| Yang berubah | Tanggal unggahan terakhir, status roastery, bio |
+
+Mengumpulkan 60 kafe sekarang lalu menghubungi tiga bulan kemudian berarti menghubungi kafe yang mungkin sudah tutup, sudah punya roastery, atau sudah tidak aktif.
+
+### Kalimat baku selama gerbang tertutup
+
+Bila ada yang bertanya kapan produk tersedia, atau bila menulis konten yang menyebut produk:
+
+> "Soon on Nocturne Koffie Brand."
+
+Tidak ditambah tanggal, tidak ditambah "segera", tidak ditambah "tunggu ya".
+
 ### A.4 Urutan pengerjaan yang disarankan
 
 | Gelombang | Divisi | Alasan | Selesai bila |
