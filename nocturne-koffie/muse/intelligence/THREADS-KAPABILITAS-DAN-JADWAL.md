@@ -222,3 +222,56 @@ Dari tangkapan layar pemilik, bukan dari berkas:
 - Keduanya memakai sapaan "Sobat kopi" — aturan baru sudah diterapkan, bukan "wargi".
 
 Berarti job engagement hari ini sudah memakai aturan yang benar, meski berkasnya tidak ada di `cron.d/`.
+
+## 11 · Lokasi sebenarnya sistem cron (14 Des 2026)
+
+Cron tidak tinggal di `~/workspace/cron.d/`. Ia tinggal di dalam tiap goal.
+
+### Struktur
+
+```
+~/workspace/goals/<nama-goal>/crons/
+  daily/
+  runonce/
+  weekly/
+```
+
+Goal yang ada di `~/workspace/goals/`: 19, termasuk `nocturne-koffie-brand-marketing`, `nocturne-koffie-brand-website`, `nocturne-division-manual-rollout`, `rekap-harian-pagi`, `surviving-the-future-book-sales-push`.
+
+### Isi goal marketing
+
+| Folder | Isi |
+|---|---|
+| `crons/daily/` | `nocturne-cek-malam-2100__daily@21:00:00.md` |
+| `crons/runonce/` | 8 berkas |
+| `crons/weekly/` | Kosong |
+| `agent_notes/`, `briefs/`, `references/` | Kosong |
+| `hidden_files/` | Tempat draf engagement |
+
+### Yang benar-benar berhenti
+
+Job di `runonce`:
+
+| Job | Waktu |
+|---|---|
+| engagement-list-dec01-1530 | 1 Des 15.30 |
+| engagement-list-dec02-1530 | 2 Des 15.30 |
+| engagement-list-dec04-1530 | 4 Des 15.30 |
+| engagement-list-dec07-1530 | 7 Des 15.30 |
+| engagement-list-dec08-1530 | 8 Des 15.30 |
+| check-dec07-2100 | 7 Des 21.00 |
+| check-dec08-2100 | 8 Des 21.00 |
+| check-dec09-2100 | 9 Des 21.00 |
+
+Sesi engagement terakhir 8 Des 2026. Tidak ada untuk 9 sampai 14 Des.
+
+Sebabnya bukan kerusakan: semua job engagement dibuat sebagai `runonce`, satu per satu. Tidak pernah ada jadwal berulang yang bisa hilang. Setiap hari harus dibuatkan job baru, dan pembuatannya berhenti.
+
+### Koreksi atas klaim sebelumnya
+
+Dua kali berkas ini menyimpulkan pekerjaan "berhenti" dari folder yang salah:
+
+1. "`threads-cli` baca-saja" — yang benar: `publish-post` ada di jalur lain
+2. "Laporan pagi dan cek malam berhenti sejak 11 Des" — yang benar: cek malam 21.00 berulang dan masih ada; yang berhenti hanya job engagement
+
+Pelajaran: folder kosong bukan bukti pekerjaan berhenti. Yang membuktikan adalah berkas job yang ada atau tidak ada di lokasi yang benar.
