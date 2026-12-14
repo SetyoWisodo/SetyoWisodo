@@ -90,6 +90,53 @@ Contoh keputusan ini sudah ada di memori sejak 13 Des 2026 00.14 WIB, ketika own
 
 Yang tetap di tangan owner: QC produk fisik, keputusan harga dan diskon, keputusan lot, dan persetujuan templat awal.
 
+### A.3c Aturan saringan prospek — 14 Des 2026
+
+Ditetapkan owner: agent menjelajahi akun kafe di media sosial, dan hanya menghubungi kafe yang memenuhi **semua** syarat di bawah.
+
+| Syarat | Lulus | Gagal |
+|---|---|---|
+| Punya akun media sosial aktif | Posting dalam 90 hari terakhir | Dorman lebih dari 90 hari |
+| Menjual kopi, bukan hanya makanan | Menu memuat kopi seduh atau espresso | Tidak ada kopi di menu |
+| **Bukan roastery** | Menjual kopi tanpa menyangrai sendiri | Punya mesin roasting atau rumah sangrai sendiri |
+| Bukan pemasok green bean | Menjual minuman, bukan biji mentah | Menjual green bean |
+
+### Ciri yang harus dicari sebelum menyimpulkan "bukan roastery"
+
+| Ciri di profil atau feed | Arti |
+|---|---|
+| Menyebut "roastery", "roaster", "rumah sangrai", "sangrai sendiri" | Roastery — **gagal** |
+| Menjual biji kopi dengan nama merek sendiri + tanggal roasting | Roastery — **gagal** |
+| Menjual biji kopi merek lain | Kedai, bukan roastery — **lulus** |
+| Menu minuman + makanan, tanpa menyebut sangrai | Kedai — **lulus** |
+| Menyebut biji dari roastery tertentu sebagai pemasok | Kedai — **lulus**, dan nama roastery itu berguna |
+
+**Bila ragu, jangan hubungi.** Menghubungi roastery dengan tawaran biji adalah kesalahan yang tidak bisa ditarik, dan roastery adalah calon pesaing, bukan calon pembeli.
+
+### Jangkauan
+
+Nasional, bukan hanya Banyuwangi. Pelanggan yang bisa dilayani lewat ekspedisi tidak dibatasi kota.
+
+### Urutan kerja
+
+1. Kumpulkan akun kafe dari media sosial. Catat nama, kota, tautan, tanggal unggahan terakhir.
+2. Saring dengan empat syarat di atas. Buang yang gagal, catat alasannya.
+3. Untuk yang lulus, susun pesan pembuka. Owner menyetujui templat sekali.
+4. Kirim, maksimal satu tindak lanjut, hormati penolakan.
+5. Catat di register Peluang: ID anonim, kota, tahap, tindak lanjut.
+
+### Larangan
+
+| Kode | Larangan |
+|---|---|
+| X09 | Menyebut harga tanpa persetujuan owner |
+| X10 | Menghubungi kafe yang sudah menolak |
+| X11 | Mengirim lebih dari satu tindak lanjut |
+| X12 | Menyebut nama AIS di DM atau email |
+| X13 | Mengarang nama, kota, atau menu kafe |
+
+Kode di tabel ini sementara; nomor akhir mengikuti penomoran manual.
+
 ### A.4 Urutan pengerjaan yang disarankan
 
 | Gelombang | Divisi | Alasan | Selesai bila |
