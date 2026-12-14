@@ -58,7 +58,7 @@ Larangan tanpa angka tetap larangan. Yang diberi angka adalah kapasitas, karena 
 | Kode | Divisi | Pemilik proses | Irama | Konteks skill |
 |---|---|---|---|---|
 | D01 | Pasar dan Riset Pelanggan | Muse menyusun, owner mewawancarai | Bulanan, atau saat ada kafe baru | 3 |
-| D02 | Prospek dan Penjualan | Muse menyusun, owner mengirim | Harian | 5 |
+| D02 | Prospek dan Penjualan | Muse menyusun dan mengirim, owner menyetujui templat sekali | Harian | 5 |
 | D03 | Sampel dan Uji Rasa | Muse mengelola antrean, owner menyetujui | Mingguan | 2, 10 |
 | D04 | Produk dan QC | Owner memutuskan, Muse mencatat | Per lot | 10 |
 | D05 | Roasting dan Mitra AIS | Owner berkomunikasi, Muse menyiapkan | Per batch | 8 |
@@ -66,12 +66,29 @@ Larangan tanpa angka tetap larangan. Yang diberi angka adalah kapasitas, karena 
 | D07 | Pesanan dan Pemenuhan | Muse mencatat, owner menyetujui | Harian | 10 |
 | D08 | Pengiriman dan Kemasan | Owner mengepak, Muse menyiapkan dokumen | Per pesanan | 8, 10 |
 | D09 | Pemasaran dan Konten | Muse menulis, owner menyetujui | Mingguan | 6 |
-| D10 | Layanan Pelanggan | Muse menyusun balasan, owner mengirim | Harian | 5 |
+| D10 | Layanan Pelanggan | Muse menyusun dan mengirim, owner menyetujui templat sekali | Harian | 5 |
 | D11 | Retensi dan Kesehatan Akun | Muse memantau, owner menghubungi | Mingguan | 7 |
 | D12 | Kemitraan dan Pemasok | Owner memutuskan, Muse menilai | Bulanan | 8 |
 | D13 | Data dan Catatan | Muse memadatkan, owner menyimpan | Mingguan | 9 |
 | D14 | Perbaikan Sistem | Muse mengusulkan, owner menyetujui | Bulanan | 12 |
 | D15 | Keputusan dan Prioritas | Owner memutuskan, Muse menyusun pilihan | Harian | 1, 11 |
+
+### A.3b Koreksi kepemilikan proses — 14 Des 2026
+
+Dua baris di A.3 semula menulis "owner mengirim" untuk D02 dan D10. Itu bertentangan dengan keputusan owner 14 Desember: owner berperan sebagai CEO dan QC produk, sisanya dijalankan Muse.
+
+Yang berlaku sekarang:
+
+| Divisi | Sebelum | Sesudah |
+|---|---|---|
+| D02 Prospek | Muse menyusun, owner mengirim | Muse menyusun dan mengirim, owner menyetujui templat sekali |
+| D10 Layanan Pelanggan | Muse menyusun balasan, owner mengirim | Muse menyusun dan mengirim, owner menyetujui templat sekali |
+
+Bentuknya sama dengan rencana agen B2B di memori: "first template approved once by user then runs automatically".
+
+Contoh keputusan ini sudah ada di memori sejak 13 Des 2026 00.14 WIB, ketika owner memutuskan Cil mengirim pesan dan postingan tanpa persetujuan per item. D02 dan D10 mengikuti pola yang sama.
+
+Yang tetap di tangan owner: QC produk fisik, keputusan harga dan diskon, keputusan lot, dan persetujuan templat awal.
 
 ### A.4 Urutan pengerjaan yang disarankan
 
