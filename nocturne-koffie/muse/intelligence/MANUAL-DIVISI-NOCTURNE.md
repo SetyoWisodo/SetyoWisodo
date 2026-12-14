@@ -137,6 +137,47 @@ Nasional, bukan hanya Banyuwangi. Pelanggan yang bisa dilayani lewat ekspedisi t
 
 Kode di tabel ini sementara; nomor akhir mengikuti penomoran manual.
 
+### A.3d Jangkauan kota prospek — 14 Des 2026
+
+Ditetapkan owner: karena Nocturne berbasis di Banyuwangi, prospek diambil dari kota lain. Banyuwangi sendiri tetap dilayani lewat tiga kafe yang sudah berjalan.
+
+### Gelombang kota
+
+| Gelombang | Kota | Perkiraan kirim | Alasan urutan |
+|---|---|---|---|
+| 1 | Jember | 1 hari | Terdekat, kopi paling segar, bisa dites minggu ini |
+| 2 | Bali (Denpasar, Ubud, Canggu) | 1-2 hari | Pasar kafe besar, banyak kedai tanpa roastery |
+| 3 | Malang | 1-2 hari | Banyak kedai, kota pelajar |
+| 4 | Surabaya | 2 hari | Pasar terbesar di Jawa Timur |
+| 5 | Yogyakarta | 2-3 hari | Banyak kedai specialty, batas atas kesegaran |
+| 6 | Kota lain | 3+ hari | Hanya bila tiga gelombang pertama terisi |
+
+### Batas kesegaran
+
+Kopi sangrai terbaik diminum 7-14 hari setelah roasting. Bila perkiraan kirim ditambah waktu penyimpanan melewati 14 hari, kopi tidak layak dikirim.
+
+| Yang harus disebut di pesan ke kota jauh | Yang tidak perlu disebut ke Jember |
+|---|---|
+| Perkiraan waktu sampai | - |
+| Tanggal roasting saat dikirim | - |
+| Cara penyimpanan selama pengiriman | - |
+
+Jangan menyebut angka tanggal kirim sebelum lot dan jadwal roasting dikonfirmasi AIS.
+
+### Urutan kerja per kota
+
+1. Cari nama kafe di kota itu lewat pencarian web atau Threads.
+2. Pastikan akun Instagramnya benar lewat `account-search`. Hasil pencarian kandidat, bukan identitas terverifikasi.
+3. Baca `user-profile` dan `posts`: aktif dalam 90 hari, jual kopi, bukan roastery.
+4. Bila bio meragukan, pakai `media-understanding` untuk melihat isi foto.
+5. Catat yang lulus di register Peluang, lengkap dengan kota dan alasan lulus.
+6. Susun pesan. Owner menyetujui templat sekali per gelombang kota.
+7. Kirim maksimal satu tindak lanjut, hormati penolakan.
+
+### Catatan hasil uji Banyuwangi
+
+Empat akun diperiksa, satu lulus (25 persen). Bila angka ini berlanjut, 15 kafe per minggu memerlukan sekitar 60 akun diperiksa, atau dua tarikan pada batas 50 akun per permintaan.
+
 ### A.4 Urutan pengerjaan yang disarankan
 
 | Gelombang | Divisi | Alasan | Selesai bila |
