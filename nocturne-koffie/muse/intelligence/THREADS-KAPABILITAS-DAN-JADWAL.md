@@ -167,3 +167,58 @@ Contoh nyata dari arsip:
 ### Yang belum diketahui
 
 Isi di dalam berkas job. Tanpa itu, nama dan waktu bisa dibuat tetapi perintahnya belum.
+
+## 10 · Anatomi berkas job cron (dari arsip 30 Nov 2026)
+
+Dibaca dari `nocturne-engagement-list-nov30-1930__runonce@2026-11-30T19:30:00.md`, 28 baris.
+
+### Frontmatter
+
+| Kunci | Contoh | Fungsi |
+|---|---|---|
+| `id` | `nocturne-engagement-list-nov30-1930` | Sama dengan nama berkas tanpa sufiks |
+| `title` | `Daftar engagement 20.00 — Senin 30 Nov` | Judul yang tampil |
+| `enabled` | `true` | Job aktif |
+| `owner` | `goal:nocturne-koffie-brand-marketing` | Terikat ke satu goal |
+| `mode` | `task` | Jenis job |
+| `schedule.kind` | `runonce` | Atau `daily` |
+| `schedule.timezone` | `Asia/Jakarta` | Zona waktu tetap |
+| `schedule.at` | `2026-11-30T19:30:00` | Waktu jalan |
+| `delivery[].chat_id` | `453154ce-80a5-41d0-8709-1572d68f0eb9` | Ke mana laporan dikirim |
+| `metadata.tags` | `[cron:exact-time]` | Penanda jenis |
+| `originating_chat_context_json` | chat_id yang sama | Konteks asal job |
+| `presentation_locale` | `en-US` | Tetap |
+
+### Badan
+
+Prosa berbahasa Indonesia, bukan kode. Berisi konteks, keputusan yang sudah diambil, lalu langkah bernomor. Bukan perintah shell.
+
+### Pola dua job berpasangan
+
+| Job | Jam | Tugas |
+|---|---|---|
+| `...-list-nov30-1930` | 19.30 | Menyiapkan daftar. Tertulis tegas: "job ini HANYA menyiapkan daftar, JANGAN memposting apa pun" |
+| `...-post-nov30-2000` | 20.00 | Memposting 3 balasan terpilih, satu kartu persetujuan per balasan |
+
+### Dua aturan di dalam template yang sudah tidak berlaku
+
+Ini alasan utama mengapa template November tidak boleh disalin apa adanya.
+
+| Di berkas job | Keadaan sekarang |
+|---|---|
+| Langkah 3: sapaan "Warga/wargi" | **Dilarang sejak 29 Nov 2026 18.40 WIB.** Berkas dibuat 29 Nov 11.49, jadi penulisnya belum tahu |
+| Langkah 3: pertanyaan di akhir untuk balasan | Diubah 30 Nov: balasan cukup nimbrung, tidak perlu bertanya |
+| Langkah 3: "1 emoji maksimal" | Tidak bertentangan, tetap berlaku |
+
+Berkas job adalah potret aturan pada hari ia ditulis. Menyalinnya berarti membekukan aturan lama.
+
+### Yang terlihat dari kartu persetujuan 14 Des 2026 16.00
+
+Dari tangkapan layar pemilik, bukan dari berkas:
+
+- Job bernama `Nocturne Engagement Post Dec14 1600` ada dan berjalan hari ini.
+- Satu balasan **Allowed** 32 menit sebelum 16.34, ke postingan FBID 18227637076355333.
+- Satu balasan lain **menunggu** ketukan.
+- Keduanya memakai sapaan "Sobat kopi" — aturan baru sudah diterapkan, bukan "wargi".
+
+Berarti job engagement hari ini sudah memakai aturan yang benar, meski berkasnya tidak ada di `cron.d/`.
