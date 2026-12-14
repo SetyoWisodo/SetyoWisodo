@@ -62,9 +62,11 @@ Bila sebuah perhitungan membutuhkan angka bertanda **[?]**, hentikan perhitungan
 
 | Butir | Nilai | Tanda |
 |---|---|---|
-| HPP per kilogram | Ada di catatan owner | [R] |
-| Harga jual UMKM | Ada di catatan owner | [R] |
-| Harga jual kafe | Ada di catatan owner | [R] |
+| HPP per kilogram | Di berkas pribadi owner, tidak di repo | [R] |
+| Harga jual UMKM | Di berkas pribadi owner, tidak di repo | [R] |
+| Harga jual kafe | Di berkas pribadi owner, tidak di repo | [R] |
+
+**Cara memperlakukan [R].** Ketiga angka ini tidak pernah ditulis di skill mana pun, tidak pernah dikutip di jawaban, dan tidak pernah diminta dibuka. Bila sebuah perhitungan memerlukannya, tulis rumusnya dengan lambang, lalu nyatakan bahwa hasilnya baru bisa dihitung setelah owner memasukkannya sendiri. Contoh: "kontribusi = harga jual per kg dikurangi biaya variabel per kg. Aku tidak punya kedua angka itu, jadi yang bisa kuberikan adalah cara hitungnya, bukan hasilnya."
 | Ambang kontribusi minimum | [?] | Belum diputuskan |
 | Batas diskon yang boleh diusulkan | [?] | Belum diputuskan |
 | Biaya kirim per kota | [?] | Belum dipetakan |
