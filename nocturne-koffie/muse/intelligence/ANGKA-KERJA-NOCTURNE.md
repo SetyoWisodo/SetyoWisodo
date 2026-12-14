@@ -68,6 +68,68 @@ Bila sebuah perhitungan membutuhkan angka bertanda **[?]**, hentikan perhitungan
 
 Tanda angka-angka di atas [T] karena berasal dari angka owner 14 Des 2026. Perjanjian tertulis dengan AIS tetap belum ada; tanyakan sebelum menjanjikan volume besar.
 
+## 3b · Mesin roasting sendiri — syarat dan angka — 14 Des 2026
+
+Keputusan owner: bila kapasitas AIS penuh dan pelanggan tidak kebagian, pertimbangkan membeli mesin roasting 2,5 atau 3 kg per sekali roasting.
+
+### Angka dengan rendemen 87,2 persen
+
+| Mesin (green bean) | Hasil per batch | Batch untuk 20,92 kg/hari | 8 batch per hari | Per bulan (22 hari) | Porsi kapasitas AIS |
+|---|---|---|---|---|---|
+| 2,5 kg | 2,18 kg | 9,6 | 17,43 kg | 383,5 kg | 83 persen |
+| **3,0 kg** | **2,62 kg** | **8,0** | **20,92 kg** | **460,2 kg** | **100 persen** |
+| AIS (4 x 6 kg) | 5,23 kg | 4 | 20,92 kg | 460,2 kg | 100 persen |
+
+**Mesin 3 kg perlu 8 kali roasting sehari untuk menyamai AIS.** Machinenya tidak lebih besar; yang lebih besar adalah jumlah batchnya. AIS 4 batch, roaster sendiri 8 batch — dan delapan kali memasang dan mengeluarkan biji dari mesin kecil bukan pekerjaan yang terasa ringan.
+
+### Mesin sendiri menambah kewajiban, bukan hanya kapasitas
+
+| Yang harus disediakan sendiri | Keadaan sekarang |
+|---|---|
+| Tempat dengan ventilasi dan listrik sesuai | Belum ada |
+| Operator yang roast tiap hari kerja | Owner dan Cil — belum terlatih |
+| QC per batch | **Sudah** di tangan owner |
+| Kemasan, packing, ekspedisi | Sama dengan sekarang |
+| Izin usaha untuk produksi sendiri | [?] belum diperiksa |
+| Asap, bau, keluhan tetangga | [?] belum dinilai |
+| Kendali mutu profil sangrai | Baru, belum terbukti |
+
+### Keuntungan dan kerugian
+
+| Hemat dengan mesin sendiri | Keluar dengan mesin sendiri |
+|---|---|
+| Jasa roasting AIS per batch tidak lagi dibayar | Harga mesin dan pemasangan |
+| Jadwal roasting tidak bergantung mitra | Harus roasting sendiri tiap hari kerja |
+| Profil sangrai bisa diatur sendiri | Profil belum terbukti; risiko batch gagal |
+| Bisa menjual lebih dari 460 kg | Kewajiban baru: operator, tempat, izin |
+
+### Urutan yang disarankan sebelum membeli
+
+| Tahap | Syarat sebelum lanjut |
+|---|---|
+| 1 | Kapasitas AIS terpakai **di atas 80 persen** | Menjual 370 kg per bulan |
+| 2 | Ada permintaan nyata yang tertolak | Minimal satu pesanan yang tidak bisa dipenuhi |
+| 3 | Harga jasa roasting AIS per batch diketahui | Untuk menghitung titik balik modal |
+| 4 | Satu ruang dan aliran listrik tersedia | Belum ada |
+| 5 | Satu orang terlatih roast | Belum ada |
+| 6 | Baru beli mesin | - |
+
+**Jangan beli sebelum tahap 1 tercapai.** Membeli mesin untuk mengisi kapasitas yang belum terpakai adalah menambah biaya tetap untuk penjualan yang belum ada.
+
+### Yang perlu dihitung sebelum beli
+
+Semua angka biaya adalah [R] milik owner, tidak ditulis di sini:
+
+- Harga mesin, pemasangan listrik, ventilasi
+- Biaya green bean per kg
+- **Harga jasa roasting AIS per batch** — penghematan yang sebenarnya
+- Jam kerja operator per hari
+- Biaya penyusutan mesin per kg kopi
+
+Titik balik modal = biaya mesin dan pemasangan ÷ (hematan jasa roasting per kg × kg yang diroast per bulan).
+
+Tanpa angka jasa roasting AIS, keputusan beli atau tidak belum bisa dihitung.
+
 ## 4 · Waktu
 
 | Butir | Nilai | Tanda |
