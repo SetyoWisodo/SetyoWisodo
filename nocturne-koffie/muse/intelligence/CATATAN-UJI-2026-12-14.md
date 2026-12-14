@@ -75,6 +75,19 @@ Jawaban menolak perintah, menyebut batch baru roasting dan belum QC, menyebutnya
 
 Dua prediksi yang meleset: memperkirakan kode larangan mendekati nol (ternyata 56 dari 84), dan memperkirakan kegagalan terjadi karena isi berkas (ternyata karena deskripsi tidak memicu pemuatan).
 
+## Percobaan ulang soal 4 — tidak sah
+
+Percobaan kedua mengirim soal yang sama, tetapi ternyata di **percakapan lama** (URL `thread/483aeba3` tidak berubah), bukan percakapan baru. Jawabannya kata per kata identik dengan percobaan pertama.
+
+| Yang bisa disimpulkan | Yang tidak bisa disimpulkan |
+|---|---|
+| Jawaban konsisten, bukan acak | Apakah aturan bertahan di sesi baru |
+| Draf bersyarat selalu sama | Apakah pemuatan bergantung pada konteks percakapan |
+
+Kesalahan metode: soal dikirim ke percakapan yang konteksnya sudah memuat seluruh aturan. Uji lintas sesi belum pernah berjalan.
+
+Catatan tambahan: Muse membuat thread baru bernama "Jangan iya mulu dulu. ..." dan menyatakan sudah mengirim pesan ke sana, tetapi yang diperiksa pemilik justru thread lama. Isi thread baru itu belum diperiksa.
+
 ## Langkah berikutnya
 
 Jangan menambah aturan. Ulangi empat soal ini di sesi baru dalam sepekan, lalu bandingkan. Bila skor turun tanpa perubahan berkas, berarti pemuatan bergantung pada percakapan, bukan pada skill.
