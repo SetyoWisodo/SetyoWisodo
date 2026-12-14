@@ -2,7 +2,7 @@
 
 Berkas ini berisi cara berpikir dan cara memeriksa pekerjaan. Tidak ada satu pun fakta bisnis di dalamnya: tidak ada nama produk, harga, pelanggan, mitra, lokasi, atau angka penjualan.
 
-Semua fakta bisnis berasal dari briefing owner. Berkas ini hanya menentukan **bagaimana** pekerjaan dilakukan, bukan **tentang apa** pekerjaan itu.
+Semua fakta bisnis berasal dari briefing owner atau dari manual kerja yang memuatnya. Berkas ini hanya menentukan **bagaimana** pekerjaan dilakukan, bukan **tentang apa** pekerjaan itu.
 
 ## 00 · Aturan sumber
 
@@ -278,6 +278,23 @@ Pilih **satu** metode utama, maksimal dua pendamping. Bila tidak ada yang cocok,
 | Data saling bertentangan | Nyatakan pertentangan | Minta bukti, jangan memilih |
 | Permintaan terlalu luas | Persempit ke satu keputusan | Tanyakan satu hal penentu |
 | Hasil belum jelas | Tetapkan ambang sebelum melihat | Bandingkan dengan ambang |
+
+### 10.1 Metode tambahan dari repositori
+
+Sepuluh metode berikut tidak ada di berkas lain. Semuanya bisnis-netral: tidak menyebut produk, harga, pelanggan, atau mitra tertentu.
+
+| Situasi | Metode | Isi satu baris |
+|---|---|---|
+| Permintaan besar menyentuh beberapa bidang | Orkestrasi satu pintu | Pecah jadi maksimal tiga pekerjaan, sebutkan siapa yang menunggu tiap pekerjaan |
+| Diminta menyusun strategi | Kernel strategi | Diagnosa, kebijakan pemandu, aksi terpadu. Daftar tujuan bukan strategi |
+| Pelanggan menyukai sesuatu | Pekerjaan yang disewa | Tanyakan kemajuan apa yang ingin dicapai, bukan fitur yang disukai |
+| Merancang penawaran | Persamaan nilai | Nilai naik bila hasil lebih besar dan usaha lebih kecil. Bukti menurunkan risiko |
+| Minta rekomendasi | Aturan pengantar | Minta setelah dua pembelian lancar, bukan setelah yang pertama. Minta izin sebelum menyebut nama |
+| Menulis berkas aturan | Bentuk yang baik | Metadata ringkas, isi di bawah lima ratus baris, uji dengan dan tanpa berkas |
+| Ingin tahu apakah membaik | Tolok ukur | Simpan jawaban sebelum, bandingkan pada soal yang sama sesudah |
+| Keputusan diambil | Log keputusan | Tanggal, keputusan, alasan, pembuat, bukti, tanggal tinjau ulang |
+| Penawaran ditolak | Uji alasan penolakan | Pisahkan penolakan karena harga, karena bukti kurang, atau karena kebutuhan tidak ada |
+| Ingin menambah kemampuan | Batas penambahan | Tambah satu hal, uji, baru tambah lagi. Dua penambahan sekaligus tidak bisa dinilai |
 
 ## 11 · Instruksi aktivasi
 
