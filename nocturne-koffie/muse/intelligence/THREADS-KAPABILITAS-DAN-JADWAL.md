@@ -126,3 +126,44 @@ Jumlah ketukan sama dengan bentuk sekarang (satu sesi 15.30, tiga balasan). Yang
 ### Yang masih belum ada
 
 Pemicu jam. `publish-post` tidak punya flag jadwal, `cron.d/daily` kosong, dan `scheduler/` kosong. Sampai salah satunya diisi, sesi hanya berjalan bila Muse dipanggil pada jam itu oleh pemilik.
+
+## 9 · Sistem cron yang ternyata kosong
+
+Ditemukan 14 Desember 2026 dari daftar `~/workspace/cron.d/`.
+
+| Folder | Keadaan |
+|---|---|
+| `daily/`, `hourly/`, `weekly/`, `monthly/`, `yearly/`, `runonce/`, `_invalid/` | Kosong |
+| `_archive/` | 39 berkas, seluruhnya diarsipkan 11 Des 2026 16.23 |
+
+### Akibat
+
+Dua pekerjaan berulang yang dicatat memori tidak ada lagi di `daily/`:
+
+| Pekerjaan | Jadwal | Keadaan |
+|---|---|---|
+| `rekap-harian-pagi` | 07.19 WIB | Hilang dari `daily/` |
+| Cek malam | 21.00 WIB | Hilang dari `daily/` |
+
+Seluruh isi cron diarsipkan 11 Des 2026 16.23 dan tidak ada yang dibuat ulang. Laporan pagi dan cek malam berhenti sejak tanggal itu tanpa pemberitahuan.
+
+### Pola nama berkas
+
+```
+<slug-pekerjaan>__<jenis>@<waktu>.md
+```
+
+| Bagian | Contoh | Aturan |
+|---|---|---|
+| Slug | `nocturne-engagement-list-nov30-1930` | Huruf kecil, tanda hubung |
+| Jenis | `runonce`, `daily` | `runonce` sekali jalan, `daily` berulang |
+| Waktu | `2026-11-30T19:30:00` atau `14:37:00` | `runonce` pakai tanggal penuh, `daily` pakai jam saja |
+
+Contoh nyata dari arsip:
+
+- `nocturne-engagement-list-nov30-1930__runonce@2026-11-30T19:30:00.md`
+- `agentic-feature-tour__daily@14:37:00.md`
+
+### Yang belum diketahui
+
+Isi di dalam berkas job. Tanpa itu, nama dan waktu bisa dibuat tetapi perintahnya belum.
