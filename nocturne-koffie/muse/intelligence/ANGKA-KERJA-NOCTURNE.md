@@ -46,8 +46,27 @@ Bila sebuah perhitungan membutuhkan angka bertanda **[?]**, hentikan perhitungan
 | Umur antrean maksimal | 21 hari, usulan | [?] |
 | Berat per paket sampel | 200 gram, usulan | [?] |
 | Kapasitas packing per hari | [?] | Belum diukur |
-| Slot roasting AIS per bulan | [?] | Belum ada perjanjian tertulis |
-| Kapasitas batch AIS | [?] | Belum dikonfirmasi |
+| Slot roasting AIS | **4 batch per hari, Senin-Jumat** | [T] |
+| Kapasitas batch AIS | **6.000 gram green bean per batch** | [T] |
+| Hasil roasting medium per batch | **5.230 gram** | [T] |
+| Rasio hasil roasting medium | **5.230 ÷ 6.000 = 87,2 persen** | [T] |
+| Hasil per hari | 4 × 5.230 = **20.920 gram = 20,92 kg** | [T] |
+| Hasil per minggu | 5 × 20,92 = **104,6 kg** | [T] |
+| Hasil per bulan (22 hari kerja) | 22 × 20,92 = **460,24 kg** | [T] |
+| Kebutuhan green bean per bulan | 22 × 24 = **528 kg** | [T] |
+
+### Angka turunan yang wajib dipakai
+
+| Pertanyaan | Jawaban dari angka tetap |
+|---|---|
+| Berapa kapasitas bulanan? | 460,24 kg kopi sangrai |
+| Berapa kapasitas mingguan? | 104,6 kg |
+| Berapa kapasitas harian? | 20,92 kg |
+| Berapa green bean untuk 1 kg sangrai? | 6.000 ÷ 5.230 = 1,147 kg |
+| Berapa green bean untuk 100 kg sangrai? | 114,7 kg |
+| Berapa persen susut roasting medium? | 12,8 persen |
+
+Tanda angka-angka di atas [T] karena berasal dari angka owner 14 Des 2026. Perjanjian tertulis dengan AIS tetap belum ada; tanyakan sebelum menjanjikan volume besar.
 
 ## 4 · Waktu
 
