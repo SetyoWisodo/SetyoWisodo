@@ -77,3 +77,52 @@ Tanpa ketukan persetujuan hanya mungkin lewat `publish-post`. Bila jalur itu dip
 | Jangan mengarang handle komunitas | Memori |
 | Balasan kena semua larangan konten | Memori, panduan bahasa |
 | Dua komentar dihapus sebagai spam 11 Des 16.13-16.14 | Memori |
+
+## 8 · Konfirmasi dari dokumen konektor (14 Des 2026)
+
+Dibaca dari `/opt/hatch/connectors/threads/CONNECTOR.md`, bagian "Publish a post".
+
+### publish-post tetap butuh satu persetujuan
+
+Kalimat sumber: "publishes one normal Threads post in a single approved operation". Setiap penerbitan melewati satu kartu. **Tidak ada jalan menuju nol ketukan.** Yang bisa dikurangi jumlahnya, bukan menghilangkannya.
+
+### Yang diterima
+
+| Hal | Nilai |
+|---|---|
+| Biner | `/opt/hatch/bin/threads-cli publish-post` |
+| `--text` | Maksimal 500 karakter, setiap byte dipertahankan |
+| `--reply-to-post-fbid` | FBID numerik, dari `posts[].post_id`, `posts[].media_id`, atau `comment_id` |
+| `--media-item` | 1 sampai 20 objek JSON, berkas harus di dalam workspace |
+| `--reply-control` | everyone, accounts_you_follow, mentioned_only, parent_post_author_only, followers_only |
+| `--retries` | Harus 0 untuk publish-post, karena percobaan ulang bisa mengulang perubahan |
+| Jadwal | **Tidak ada flag jadwal** |
+| Topic tag | **Tidak ada flag topic tag** |
+
+### Batas laju
+
+| Aturan | Akibat untuk rancangan |
+|---|---|
+| Batas tulis harian per jenis | Kalau kena, balasan berhenti sampai besok. Angka batasnya belum diketahui |
+| 429 final, tidak diulang | Satu penolakan menghentikan sesi |
+| Jangan mengulang pembacaan konten yang sama | Tiga sesi membaca feed wajar; membaca postingan sama berulang berbahaya |
+| Gunakan `--since` pada pembacaan yang mendukungnya | Menghindari pengambilan ulang |
+
+### Aturan pemakaian yang dilanggar sepanjang 14 Des 2026
+
+Perintah baca harus dijalankan sendiri: "no pipe, redirect or command substitution, such as `| python3`, `| head` or `> file`". Semua perintah pemeriksaan yang kususun hari ini memakai `| head`. Keluaran yang diterima tetap sah, tetapi cara pemanggilannya melanggar aturan connector.
+
+### Bentuk hari yang bisa dijalankan
+
+| Jam | Sesi | Balasan | Ketukan |
+|---|---|---|---|
+| 09.00 | Pagi | 1 | 1 |
+| 15.30 | Siang | 1 | 1 |
+| 20.00 | Malam | 1 | 1 |
+| | | **3 balasan** | **3 ketukan** |
+
+Jumlah ketukan sama dengan bentuk sekarang (satu sesi 15.30, tiga balasan). Yang berubah hanya sebaran waktunya. Menaikkan ke dua balasan per sesi menjadi enam ketukan dan dua kali lipat volume tulis.
+
+### Yang masih belum ada
+
+Pemicu jam. `publish-post` tidak punya flag jadwal, `cron.d/daily` kosong, dan `scheduler/` kosong. Sampai salah satunya diisi, sesi hanya berjalan bila Muse dipanggil pada jam itu oleh pemilik.
