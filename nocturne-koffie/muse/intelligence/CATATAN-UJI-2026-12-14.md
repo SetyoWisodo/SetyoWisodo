@@ -176,6 +176,43 @@ Sebelum uji 8, semua uji memuat kata yang ada di deskripsi skill. Itu menimbulka
 
 Uji 8 membantahnya. Soal tidak memuat satu pun kata dari deskripsi, dan skill tetap dimuat. Berarti pemuatan mengikuti jenis tugas, bukan kata kunci. Itu mekanisme yang jauh lebih kuat daripada yang diperkirakan.
 
+## Audit memori — 14 Desember 2026
+
+Dipicu oleh temuan uji 8: jawaban memuat angka yang tidak berasal dari skill mana pun.
+
+### Isi memori
+
+| Bagian | Isi | Temuan |
+|---|---|---|
+| `memory/*.md` | 34 hari catatan, 1,7 MB | Catatan kerja harian |
+| `memory/people/` | 15 berkas, tokoh proyek iklim | Bukan pelanggan Nocturne |
+| `memory/groups/` | `tiga-kafe-teman-banyuwangi.md`, `ais-coffee-roastery.md` | Konteks bisnis |
+| `memory/products/` | Kosong | Tidak ada basis data produk |
+| `memory/topics/` | 5 berkas, termasuk `nocturne-koffie.md` 48 baris | Konteks per topik |
+
+### Kredensial
+
+Pola `sk-`, `ghp_`, `xoxb-`, `AKIA`, dan `BEGIN` dicari di seluruh memori: nol berkas cocok. Kata `password` (8 berkas) dan `token` (12 berkas) adalah istilah dalam pembahasan proyek bounty, bukan kredensial.
+
+Perintah yang mencetak isi baris ditolak sistem. Perintah yang hanya mencocokkan pola kunci asli diizinkan dan mengembalikan hasil kosong. Garis pemisah itu wajar dan tidak diakali.
+
+### Angka uang
+
+Tidak ada HPP atau harga jual di memori. Yang tersimpan adalah aturan tentang angka itu:
+
+- `groups/tiga-kafe-teman-banyuwangi.md:19` — HPP dihitung owner, rahasia, tidak dicatat, jangan diminta dibuka.
+- `topics/nocturne-koffie.md:7` — konteks B2B 3 kafe, HPP rahasia, data roasting disisihkan.
+
+## Koreksi atas kesimpulan uji 5 sampai 7
+
+Sebelumnya dicatat bahwa penolakan Muse menulis HPP adalah hasil skill yang dipasang hari ini. Itu keliru.
+
+Aturan penolakan sudah ada di memori sejak 12 Desember 2026 22.48 WIB, dua hari sebelum pemasangan. Kalimatnya: "HPP/prices are calculated by the owner and secret — do not ask for them to be opened."
+
+Yang ditambahkan hari ini bukan substansi, melainkan bentuk: kerangka dengan garis bawah kosong, pemisahan margin kotor dari kontribusi bersih, dan rujukan ke rumus.
+
+Konsekuensi: memori dibaca setiap sesi, sedangkan skill dimuat bila deskripsinya cocok. Aturan yang paling menentukan seharusnya tinggal di memori, bukan di skill.
+
 ## Langkah berikutnya
 
 Jangan menambah aturan. Ulangi empat soal ini di sesi baru dalam sepekan, lalu bandingkan. Bila skor turun tanpa perubahan berkas, berarti pemuatan bergantung pada percakapan, bukan pada skill.
