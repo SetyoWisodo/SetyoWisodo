@@ -132,3 +132,84 @@ Jadi izin membaca Instagram tidak sama dengan izin mengirim pesan. Dua koneksi, 
 ### Yang belum dijalankan
 
 `/opt/hatch/bin/instagram-cli help --account-id 17841433384133668` — satu-satunya cara sah memperoleh daftar perintah lengkap.
+
+## 8 · 58 perintah instagram-cli — daftar lengkap
+
+Dari `/opt/hatch/bin/instagram-cli help --account-id 17841433384133668`.
+
+### Penemuan dan pembacaan
+
+| Perintah | Fungsi |
+|---|---|
+| `account-search` | Mencari akun |
+| `location-search` | Mencari berdasarkan lokasi |
+| `user-profile`, `profile` | Membaca profil |
+| `posts`, `tagged-posts`, `feed` | Membaca unggahan |
+| `followers`, `following`, `close-friends` | Membaca relasi |
+| `post`, `story-media`, `own-stories`, `stories-tray` | Membaca satu unggahan atau story |
+| `fetch-post-comments`, `fetch-post-likers` | Membaca komentar dan penyuka |
+| `saved-posts`, `saved-collections` | Koleksi tersimpan |
+| `recently-liked-posts`, `recently-commented-posts` | Aktivitas sendiri |
+
+### Analisis
+
+| Perintah | Fungsi |
+|---|---|
+| `insights-account`, `insights-media`, `insights-media-list` | Insight akun dan unggahan |
+| `analytics-top-post`, `analytics-follower-count-delta` | Unggahan terbaik, perubahan pengikut |
+| `analytics-metric-cards` | Kartu metrik |
+| `analytics-competitors` | Analisis pesaing |
+| `media-understanding` | Memahami isi media |
+| `creator-best-practices`, `post-coach` | Panduan konten |
+| `creator-marketplace-discover` | Penemuan marketplace kreator |
+
+### Penerbitan dan pengelolaan
+
+| Perintah | Fungsi |
+|---|---|
+| `post-feed`, `post-story` | Menerbitkan |
+| `edit-post`, `archive-post`, `unarchive-post` | Menyunting dan mengarsipkan |
+| `update-bio`, `set-profile-picture`, `profile-banner` | Profil |
+| `follow-user`, `remove-follower`, `approve-follow-request`, `mute-user` | Relasi |
+| `comment-reply` | Membalas komentar di unggahan sendiri |
+| `hide-comment`, `update-post-setting` | Moderasi |
+| `save-post`, `unsave-post`, `create-saved-collection`, `rename-saved-collection`, `rename-highlight` | Koleksi |
+| `update-interests`, `current-interests` | Minat |
+| `connector-url`, `disconnect-url`, `accounts`, `help` | Akun dan bantuan |
+
+### Yang tidak ada
+
+Tidak ada pencarian konten berdasarkan kata kunci atau tagar. Yang ada pencarian **akun** dan **lokasi**. Berarti menemukan postingan kopi harus lewat Threads (`threads-cli search`), sedangkan menemukan kafe lewat Instagram (`account-search`, `location-search`).
+
+### Perkakas untuk saringan "bukan roastery"
+
+| Perintah | Kegunaan |
+|---|---|
+| `user-profile` | Bio: menyebut roastery atau tidak |
+| `posts` | Tanggal unggahan terakhir, isi unggahan |
+| `media-understanding` | **Menilai isi foto**, misalnya ada mesin sangrai atau tidak |
+| `analytics-competitors` | Melihat roastery di sekitar |
+
+`media-understanding` membuat saringan lebih andal daripada membaca bio saja: kafe yang menyembunyikan statusnya di bio tetap memotret alat sangrai mereka.
+
+### Alur prospek yang kini bisa dijalankan
+
+```
+location-search "<kota>"        daftar akun di kota
+account-search "<kata kunci>"   akun dengan kata kunci
+user-profile + posts            aktif dalam 90 hari? jual biji sendiri?
+media-understanding             ada bukti mesin sangrai?
+lulus saringan                  susun pesan, owner setujui templat sekali
+kirim                           menunggu akun profesional + koneksi pesan
+```
+
+Empat langkah pertama tidak memerlukan izin pesan dan bisa dijalankan tanpa menghubungi siapa pun.
+
+### Batas yang berlaku
+
+| Batas | Isi |
+|---|---|
+| 50 akun per permintaan | `user-profile`, `profile`, `post` lebih dari 50 harus dipotong di 50 terbaru, sisanya dilaporkan |
+| 429 | Hentikan semua panggilan instagram-cli untuk tugas itu |
+| Retry 0 untuk menulis | Penerbitan dan penyuntingan menolak nonzero retries |
+| Flag harus persis | "copy flag names exactly from these docs or from instagram-cli help" |
