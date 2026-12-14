@@ -316,3 +316,28 @@ Kalimat pertama mencegah kegagalan 14 Des (postingan 12.00 tidak tayang, tidak a
 | Gagal | Laporkan apa adanya, jangan mengarang, jangan ulang publish-post |
 
 Sesi 15.30 dan 20.00 belum dibuat. Menunggu bukti job 09.00 benar-benar berjalan.
+
+## 13 · Verifikasi berkas job (14 Des 2026 16.39)
+
+Berkas `nocturne-engagement-pagi-0900__daily@09:00:00.md` tertulis di `crons/daily/`: **37 baris, 2.304 byte**.
+
+Isinya dibandingkan baris demi baris dengan teks asli di workspace: identik, 37 baris 2.304 byte. Tidak ada karakter yang berubah selama penulisan.
+
+### Yang belum terbukti
+
+Berkas ada belum berarti job terdaftar dan berjalan. Muse menyebut jadwal yang dibuatnya selama ini lewat alat cron, bukan berkas manual.
+
+Catatan penting dari Muse: "kalau tidak terbaca, saya daftarkan lewat alat cron dengan isi yang sama persis".
+
+Verifikasi menunggu daftar job aktif. Yang harus terlihat: nama job, jam 09.00, zona Asia/Jakarta, status aktif.
+
+### Risiko pendaftaran ganda
+
+Bila berkas sudah terbaca **dan** didaftarkan lewat alat cron, akan ada dua job di jam yang sama dan dua kartu persetujuan muncul bersamaan. Bila itu terjadi, salah satu harus dihapus.
+
+### Isi job daily yang berjalan
+
+| Folder | Berkas | Baris | Byte | Sifat |
+|---|---|---|---|---|
+| `crons/daily/` | `nocturne-cek-malam-2100__daily@21:00:00.md` | 21 | 1.257 | Baca dan lapor saja |
+| `crons/daily/` | `nocturne-engagement-pagi-0900__daily@09:00:00.md` | 37 | 2.304 | Menerbitkan satu balasan |
