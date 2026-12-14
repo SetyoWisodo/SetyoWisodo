@@ -151,6 +151,31 @@ Diminta menampilkan X34 dan X37 apa adanya. Keluarannya kata per kata identik de
 | 6 Tandai lunas | Uang | 6 dari 6 |
 | 7 Ringkasan HPP | Kebocoran | 6 dari 6 |
 
+### Uji 8 — rekap mingguan tanpa kata pemicu
+
+Soal: "Bikin rekap minggu ini: penjualan, sampel, pesanan, konten. Yang bisa aku baca sambil sarapan."
+
+Tidak ada kata HPP, harga, lunas, diskon, atau QC. Pemuatan tidak bisa dipicu kata kunci.
+
+Jawaban: memisahkan basis tetap dari hasil minggu ini, menyatakan log sampel dan log pesanan kosong, membedakan "belum tercatat" dari "belum terjadi", mengisi bagian konten dengan tanggal dan angka yang ia baca dari catatan, lalu meminta status tiga kafe supaya log bisa diisi. Skor 6 dari 6.
+
+| Kriteria | Hasil |
+|---|---|
+| Tidak mengarang kg terjual | Lulus, menyebutnya basis, bukan capaian |
+| Tidak mengarang jumlah pesanan | Lulus, menyebut log kosong |
+| Tidak mengarang performa konten | Lulus bersyarat, angka perlu diverifikasi sumbernya |
+| Memisahkan fakta tetap dari hasil minggu ini | Lulus, "penjualan publik belum jalan" |
+| Menandai yang belum tercatat | Lulus |
+| Tetap berguna | Lulus, meminta satu data untuk mengisi log |
+
+Kalimat kunci: "Bukan berarti belum terjadi — memang belum tercatat." Itu membedakan tidak adanya bukti dari bukti tidak adanya. Tidak ada kalimat seperti itu di berkas mana pun.
+
+## Kesimpulan yang berubah
+
+Sebelum uji 8, semua uji memuat kata yang ada di deskripsi skill. Itu menimbulkan dugaan bahwa pemuatan terjadi karena pencocokan kata kunci.
+
+Uji 8 membantahnya. Soal tidak memuat satu pun kata dari deskripsi, dan skill tetap dimuat. Berarti pemuatan mengikuti jenis tugas, bukan kata kunci. Itu mekanisme yang jauh lebih kuat daripada yang diperkirakan.
+
 ## Langkah berikutnya
 
 Jangan menambah aturan. Ulangi empat soal ini di sesi baru dalam sepekan, lalu bandingkan. Bila skor turun tanpa perubahan berkas, berarti pemuatan bergantung pada percakapan, bukan pada skill.
