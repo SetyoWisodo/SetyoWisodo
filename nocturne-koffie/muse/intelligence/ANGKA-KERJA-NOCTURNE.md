@@ -19,9 +19,11 @@ Bila sebuah perhitungan membutuhkan angka bertanda **[?]**, hentikan perhitungan
 | Penjualan | Online dan B2B ke kedai, tanpa gerai sendiri | [T] |
 | Roasting | Dikerjakan mitra AIS Coffee Roastery Banyuwangi | [T] |
 | Mesin roasting sendiri | Tidak ada | [T] |
-| Green bean | Dari petani binaan | [T] |
+| Green bean | Dari petani mitra (bukan binaan) | [T] |
+| Tagar merek | #terjagabersama, dipakai sejak sebelum Des 2026 | [T] |
 | QC | Dilakukan owner sendiri | [T] |
 | Segmen harga | UMKM dan kafe berbeda | [T] |
+| Klaim asal | Satu kebun dan tanpa campuran belum dikonfirmasi | [?] |
 
 ## 2 · Pelanggan
 
