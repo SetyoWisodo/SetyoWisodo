@@ -152,17 +152,39 @@ Ditetapkan owner: karena Nocturne berbasis di Banyuwangi, prospek diambil dari k
 | 5 | Yogyakarta | 2-3 hari | Banyak kedai specialty, batas atas kesegaran |
 | 6 | Kota lain | 3+ hari | Hanya bila tiga gelombang pertama terisi |
 
-### Batas kesegaran
+### Batas kesegaran dan tanggal kirim — dikoreksi 14 Des 2026
 
-Kopi sangrai terbaik diminum 7-14 hari setelah roasting. Bila perkiraan kirim ditambah waktu penyimpanan melewati 14 hari, kopi tidak layak dikirim.
+Keputusan owner: kopi dapat diminum **H+6 setelah roasting**. Pengiriman ke Jakarta 5 hari kerja, dikirim H+3, sehingga tiba H+8 dan sudah siap diseduh.
 
-| Yang harus disebut di pesan ke kota jauh | Yang tidak perlu disebut ke Jember |
+Artinya **tanggal kirim berbeda per kota**. Mengirim semua kota pada H+3 membuat kota dekat tiba terlalu muda.
+
+| Kota | Perkiraan transit | Tanggal kirim | Tiba | Keadaan |
+|---|---|---|---|---|
+| Jember | 1 hari | **H+5** | H+6 | Tepat siap seduh |
+| Bali, Malang, Surabaya | 2 hari | **H+4** | H+6 | Tepat siap seduh |
+| Yogyakarta | 3 hari | **H+3** | H+6 | Tepat siap seduh |
+| Jakarta dan sekitarnya | 5 hari kerja | **H+3** | H+8 | Siap, sudah lewat H+6 |
+
+Rumus: **tanggal kirim = tanggal roasting + (6 − lama transit)**, minimal H+1.
+
+Angka transit di atas adalah perkiraan dan bertanda **[?]**. Wajib dikonfirmasi ke ekspedisi sebelum dipakai untuk janji ke pembeli.
+
+### Yang harus disebut ke pembeli
+
+| Disebut | Kenapa |
 |---|---|
-| Perkiraan waktu sampai | - |
-| Tanggal roasting saat dikirim | - |
-| Cara penyimpanan selama pengiriman | - |
+| Tanggal roasting, bukan tanggal kirim | Pembeli perlu tahu umur kopi, bukan kapan dikirim |
+| Perkiraan waktu sampai | Supaya bisa menyiapkan jadwal seduh |
+| Saran tunggu bila tiba sebelum H+6 | Kopi yang terlalu muda rasanya belum terbuka |
 
-Jangan menyebut angka tanggal kirim sebelum lot dan jadwal roasting dikonfirmasi AIS.
+### Yang dilarang
+
+| Larangan | Alasan |
+|---|---|
+| Menjanjikan tanggal kirim sebelum jadwal roasting AIS dikonfirmasi | X08 |
+| Menjanjikan tanggal tiba yang bukan dari ekspedisi | Bisa meleset dan merusak kepercayaan |
+| Menyebut "kopi segar" tanpa tanggal roasting | Klaim tanpa dasar |
+| Mengirim ke kota yang transitnya melebihi 8 hari | Tiba lewat H+14, mutunya sudah turun |
 
 ### Urutan kerja per kota
 
