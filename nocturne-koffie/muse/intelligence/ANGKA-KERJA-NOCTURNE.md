@@ -1,3 +1,8 @@
+---
+name: nocturne-angka-kerja
+description: Angka dan fakta tetap Nocturne Koffie yang sudah diputuskan owner: kapasitas roasting, volume kafe, waktu, uang, mutu, rumus hitungan. Muat setiap kali pekerjaan menyebut angka bisnis, kapasitas, volume pesanan, ongkir, harga, diskon, biaya, atau saat perlu membedakan fakta tetap [T], belum diputuskan [?], dan rujukan owner [R].
+---
+
 # Angka Kerja Nocturne Koffie
 
 Berkas ini hanya memuat angka dan fakta yang sudah diputuskan owner. Tidak ada aturan kerja di sini — aturan ada di manual divisi.
