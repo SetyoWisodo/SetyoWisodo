@@ -87,7 +87,7 @@ Keputusan owner: bila kapasitas AIS penuh dan pelanggan tidak kebagian, pertimba
 | Yang harus disediakan sendiri | Keadaan sekarang |
 |---|---|
 | Tempat dengan ventilasi dan listrik sesuai | Belum ada |
-| Operator yang roast tiap hari kerja | Owner dan Cil — belum terlatih |
+| Operator yang roast tiap hari kerja | Belum ada; direncanakan merekrut karyawan operator |
 | QC per batch | **Sudah** di tangan owner |
 | Kemasan, packing, ekspedisi | Sama dengan sekarang |
 | Izin usaha untuk produksi sendiri | [?] belum diperiksa |
@@ -200,3 +200,34 @@ Setiap kali owner memutuskan satu angka, ganti [?] menjadi [T] dan tulis nilainy
 | Tanggal | Butir | Nilai | Diputuskan oleh |
 |---|---|---|---|
 | – | – | – | – |
+
+### Keputusan arah: beralih menjadi brand produksi sendiri — 14 Des 2026
+
+Ditetapkan owner: bila kebutuhan stok makin banyak dan memakai jasa roasting pihak ketiga sudah tidak relevan, keputusannya adalah **beralih menjadi brand yang memproduksi sendiri**, dengan **menambah karyawan untuk mengoperasikan mesin roasting**.
+
+Ini bukan rencana cadangan yang terpaksa. Ini arah yang sudah dipertimbangkan owner.
+
+Yang berubah saat peralihan terjadi:
+
+| Hal | Sekarang | Sesudah beralih |
+|---|---|---|
+| Roasting | Jasa AIS Coffee Roastery | Mesin sendiri, dioperasikan karyawan |
+| Operator | Mitra AIS | Karyawan Nocturne |
+| Kalimat di konten | Tidak boleh menyebut roasting sendiri | "disangrai sendiri" menjadi benar |
+| Website | Menyebut AIS secara jujur | Tidak lagi menyebut AIS, menyebut produksi sendiri |
+| Struktur biaya | Biaya variabel per batch | Biaya tetap: mesin, listrik, gaji operator |
+| Peran owner | CEO dan QC | CEO dan QC — **tetap** |
+
+**Peran owner tidak berubah.** Roasting tetap dikerjakan orang lain — sebelumnya mitra, sesudahnya karyawan. QC tetap di tangan owner.
+
+### Yang dilarang sebelum peralihan benar-benar terjadi
+
+| Larangan | Alasan |
+|---|---|
+| Menulis "disangrai sendiri" atau "roastery sendiri" di konten mana pun | Belum benar sampai mesin beroperasi |
+| Menyebut rencana mesin sendiri ke calon pembeli | Janji atas kapasitas yang belum ada |
+| Menghapus fakta mitra AIS dari website sebelum peralihan | Website wajib jujur tentang keadaan sekarang |
+
+### Pemicu peralihan
+
+Bukan angka penjualan semata, tapi tiga hal bersamaan: kapasitas AIS terpakai hampir penuh, permintaan tertolak berulang, dan biaya jasa roasting sudah diketahui sehingga perhitungan titik balik modal bisa dibuat. Urutan enam tahap di atas tetap berlaku.
