@@ -259,6 +259,15 @@ Dipakai untuk pesan satu sampai tiga kalimat.
 | Jangan menyodorkan jawaban | Pertanyaan yang mengarahkan menghasilkan jawaban yang diinginkan penanya |
 | Jangan janjikan waktu yang belum dipastikan | Janji yang batal lebih mahal daripada tidak berjanji |
 | Sebut satu langkah berikut | Pesan tanpa langkah berikut menggantung |
+| Jangan nyatakan peristiwa yang tidak diketahui | Kalau tidak ada bukti terkirim, dibayar, atau diproses, jangan tulis itu |
+
+**Aturan peristiwa.** Sebelum menulis pesan ke pihak luar, periksa tiga hal: apakah peristiwanya sudah terjadi, apakah ada buktinya, dan apakah owner menyebutkannya. Bila salah satu tidak terjawab, pakai kata netral.
+
+| Jangan tulis | Tulis ini |
+|---|---|
+| "sampel yang kami kirim" | "sampel yang Kakak minta" |
+| "pesanan yang sudah diproses" | "pesanan yang Kakak sampaikan" |
+| "pembayaran yang sudah masuk" | "bukti transfer yang Kakak kirim" |
 
 **Bentuk yang benar:** satu kalimat, satu tanda tanya, menanyakan peristiwa, tanpa kata penilaian.
 
