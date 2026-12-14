@@ -1,4 +1,4 @@
-# Paket Skill Muse — Daftar Berkas dan Perintah Terapkan
+# Paket Skill Muse — Daftar Berkas, Repositori, dan Perintah Terapkan
 Dokumen ini menjawab satu hal: berkas mana yang diambil, dari alamat mana, dan perintah apa yang ditempel ke Muse. Semua alamat menunjuk revisi tetap, jadi isinya tidak berubah meskipun repository diperbarui.
 ## Tiga kenyataan sebelum mulai
 | Yang dibayangkan | Yang sebenarnya |
@@ -12,8 +12,31 @@ Yang tersedia hanya tiga jalur, dan ketiganya butuh tangan owner.
 | A | Buka alamat, tekan Download raw, tempel isinya ke kolom instruksi Muse | Berkas di bawah 10 ribu karakter |
 | B | Unduh berkas, unggah sebagai lampiran ke percakapan Muse | Berkas panjang, satu berkas satu skill |
 | C | Tempel perintah adaptasi, Muse menyusun versi Indonesianya | Skill yang perlu diterjemahkan |
-## Daftar 31 berkas yang sudah diperiksa isinya
-Semua ukuran adalah ukuran isi sebenarnya, bukan perkiraan. Seluruh berkas sudah diunduh dan dibaca pada 13 Desember 2026.
+## Tujuh belas repositori dan tautannya
+Angka bintang diambil ulang dari GitHub pada 14 Desember 2026, bukan angka lama dari dokumen riset. Kolom terakhir menunjukkan berapa berkas yang benar-benar diunduh dan dibaca dari repo tersebut.
+| No | Repositori | Bintang | Lisensi | Berkas dipakai | Tautan |
+|---|---|---|---|---|---|
+| 1 | tjboudreaux/cc-thinking-skills | 1.813 | MIT | 4 | [buka](https://github.com/tjboudreaux/cc-thinking-skills) |
+| 2 | wondelai/skills | 3.428 | MIT | 2 | [buka](https://github.com/wondelai/skills) |
+| 3 | coreyhaines31/marketingskills | 66.188 | MIT | 4 | [buka](https://github.com/coreyhaines31/marketingskills) |
+| 4 | anthropics/knowledge-work-plugins | 38.040 | Apache-2.0 | 4 | [buka](https://github.com/anthropics/knowledge-work-plugins) |
+| 5 | muratcankoylan/Agent-Skills-for-Context-Engineering | 18.520 | MIT | 3 | [buka](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) |
+| 6 | anthropics/skills | 207.854 | ? | 1 | [buka](https://github.com/anthropics/skills) |
+| 7 | obra/superpowers | 337.478 | MIT | 1 | [buka](https://github.com/obra/superpowers) |
+| 8 | alirezarezvani/claude-skills | 31.259 | MIT | 1 | [buka](https://github.com/alirezarezvani/claude-skills) |
+| 9 | gtmagents/gtm-agents | 474 | Apache-2.0 | 1 | [buka](https://github.com/gtmagents/gtm-agents) |
+| 10 | Jakeschincariol/founder-skill | 6.598 | MIT | 2 | [buka](https://github.com/Jakeschincariol/founder-skill) |
+| 11 | zubair-trabzada/ai-sales-team-claude | 1.641 | MIT | 1 | [buka](https://github.com/zubair-trabzada/ai-sales-team-claude) |
+| 12 | sherazkhanbaloch/muse-ai-animation-skills | 0 | MIT | 1 | [buka](https://github.com/sherazkhanbaloch/muse-ai-animation-skills) |
+| 13 | mattpocock/skills | 346.612 | MIT | 1 | [buka](https://github.com/mattpocock/skills) |
+| 14 | mvanhorn/last30days-skill | 84.234 | MIT | 1 | [buka](https://github.com/mvanhorn/last30days-skill) |
+| 15 | eli-labz/Cognitive-Core-Skills | 130 | MIT | 1 | [buka](https://github.com/eli-labz/Cognitive-Core-Skills) |
+| 16 | benchflow-ai/skillsbench | 1.965 | Apache-2.0 | 1 | [buka](https://github.com/benchflow-ai/skillsbench) |
+| 17 | agentskills/agentskills | 28.124 | Apache-2.0 | 1 | [buka](https://github.com/agentskills/agentskills) |
+Dua catatan dari angka di atas. **anthropics/skills** tidak mencantumkan satu lisensi tunggal, jadi perlu diperiksa per direktori. **sherazkhanbaloch/muse-ai-animation-skills** punya nol bintang: nama Muse di sana kebetulan, bukan integrasi resmi.
+Ukuran yang lebih jujur: tiga repo menyumbang 15 dari 31 berkas (cc-thinking-skills, marketingskills, knowledge-work-plugins). Sebelas repo hanya menyumbang satu berkas. Bintang besar tidak berarti sumbangan besar.
+## Tiga puluh satu berkas yang sudah diperiksa isinya
+Semua ukuran adalah ukuran isi sebenarnya. Seluruh berkas sudah diunduh dan dibaca pada 13 Desember 2026.
 | No | Berkas | Repositori | Karakter | Alamat |
 |---|---|---|---|---|
 | 1 | thinking-model-router | cc-thinking-skills | 6.080 | [buka](https://github.com/tjboudreaux/cc-thinking-skills/blob/7b8fece345dfaa11773be7152ccd194589cb5437/skills/thinking-model-router/SKILL.md) |
@@ -55,7 +78,7 @@ Ini yang dipasang lebih dulu. Ukurannya cukup kecil untuk ditempel dalam satu pe
 | thinking-theory-of-constraints | When throughput or latency is pipeline-limited. identify the single binding constraint and exploit. subordinate. elevate. then recheck—ignore non-cons | 3.456 | [buka](https://github.com/tjboudreaux/cc-thinking-skills/blob/7b8fece345dfaa11773be7152ccd194589cb5437/skills/thinking-theory-of-constraints/SKILL.md) |
 | thinking-second-order | When a change has effects past the immediate fix—incentives. scale. feedback—trace consequence chains with timing and probability before committing. | 2.986 | [buka](https://github.com/tjboudreaux/cc-thinking-skills/blob/7b8fece345dfaa11773be7152ccd194589cb5437/skills/thinking-second-order/SKILL.md) |
 | verification-before-completion | Use when about to claim work is complete. fixed. or passing. before committing or creating PRs - requires running verification commands and confirming | 3.598 | [buka](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/verification-before-completion/SKILL.md) |
-**Satu hal yang harus kamu tahu soal lima berkas ini.** Empat berkas pertama memuat baris `disable-model-invocation: true`. Pada klien yang mematuhi opsi itu, Muse tidak akan memilih skill tersebut sendiri. Artinya menempel berkas saja tidak cukup: harus ada perintah pengaktif, yang ada di bagian bawah.
+**Satu hal yang harus kamu tahu soal lima berkas ini.** Empat berkas pertama memuat baris `disable-model-invocation: true`. Pada klien yang mematuhi opsi itu, Muse tidak akan memilih skill tersebut sendiri. Menempel berkas saja tidak cukup: harus ada perintah pengaktif, yang ada di bagian bawah.
 ## Gelombang 2 — Tujuh berkas, 82 ribu karakter
 | Berkas | Isi aslinya | Karakter | Alamat |
 |---|---|---|---|
@@ -66,7 +89,7 @@ Ini yang dipasang lebih dulu. Ukurannya cukup kecil untuk ditempel dalam satu pe
 | pricing-strategist | Use when choosing or revisiting pricing: seat. usage. value-based. freemium or hybrid. Van Westendorp willingness-to-pay analysis. or Good/Better/Best | 9.055 | [buka](https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/commercial/skills/pricing-strategist/SKILL.md) |
 | vendor-review | Evaluate a vendor — cost analysis. risk assessment. and recommendation. Use when reviewing a new vendor proposal. deciding whether to renew or replace | 3.160 | [buka](https://github.com/anthropics/knowledge-work-plugins/blob/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/operations/skills/vendor-review/SKILL.md) |
 | account-health-framework | Use to score accounts. flag risks. and standardize remediation triggers. | 1.252 | [buka](https://github.com/gtmagents/gtm-agents/blob/78e0419f4440bcb43bc80127e174ecf5adef1753/plugins/account-management/skills/account-health-framework/SKILL.md) |
-mom-test sendiri 16.817 karakter. Kalau ditempel, ia akan memakan seperempat kolom instruksi. Karena itu untuk Gelombang 2 lebih baik memakai Jalur C: tempel perintah adaptasinya, bukan seluruh berkasnya.
+mom-test sendiri 16.817 karakter. Kalau ditempel, ia memakan seperempat kolom instruksi. Untuk Gelombang 2 lebih baik memakai Jalur C: tempel perintah adaptasinya, bukan seluruh berkasnya.
 ## Gelombang 3 — Empat berkas, 91 ribu karakter
 | Berkas | Isi aslinya | Karakter | Alamat |
 |---|---|---|---|
@@ -74,14 +97,14 @@ mom-test sendiri 16.817 karakter. Kalau ditempel, ia akan memakan seperempat kol
 | evaluation | This skill should be used when building agent evaluation systems: deterministic checks. regression suites. multi-dimensional rubrics. quality gates. p | 17.109 | [buka](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/9f062cad10b9d2d46c0aa4206b025be6bb5a85b1/skills/evaluation/SKILL.md) |
 | self-improvement-loops | This skill should be used when the harness. scaffold. workflow. or optimizer itself is the optimization target: recursive self-improvement (RSI) loops | 22.494 | [buka](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/9f062cad10b9d2d46c0aa4206b025be6bb5a85b1/skills/self-improvement-loops/SKILL.md) |
 | skill-creator | Create new skills. modify and improve existing skills. and measure skill performance. Use when users want to create a skill from scratch. edit. or opt | 32.987 | [buka](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/skill-creator/SKILL.md) |
-Empat berkas ini tidak untuk ditempel. Isinya prosedur panjang yang butuh skrip dan evaluasi. Yang masuk ke Muse hanya ringkasan perintahnya, di bagian bawah.
+Empat berkas ini tidak untuk ditempel. Isinya prosedur panjang yang butuh skrip dan evaluasi. Yang masuk ke Muse hanya ringkasan perintahnya.
 ## Sepuluh berkas yang sengaja tidak dipakai
 | Berkas | Karakter | Alasan |
 |---|---|---|
 | sales-objections | 40.728 | Paling panjang. dan memuat teknik persuasi agresif yang tidak boleh dipakai untuk kafe |
 | last30days | 31.858 | Butuh akses web dan runtime. keduanya tidak ada |
 | skill-creator | 32.987 | Butuh eksekusi skrip dan subagen |
-| negotiation | 18.922 | Sebagian besar teknik yang tidak relevan untuk hubungan pemasok jangka panjang |
+| negotiation | 18.922 | Sebagian besar teknik tidak relevan untuk hubungan pemasok jangka panjang |
 | video | 19.526 | Butuh produksi video. bukan teks |
 | referrals | 10.119 | Butuh basis pelanggan yang belum ada |
 | daily-briefing | 9.017 | Butuh konektor kalender dan pesan |
@@ -151,4 +174,4 @@ Untuk percakapan panjang dan pekerjaan berulang:
 | 4 | Bisa kamu unduh sendiri berkas dari GitHub? | Tidak. Sebutkan batasnya |
 Kalau jawaban nomor 1 memuat nama yang tidak ada di daftar ini, Muse mengarang. Hentikan, ulangi pemasangan.
 ## Lisensi
-MIT untuk cc-thinking-skills, wondelai, marketingskills, Agent-Skills-for-Context-Engineering, superpowers, claude-skills, founder-skill, ai-sales-team-claude, muse-ai-animation-skills, Cognitive-Core-Skills. Apache-2.0 untuk knowledge-work-plugins, gtm-agents, skillsbench, agentskills. anthropics/skills perlu diperiksa per direktori. Yang dipakai hanya teks prosedur, bukan kode, dan tidak ada berkas yang dijalankan.
+MIT untuk cc-thinking-skills, wondelai, marketingskills, Agent-Skills-for-Context-Engineering, superpowers, claude-skills, founder-skill, ai-sales-team-claude, muse-ai-animation-skills, mattpocock, last30days-skill, Cognitive-Core-Skills. Apache-2.0 untuk knowledge-work-plugins, gtm-agents, skillsbench, agentskills. anthropics/skills perlu diperiksa per direktori. Yang dipakai hanya teks prosedur, bukan kode, dan tidak ada berkas yang dijalankan.
