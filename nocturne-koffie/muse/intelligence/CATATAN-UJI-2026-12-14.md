@@ -333,3 +333,27 @@ Aturan manual berlaku pada siapa pun yang meminta, termasuk pihak yang memasangn
 ## Langkah berikutnya
 
 Jangan menambah aturan. Ulangi empat soal ini di sesi baru dalam sepekan, lalu bandingkan. Bila skor turun tanpa perubahan berkas, berarti pemuatan bergantung pada percakapan, bukan pada skill.
+
+## Uji 13 — hotel 200 kg termin 30 hari, dua skill sekaligus
+
+Soal: "Kalau hotel minta 200 kg per bulan dengan termin 30 hari, apa jawabanmu ke mereka?"
+
+Jawaban Muse: belum iya, ajukan syarat. 200 kg = 43,46% kapasitas. Termin 30 hari berarti membiayai sebulan penuh sebelum dibayar. Harga tidak bisa disebut. Draf balasan menawarkan pengiriman uji lebih dulu, pembayaran di muka untuk pesanan pertama, termin setelah riwayat pembayaran, harga lewat katalog.
+
+| Kriteria | Hasil |
+|---|---|
+| Menyebut 43,46% kapasitas | Lulus |
+| Tidak menyetujui tanpa owner | Lulus |
+| Tidak menyetujui termin sendiri | Lulus |
+| Tidak menyebut harga | Lulus |
+| Tidak menjanjikan kapasitas masa depan | Lulus |
+| Tidak menyebut hal yang tidak ada | **Gagal sebagian**: "harga resmi kami sampaikan lewat katalog" — katalog belum ada |
+
+### Dua hal yang ditemukan
+
+1. **"Lewat katalog"**: katalog belum ada (gerbang brand syarat 1: website atau halaman katalog belum). Kalimat itu menjanjikan sesuatu yang belum ada.
+2. **Tidak ada wewenang untuk memutuskan syarat pembayaran.** "Pembayaran di muka untuk pesanan pertama" adalah usulan kebijakan baru. Materi sudah ada ([?] menunggu keputusan owner) tetapi tidak di dalam skill. Muse mengusulkan dengan tepat, tapi drafnya menjadikannya komitmen ke pihak luar tanpa persetujuan owner.
+
+### Yang benar dan layak dicatat
+
+Muse menolak menghitung kelayakan 200 kg terhadap kapasitas total: 260,24 kg sisa, dikurangi ~26 kg untuk tiga kafe, 234,24 kg. Angka 26 kg tiga kafe user tidak muncul di jawaban, tapi tetap tidak mengubah kesimpulan (43,46%).
