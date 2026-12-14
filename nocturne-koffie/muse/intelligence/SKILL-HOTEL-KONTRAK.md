@@ -88,6 +88,20 @@ Ditetapkan owner 14 Des 2026. Semua angka ini [T].
 
 Angka sisa ini belum memperhitungkan sampel, cadangan, dan batch yang gagal QC. Jangan menganggapnya seluruhnya bisa dijual.
 
+### Batas kapasitas dan rencana mesin sendiri — 14 Des 2026
+
+Bila permintaan melebihi 460,24 kg per bulan, owner mempertimbangkan mesin roasting sendiri 2,5 atau 3 kg per batch.
+
+| Hal | Isi |
+|---|---|
+| Batas keras sekarang | 460,24 kg per bulan, 104,6 kg per minggu, 20,92 kg per hari |
+| Tidak ada roasting Sabtu-Minggu | - |
+| Kelebihan permintaan | Eskalasi ke owner, jangan dijanjikan |
+| Mesin sendiri | Belum dibeli, belum direncanakan tanggalnya |
+| Bila mesin sendiri ada | Mesin 3 kg perlu 8 batch per hari untuk menyamai AIS |
+
+**Jangan pernah menjanjikan kapasitas masa depan** ("nanti kami tambah mesin"). Janji pasokan didasarkan pada kapasitas yang ada hari ini, bukan yang direncanakan.
+
 ### Yang tidak boleh dilakukan dengan angka ini
 
 | Larangan | Alasan |
