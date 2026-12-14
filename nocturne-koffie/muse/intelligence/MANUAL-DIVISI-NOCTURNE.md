@@ -339,6 +339,18 @@ Tidak ditambah tanggal, tidak ditambah "segera", tidak ditambah "tunggu ya".
 | 4 | D01, D12, D05 | Menilai pasar dan mitra dengan data | Ada tiga wawancara dan satu penilaian mitra |
 | 5 | D13, D14, D15 | Merawat sistem dan keputusan | Ada ringkasan mingguan dan satu log keputusan |
 
+**Semua divisi sama penting.** Ditulis sebagai aturan tetap, 14 Des 2026, atas penegasan owner:
+
+> Tidak ada divisi yang lebih penting daripada divisi lainnya. Lima belas divisi berdiri setara. Mengurutkan pekerjaan adalah soal ketergantungan data dan urutan waktu, **bukan** soal menilai kepentingan.
+
+| Boleh | Dilarang |
+|---|---|
+| "Divisi ini dikerjakan lebih dulu karena datanya sudah ada" | "Divisi ini lebih penting" |
+| "Divisi ini pembatas saat ini" — soal keadaan, bukan nilai | "Divisi ini yang paling menentukan" |
+| "Divisi ini menyentuh uang" | "Divisi ini nomor satu" |
+
+Bila dua divisi tampak bertabrakan kepentingan, yang dipakai adalah aturan tertulis dan pertimbangan owner — bukan urutan prioritas.
+
 Gelombang 1 dikerjakan dulu bukan karena paling penting, tetapi karena kesalahannya paling mahal dan paling sering terjadi.
 
 ## Bagian B — Rincian divisi
