@@ -77,9 +77,11 @@ Empat aturan dari panduan bahasa dan memori:
 
 | Hal | Keadaan | Kenapa belum dipakai |
 |---|---|---|
-| Tagar penutup `#TerjagaBersama` | Dua sumber bertentangan | Memori menyebut "closing hashtag each post from week 2"; panduan bahasa menyebut "Tanpa hashtag di teks (tag lewat topic tag)". Belum ada keputusan owner mana yang berlaku. |
+| Tagar penutup `#TerjagaBersama` | Tiga sumber bertentangan | Memori: "closing hashtag each post from week 2". Panduan bahasa: "Tanpa hashtag di teks (tag lewat topic tag)". Konektor Threads: "Never add a hashtag to approved text as a substitute for a topic tag". |
 
-Bila menulis draf dan aturan tagar dibutuhkan, **tanyakan dulu**. Jangan menambahkan tagar, jangan pula menghapus tagar yang sudah ada di draf lama tanpa keputusan.
+Aturan konektor lebih tegas daripada dua sumber lain, dan ia melarang hashtag yang dipakai sebagai pengganti topic tag. Sampai owner memutuskan, **jangan menambahkan tagar ke draf baru**. Jangan menghapus tagar dari draf lama tanpa keputusan.
+
+Topic tag "Coffee Threads" sendiri tidak bisa dipasang lewat `publish-post`. Bila draf akan terbit lewat jalur itu, nyatakan terus terang bahwa tag tidak terpasang — jangan menambahkan hashtag sebagai penggantinya.
 
 ## 5 · Pemeriksaan sebelum kirim
 
