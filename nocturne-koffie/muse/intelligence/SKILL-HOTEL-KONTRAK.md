@@ -54,6 +54,49 @@ Dengan harga kafe sekarang yang dibayar langsung, Nocturne tidak pernah menghada
 
 **Aturan:** jangan menyetujui termin apa pun sebelum owner menghitung berapa modal yang sanggup ditahan. Itu angka [R] yang hanya owner tahu.
 
+## 3b · Kapasitas nyata — angka tetap
+
+Ditetapkan owner 14 Des 2026. Semua angka ini [T].
+
+| Butir | Nilai |
+|---|---|
+| Slot roasting AIS | 4 batch per hari, Senin-Jumat |
+| Green bean per batch | 6.000 gram |
+| Hasil roasting medium per batch | 5.230 gram |
+| Rasio hasil | 87,2 persen |
+| Per hari | 20,92 kg |
+| Per minggu | 104,6 kg |
+| **Per bulan (22 hari kerja)** | **460,24 kg** |
+| Green bean per bulan pada kapasitas penuh | 528 kg |
+
+### Cara memakai angka ini pada permintaan hotel
+
+| Permintaan hotel | Yang dijawab |
+|---|---|
+| 50 kg per bulan | 10,9 persen kapasitas. Masuk akal |
+| 100 kg per bulan | 21,7 persen kapasitas. Perlu keputusan owner |
+| 200 kg per bulan | 43,5 persen. Tidak boleh tanpa persetujuan owner |
+| 460 kg per bulan | Seluruh kapasitas. Menolak, karena tiga kafe dan pelanggan lain kehilangan pasokan |
+| Kirim 100 kg minggu depan | Kapasitas mingguan 104,6 kg. Seluruhnya, tidak mungkin dengan pelanggan yang ada |
+
+### Sisanya untuk pelanggan yang ada
+
+| Pemakai | Perkiraan per bulan |
+|---|---|
+| Tiga kafe Banyuwangi, 6 kg per minggu | 26 kg |
+| Sisa kapasitas untuk pelanggan baru | 460,24 − 26 = 434,24 kg |
+
+Angka sisa ini belum memperhitungkan sampel, cadangan, dan batch yang gagal QC. Jangan menganggapnya seluruhnya bisa dijual.
+
+### Yang tidak boleh dilakukan dengan angka ini
+
+| Larangan | Alasan |
+|---|---|
+| Menjanjikan seluruh 460 kg ke satu pembeli | Pelanggan lama kehilangan pasokan |
+| Menjanjikan kapasitas harian tanpa menyebut Senin-Jumat | Sabtu dan Minggu tidak ada roasting |
+| Melupakan lead time roasting | Pesanan perlu slot, bukan langsung jadi |
+| Menyebut angka ini di DM atau email tanpa persetujuan owner | Angka kapasitas adalah informasi internal |
+
 ## 4 · Volume sebelum harga
 
 Urutan bertanya harus **volume dulu, harga kemudian**. Bila harga ditanyakan lebih dulu, angkanya dikarang atau dijanjikan sebelum kapasitas diketahui.
