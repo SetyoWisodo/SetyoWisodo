@@ -269,6 +269,17 @@ Dipakai untuk pesan satu sampai tiga kalimat.
 | "pesanan yang sudah diproses" | "pesanan yang Kakak sampaikan" |
 | "pembayaran yang sudah masuk" | "bukti transfer yang Kakak kirim" |
 
+**Aturan waktu.** Jangan menyebut rentang waktu apa pun kecuali owner sudah menyebutkannya atau ada bukti yang mengonfirmasi. "Minggu ini", "besok", "hari Jumat", "secepatnya" semuanya janji, bukan keterangan.
+
+| Jangan tulis | Tulis ini |
+|---|---|
+| "boleh kami kirim minggu ini?" | "boleh kami kirim?" |
+| "besok kami proses" | "kami proses setelah Kakak setuju" |
+| "Jumat sampai" | "sampai setelah jadwal dikonfirmasi" |
+| "secepatnya" | "giliran berikutnya" |
+
+Bila owner minta tanggal disebut, sebut hanya setelah ia sendiri menyebutkannya di pesan yang sama.
+
 **Bentuk yang benar:** satu kalimat, satu tanda tanya, menanyakan peristiwa, tanpa kata penilaian.
 
 **Bentuk yang salah:** dua tanda tanya dalam satu pesan, atau pertanyaan yang mengandung jawabannya sendiri.
