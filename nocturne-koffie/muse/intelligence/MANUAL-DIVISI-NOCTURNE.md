@@ -154,32 +154,81 @@ Ditetapkan owner: karena Nocturne berbasis di Banyuwangi, prospek diambil dari k
 
 ### Batas kesegaran dan tanggal kirim — dikoreksi 14 Des 2026
 
-Keputusan owner: kopi dapat diminum **H+6 setelah roasting**. Pengiriman ke Jakarta 5 hari kerja, dikirim H+3, sehingga tiba H+8 dan sudah siap diseduh.
+Sumber: riset owner 14 Des 2026 (Otten Coffee, Monastery, Moustache Coffee Club, Meraki).
 
-Artinya **tanggal kirim berbeda per kota**. Mengirim semua kota pada H+3 membuat kota dekat tiba terlalu muda.
+Resting bukan satu angka. Ia bergantung pada tingkat sangrai dan metode seduh.
 
-| Kota | Perkiraan transit | Tanggal kirim | Tiba | Keadaan |
-|---|---|---|---|---|
-| Jember | 1 hari | **H+5** | H+6 | Tepat siap seduh |
-| Bali, Malang, Surabaya | 2 hari | **H+4** | H+6 | Tepat siap seduh |
-| Semarang, Yogyakarta, Solo | 3-4 hari | **H+2** | H+6 | Tepat siap seduh |
-| Jakarta | 5 hari | **H+3** | H+8 | Siap, sudah lewat H+6 |
+| Tingkat sangrai | Jendela istirahat |
+|---|---|
+| Dark | 1-5 hari |
+| **Medium** (profil produk pertama, 213°C) | **4-10 hari, sampai 14** |
+| Light | 7-14 hari, sampai 3 minggu |
 
-Rumus: **tanggal kirim = tanggal roasting + (6 − lama transit)**, minimal H+1.
+| Metode seduh | Jendela istirahat |
+|---|---|
+| Filter, pour-over, tubruk | 3-7 hari |
+| **Espresso** | **7-14 hari** |
+
+**H+6 adalah batas minimum untuk medium roast, bukan puncak.** Untuk kafe espresso, puncak baru tercapai H+7 sampai H+14.
+
+### Target tiba per metode seduh [?]
+
+Angka ini usulan, menunggu keputusan owner.
+
+| Metode kafe | Target tiba | Tanggal kirim (transit 1 hari) |
+|---|---|---|
+| Espresso | H+7 | H+6 |
+| Filter, tubruk, V60 | H+4 sampai H+6 | H+3 sampai H+5 |
+
+### Arah pengiriman jadi terbalik
+
+Karena target tiba tetap dan transit berbeda, **kota jauh dikirim lebih awal, kota dekat dikirim lebih akhir.**
+
+| Kota | Transit | Kirim | Tiba |
+|---|---|---|---|
+| Jember | 1 hari | H+6 | H+7 |
+| Bali, Malang, Surabaya | 2 hari | H+5 | H+7 |
+| Semarang, Yogyakarta, Solo | 3-4 hari | H+3 | H+6-7 |
+| Jakarta | 5 hari | H+2 | H+7 |
+
+Rumus: **tanggal kirim = tanggal roasting + (target tiba − lama transit)**, minimal H+1.
 
 ### Batas 4 hari kerja — ditetapkan owner 14 Des 2026
 
-Selama tujuan masih di Jawa dan Bali, **transit maksimal 4 hari kerja**. Kota dengan transit lebih dari 4 hari tidak dilayani.
+Selama tujuan masih di Jawa dan Bali, transit maksimal **4 hari kerja**. Kota dengan transit lebih dari 4 hari tidak dilayani tanpa keputusan baru.
 
 | Wilayah | Status |
 |---|---|
-| Jawa (Jember sampai Banyuwangi, Malang, Surabaya, Semarang, Yogyakarta, Solo, Jakarta) | Dilayani, transit paling lama 4 hari |
+| Jawa | Dilayani, transit paling lama 4 hari |
 | Bali | Dilayani, transit paling lama 4 hari |
-| Luar Jawa dan Bali | Tidak dilayani sampai ada keputusan baru |
+| Luar Jawa dan Bali | Tidak dilayani |
 
-Dengan batas ini, tanggal kirim paling lambat adalah H+5 dan paling awal H+2. Kopi tidak pernah menunggu di gudang lebih dari lima hari.
+Angka transit per kota bertanda **[?]** sampai dikonfirmasi ke ekspedisi.
 
-Angka transit per kota bertanda **[?]** sampai dikonfirmasi ke ekspedisi. Batas 4 hari adalah **[T]** karena sudah diputuskan owner.
+### Yang harus ditanyakan ke setiap kafe
+
+Sebelum menawarkan, tanyakan atau catat:
+
+| Pertanyaan | Kenapa |
+|---|---|
+| Metode seduh utama: espresso atau filter | Menentukan target tiba |
+| Tingkat sangrai yang biasa dipakai | Menentukan jendela istirahat |
+
+Tanpa dua jawaban ini, janji kesegaran tidak bisa dibuat.
+
+### Kemasan dan umur simpan
+
+Kopi biji utuh masih layak 3-6 bulan setelah roasting, dengan puncak rasa 2-6 minggu. Setelah 3 bulan rasa mulai datar.
+
+Karena itu kemasan wajib:
+
+| Syarat | Alasan |
+|---|---|
+| Kantong dengan **one-way valve** | Melepas CO2 tanpa memasukkan oksigen |
+| **Tanggal roasting tercetak** | Satu-satunya bukti umur kopi |
+| Jauh dari panas dan lembap saat disimpan | Menjaga puncak rasa |
+
+Kemasan belum ditentukan owner. Ini termasuk syarat gerbang kesiapan brand.
 
 ### Yang harus disebut ke pembeli
 
