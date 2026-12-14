@@ -162,12 +162,24 @@ Artinya **tanggal kirim berbeda per kota**. Mengirim semua kota pada H+3 membuat
 |---|---|---|---|---|
 | Jember | 1 hari | **H+5** | H+6 | Tepat siap seduh |
 | Bali, Malang, Surabaya | 2 hari | **H+4** | H+6 | Tepat siap seduh |
-| Yogyakarta | 3 hari | **H+3** | H+6 | Tepat siap seduh |
-| Jakarta dan sekitarnya | 5 hari kerja | **H+3** | H+8 | Siap, sudah lewat H+6 |
+| Semarang, Yogyakarta, Solo | 3-4 hari | **H+2** | H+6 | Tepat siap seduh |
+| Jakarta | 5 hari | **H+3** | H+8 | Siap, sudah lewat H+6 |
 
 Rumus: **tanggal kirim = tanggal roasting + (6 − lama transit)**, minimal H+1.
 
-Angka transit di atas adalah perkiraan dan bertanda **[?]**. Wajib dikonfirmasi ke ekspedisi sebelum dipakai untuk janji ke pembeli.
+### Batas 4 hari kerja — ditetapkan owner 14 Des 2026
+
+Selama tujuan masih di Jawa dan Bali, **transit maksimal 4 hari kerja**. Kota dengan transit lebih dari 4 hari tidak dilayani.
+
+| Wilayah | Status |
+|---|---|
+| Jawa (Jember sampai Banyuwangi, Malang, Surabaya, Semarang, Yogyakarta, Solo, Jakarta) | Dilayani, transit paling lama 4 hari |
+| Bali | Dilayani, transit paling lama 4 hari |
+| Luar Jawa dan Bali | Tidak dilayani sampai ada keputusan baru |
+
+Dengan batas ini, tanggal kirim paling lambat adalah H+5 dan paling awal H+2. Kopi tidak pernah menunggu di gudang lebih dari lima hari.
+
+Angka transit per kota bertanda **[?]** sampai dikonfirmasi ke ekspedisi. Batas 4 hari adalah **[T]** karena sudah diputuskan owner.
 
 ### Yang harus disebut ke pembeli
 
