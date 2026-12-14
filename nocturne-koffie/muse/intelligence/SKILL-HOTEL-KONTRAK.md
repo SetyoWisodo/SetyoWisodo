@@ -229,8 +229,8 @@ Aturan umum: **jangan menyebut dokumen, halaman, atau kanal yang belum ada**, me
 
 Kalimat yang dipakai, dan tidak boleh diubah menjadi karangan:
 
-> "Untuk hal itu saya perlu konfirmasi pemilik terlebih dahulu, dan akan saya kabari secepatnya."
+> "Untuk hal itu saya perlu konfirmasi pemilik terlebih dahulu. Setelah ada jawaban, saya kabari lagi."
 
-Tidak menambah tanggal, tidak menambah angka, tidak menambah janji.
+Tidak menambah tanggal, tidak menambah angka, tidak menambah janji. **Kata "secepatnya" juga janji** — INTI melarangnya. Pakai "setelah ada jawaban" atau "giliran berikutnya".
 
 Bila owner tidak bisa dikabari, catat sebagai menunggu dan laporkan di cek malam. Jangan biarkan pertanyaan hotel menggantung tanpa jejak.
