@@ -73,6 +73,21 @@ Empat aturan dari panduan bahasa dan memori:
 3. **Jangan mengarang nama atau handle komunitas.** Kalau tidak tahu, jangan sebut.
 4. **Balasan juga kena semua larangan di bagian 1.** Taste note, AIS, dan frasa terlarang tidak boleh muncul di balasan.
 
+## 3b · Gerbang kesiapan brand
+
+Selama owner belum menyatakan brand siap, gerbang ini tertutup.
+
+| Jangan tulis | Tulis ini |
+|---|---|
+| "Tersedia sekarang" | "Soon on Nocturne Koffie Brand" |
+| "Siap kirim" | "Soon on Nocturne Koffie Brand" |
+| "Order via DM" | tidak ditulis |
+| "Harga mulai Rp..." | tidak ditulis |
+| "Segera hadir, tunggu ya" | "Soon on Nocturne Koffie Brand" |
+| Tanggal peluncuran apa pun | tidak ditulis |
+
+Tidak menambah "segera", "tunggu ya", atau tanggal pada kalimat baku. Kalimatnya persis, dan itu bukan kekurangan kreativitas — itu satu-satunya yang benar.
+
 ## 4 · Yang belum diputuskan [?]
 
 | Hal | Keadaan | Kenapa belum dipakai |
