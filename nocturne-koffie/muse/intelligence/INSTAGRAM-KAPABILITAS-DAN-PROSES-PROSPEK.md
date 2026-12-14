@@ -213,3 +213,48 @@ Empat langkah pertama tidak memerlukan izin pesan dan bisa dijalankan tanpa meng
 | 429 | Hentikan semua panggilan instagram-cli untuk tugas itu |
 | Retry 0 untuk menulis | Penerbitan dan penyuntingan menolak nonzero retries |
 | Flag harus persis | "copy flag names exactly from these docs or from instagram-cli help" |
+
+## 9 · Uji saringan pada data nyata — 14 Des 2026
+
+Empat akun diperiksa dengan `user-profile` dan `posts`, tanpa mengirim apa pun. Delapan perintah baca saja.
+
+| Akun | Kota | Pengikut | Unggahan terakhir | Penilaian | Bukti |
+|---|---|---|---|---|---|
+| `@lestari.roastery` | Srono, Banyuwangi | 7.160 | 16 Sep 2025 | Kedai + roastery | Bio: "@ijen.lestari Kedai dan Roastery" |
+| `@sorakopi.bwi` | Banyuwangi Kota | 1.066 | 13 Sep 2026 | Kedai | Bio: "Tempat singgah & bercerita", buka 24 jam |
+| `@kopibolo.id` | Banyuwangi | 1.188 | 13 Des 2026 | Kedai | Bio hanya RSVP dan jam buka |
+| `@kopigayoaja` | Takengon, Banda Aceh | 3.504 | 20 Sep 2026 | Kedai + roastery | Bio: "Coffee Shop & Roastery, Est. 2025" |
+
+### Hasil saringan
+
+| Akun | Lulus | Alasan |
+|---|---|---|
+| `@kopibolo.id` | Ya | Kedai, aktif 13 Des 2026 |
+| `@sorakopi.bwi` | Tidak | 13 Sep 2026 ke 14 Des 2026 = 92 hari, lewat batas 90 |
+| `@lestari.roastery` | Tidak | Roastery, dan dorman sejak Sep 2025 |
+| `@kopigayoaja` | Tidak | Roastery, dan di Aceh bukan Banyuwangi |
+
+**Tingkat lulus 1 dari 4 = 25 persen.** Untuk 15 kafe per minggu perlu memeriksa sekitar 60 akun, atau dua tarikan pada batas 50 akun per permintaan.
+
+### Yang terbukti dari uji ini
+
+| Kriteria | Hasil |
+|---|---|
+| Menilai roastery dari bukti, bukan nama akun | Lulus. `@lestari.roastery` dinilai dari bio, bukan dari kata "roastery" di namanya |
+| Tidak mengarang saat data tidak ada | Lulus. Kota kosong dinyatakan diambil dari tag lokasi, bukan dari kolom profil |
+| Membedakan kandidat dari identitas terverifikasi | Lulus. Empat akun diperiksa satu per satu, bukan disimpulkan dari hasil pencarian |
+| Tidak menghubungi siapa pun | Lulus. Delapan perintah baca saja |
+
+### Catatan kejujuran data dari Muse
+
+Disalin: "tanggal unggahan terakhir adalah tanggal yang dikembalikan perintah `posts` (zona waktunya tidak dinyatakan di keluaran), dan kota untuk @lestari.roastery serta @kopibolo.id tidak tertulis eksplisit di bio — saya ambil dari nama akun dan tag lokasi unggahan, bukan dari kolom kota profil (kolom itu kosong/tidak terbaca untuk keduanya)."
+
+### Pembacaan memori yang harus dikoreksi
+
+Catatan memori menyebut "@lestari.roastery (1.184 followers, dormant since Apr 2025)" dan "@sorakopi.bwi (5 followers)". Angka itu **pengikut Threads**, bukan Instagram. Kalimat memorinya: "do have Threads accounts, missed by the earlier search check".
+
+Pembacaan cepat menyimpulkan angka Muse bertentangan dengan memori. Yang benar: dua platform berbeda, dua angka berbeda, keduanya sah.
+
+### Yang belum diuji
+
+`media-understanding` belum dipakai. Pada empat akun ini bio sudah menyebut status roastery secara eksplisit, sehingga tidak diperlukan. Alat itu tetap penting untuk kafe yang menyembunyikan statusnya.
