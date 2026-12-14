@@ -44,6 +44,8 @@ Bila sebuah perhitungan membutuhkan angka bertanda **[?]**, hentikan perhitungan
 
 ## 3 · Kapasitas
 
+> **Catatan 14 Des 2026:** angka kapasitas di bagian ini adalah **kapasitas maksimum** yang disebut owner di percakapan pada 14 Des. Ini **bukan** data roasting aktual: belum ada catatan hasil roasting nyata (tanggal, batch, berat masuk, berat keluar, cacat) yang masuk ke Muse, dan HPP belum dimasukkan sama sekali. Di memori 12 Des 22.49 masih tercatat "do not use or ask about roasting data until the user reopens it" — perintah itu belum dicabut, jadi Muse benar menolak memakai angka roasting sampai owner membukanya kembali.
+
 | Butir | Nilai | Tanda |
 |---|---|---|
 | Kuota paket sampel | 4 per minggu, usulan | [?] |
@@ -72,6 +74,12 @@ Bila sebuah perhitungan membutuhkan angka bertanda **[?]**, hentikan perhitungan
 | Berapa persen susut roasting medium? | 12,8 persen |
 
 Tanda angka-angka di atas [T] karena berasal dari angka owner 14 Des 2026. Perjanjian tertulis dengan AIS tetap belum ada; tanyakan sebelum menjanjikan volume besar.
+
+| Yang belum masuk Muse | Tanda |
+|---|---|
+| Data roasting aktual: hasil nyata per batch, tanggal, cacat, sisa | [?] |
+| HPP, harga jasa roasting AIS, biaya kemasan | [R] hanya owner |
+| Perjanjian tertulis kapasitas dengan AIS | [?] |
 
 ## 3b · Mesin roasting sendiri — syarat dan angka — 14 Des 2026
 
