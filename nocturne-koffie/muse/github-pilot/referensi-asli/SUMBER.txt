@@ -1,2 +1,6 @@
 TJ Boudreaux, cc-thinking-skills, MIT. File SKILL.md dipertahankan tanpa perubahan.
 https://github.com/tjboudreaux/cc-thinking-skills/tree/7b8fece345dfaa11773be7152ccd194589cb5437/skills
+Corey Haines, marketingskills, MIT. Delapan file SKILL.md dipertahankan tanpa perubahan.
+https://github.com/coreyhaines31/marketingskills (snapshot 15 Des 2026: 66.476 bintang, 53 skills)
+Diambil: content-strategy, copywriting, copy-editing, social, marketing-psychology, marketing-ideas, community-marketing, launch.
+LICENSE asli disimpan sebagai LICENSE-marketingskills.txt.
