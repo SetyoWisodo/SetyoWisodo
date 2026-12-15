@@ -43,7 +43,7 @@ Dibuat 15 Desember 2026. Menjawab prinsip terakhir dari audit 17 repository: **b
 
 | Yang belum | Butuh |
 |---|---|
-| 14 dari 15 log (hanya log-konten ada, 1 baris) | Peristiwa nyata |
+| Isi 14 log (ke-15 sudah berdiri dengan kolom lengkap, 15 Des) | Peristiwa nyata per divisi |
 | Sesi 15.30 dan 20.00 | Keputusan owner + satu balasan terbit |
 | Balasan @yudhyc | Keputusan owner |
 | HPP, harga jual, diskon, grosir, MOQ | Owner — memang di sana |
