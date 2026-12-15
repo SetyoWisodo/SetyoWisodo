@@ -118,13 +118,17 @@ Berkas log hidup di `~/workspace/nocturne-logs/`, satu berkas per log, dibuat sa
 | tanggal | keputusan | alasan | pembuat | yang_dilepas | bukti | tanggal_tinjau |
 |---|---|---|---|---|---|---|
 
-## Status 15 Desember 2026
+## Status 15 Desember 2026 — diperbarui
 
 | Log | Keadaan |
 |---|---|
-| Ke-15 | **Belum ada** — tidak ada satu baris data di mana pun |
+| Ke-15 | **Berdiri** — kolom lengkap, berkas ada di `~/workspace/nocturne-logs/` |
+| Baris data | **1** — Log Konten, kejadian 15 Des (gagal terbit) |
+| Sisa 14 log | **0 baris** — menunggu peristiwa nyata |
 
-Keadaan ini dilaporkan apa adanya. Log dibuat saat peristiwa nyata pertama terjadi, atau saat owner meminta agar log berdiri lebih dulu. Mengosongkan atau mengarang baris agar terlihat lengkap adalah pelanggaran.
+Bukti: 14 berkas dibuat 15 Des atas permintaan owner (6 baris per berkas = judul + kepala tabel saja), log-konten tidak diubah (7 baris, 1 baris data), total 91 baris.
+
+Log berdiri lebih dulu itu sah atas permintaan owner. Mengarang baris agar terlihat lengkap tetap pelanggaran: baris berikutnya hanya dari peristiwa nyata.
 
 ## Tanda sistem log gagal
 
