@@ -47,6 +47,7 @@ Disalin dari panduan bahasa:
 - "Rasa" berarti perasaan dan momen kecil (capek, malas, senang, fokus), bukan spek produk.
 - Tidak terlalu rapi boleh — tapi jangan sengaja membuat typo.
 - Selalu akhiri dengan pertanyaan yang mengundang balasan. Balasan lebih penting dari like.
+- **Pola kontras "bukan X, tapi/melainkan Y" tidak dipakai** (keputusan owner 17 Des 2026). Contoh yang ditolak: "Bukan karena kami besar, tapi karena ...". Tulis keadaannya langsung tanpa kontras: "Kami belum besar. Dan justru di balik setiap kantong ..." Aturan ini juga dilarang oleh skill copywriting ("no 'it's not X, it's Y'").
 
 ### Contoh nada yang benar
 
@@ -63,6 +64,7 @@ Disalin dari panduan bahasa:
 | "Nikmati keaslian kopi kepulauan Indonesia" | Frasa terlarang |
 | "Rasakan sensasi X yang tiada duanya" | Klaim tanpa dasar |
 | Tanpa pertanyaan di akhir | Tidak mengundang balasan |
+| "Bukan karena kami besar, tapi karena setiap kantong membawa nama petani" | Pola kontras "bukan X, tapi Y" — ditolak owner 17 Des 2026 |
 
 ## 3 · Balasan dan engagement
 
