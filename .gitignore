@@ -37,3 +37,6 @@ book2/main.typ
 
 # Berkas kiriman review (biner besar, dibuat ulang dari book2/publish/)
 review_understanding_crisis/
+
+# pustaka python lokal untuk build worksheet (tidak di-commit)
+.pylibs/
